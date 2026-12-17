@@ -1,0 +1,98 @@
+{
+ "A_filter_drop_0.0": {
+  "D_mean": 0.9885778743396668,
+  "D_sd": 0.11165782204134014,
+  "couples_mean": 358.55,
+  "share_more_regular_verdict": 0.03333333333333333,
+  "verdict_seeds": 60
+ },
+ "A_filter_drop_0.05": {
+  "D_mean": 0.9012909422693006,
+  "D_sd": 0.1033073509074156,
+  "couples_mean": 345.16,
+  "share_more_regular_verdict": 0.11666666666666667,
+  "verdict_seeds": 60
+ },
+ "A_filter_drop_0.1": {
+  "D_mean": 0.8281032032844324,
+  "D_sd": 0.08735359889882144,
+  "couples_mean": 316.42,
+  "share_more_regular_verdict": 0.26666666666666666,
+  "verdict_seeds": 60
+ },
+ "A_filter_drop_0.2": {
+  "D_mean": 0.6856294661203433,
+  "D_sd": 0.08714415006021503,
+  "couples_mean": 250.66,
+  "share_more_regular_verdict": 0.85,
+  "verdict_seeds": 60
+ },
+ "A_filter_drop_soft0.1": {
+  "D_mean": 0.9487680898998033,
+  "D_sd": 0.12173976246559241,
+  "couples_mean": 291.22,
+  "share_more_regular_verdict": 0.06666666666666667,
+  "verdict_seeds": 60
+ },
+ "A_filter_drop_soft0.2": {
+  "D_mean": 0.879999916072014,
+  "D_sd": 0.11769037745700142,
+  "couples_mean": 226.82,
+  "share_more_regular_verdict": 0.06666666666666667,
+  "verdict_seeds": 60
+ },
+ "B_match_k2_share1.0_counts": {
+  "D_true_pairing_mean": 0.9961501096901689,
+  "D_matched_mean": 0.8246888557496338,
+  "D_matched_sd": 0.06657212954598778,
+  "D_matched_after_G2_like_removal_mean": 0.8794352641145042,
+  "couples_mean": 445.36,
+  "share_more_regular_verdict": 0.775,
+  "verdict_seeds": 40
+ },
+ "B_match_k2_share1.0_presence": {
+  "D_true_pairing_mean": 0.9942198716151829,
+  "D_matched_mean": 0.9300298002884491,
+  "D_matched_sd": 0.07439216463505763,
+  "D_matched_after_G2_like_removal_mean": 0.8815707844930354,
+  "couples_mean": 468.76,
+  "share_more_regular_verdict": 0.15,
+  "verdict_seeds": 40
+ },
+ "B_match_k2_share0.4_counts": {
+  "D_true_pairing_mean": 0.9857599326081133,
+  "D_matched_mean": 0.9034183368174182,
+  "D_matched_sd": 0.09620037865825529,
+  "D_matched_after_G2_like_removal_mean": 0.9325911303222999,
+  "couples_mean": 396.1,
+  "share_more_regular_verdict": 0.175,
+  "verdict_seeds": 40
+ },
+ "B_match_k2_share0.4_presence": {
+  "D_true_pairing_mean": 0.9929432529657254,
+  "D_matched_mean": 0.974202859552829,
+  "D_matched_sd": 0.10479147062189437,
+  "D_matched_after_G2_like_removal_mean": 0.9465280603229584,
+  "couples_mean": 405.51,
+  "share_more_regular_verdict": 0.125,
+  "verdict_seeds": 40
+ },
+ "B_match_k3_share1.0_counts": {
+  "D_true_pairing_mean": 1.0034448955043471,
+  "D_matched_mean": 0.7786167259262059,
+  "D_matched_sd": 0.06873989907246578,
+  "D_matched_after_G2_like_removal_mean": 0.8070910652945008,
+  "couples_mean": 447.64,
+  "share_more_regular_verdict": 0.85,
+  "verdict_seeds": 40
+ },
+ "B_match_k3_share1.0_presence": {
+  "D_true_pairing_mean": 0.9905296161697289,
+  "D_matched_mean": 0.8935621215544935,
+  "D_matched_sd": 0.0755982165524008,
+  "D_matched_after_G2_like_removal_mean": 0.8480356305739369,
+  "couples_mean": 473.74,
+  "share_more_regular_verdict": 0.225,
+  "verdict_seeds": 40
+ }
+}

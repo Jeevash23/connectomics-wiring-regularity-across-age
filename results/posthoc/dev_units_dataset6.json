@@ -1,0 +1,60 @@
+{
+ "label": "Development on Dataset 6 after its test. Post hoc. Where is the regularity lost?",
+ "machine_synapses_per_found_hand_mark": {
+  "1": 733,
+  "2": 220,
+  "3": 58,
+  "4": 22
+ },
+ "hand_marks_per_machine_synapse": {
+  "0": 549,
+  "1": 1408,
+  "2": 23
+ },
+ "machine_synapses_in_named_neurons": 1980,
+ "hand_marks_in_the_control": 2016,
+ "hand_marks_touched_by_a_named_machine_synapse": 1033,
+ "partners_per_hand_mark": 1.6324404761904763,
+ "partners_per_machine_synapse": 1.301010101010101,
+ "partners_per_machine_synapse_on_one_mark": 1.3771306818181819,
+ "sections_spanned_by_a_machine_synapse_mean": 1.543939393939394,
+ "share_of_touches_with_the_same_presynaptic_cell": 0.9814305364511692,
+ "steps": {
+  "1 all hand marks, hand units, partners from the hand mark": {
+   "dispersion": 0.4555965337904471,
+   "couples": 214,
+   "synapses": 1932.0
+  },
+  "2 found hand marks, hand units, partners from the hand mark": {
+   "dispersion": 0.5157393629077893,
+   "couples": 179,
+   "synapses": 1003.0
+  },
+  "3 found hand marks, hand units, partners from the machine synapses": {
+   "dispersion": 0.567179189327138,
+   "couples": 165,
+   "synapses": 900.0
+  },
+  "4 machine synapses on a mark, machine units, partners from the hand marks": {
+   "dispersion": 0.9296406289146758,
+   "couples": 189,
+   "synapses": 1485.0
+  },
+  "5 machine synapses on a control mark, machine units, machine partners": {
+   "dispersion": 0.9132808395583024,
+   "couples": 170,
+   "synapses": 1280.0
+  },
+  "6 machine synapses on any mark (as in the test)": {
+   "dispersion": 0.9132808395583024,
+   "couples": 170,
+   "synapses": 1280.0
+  },
+  "7 all machine synapses (as in the test)": {
+   "dispersion": 0.9254613399203777,
+   "couples": 190,
+   "synapses": 1541.0
+  }
+ },
+ "seconds": 329.1
+}

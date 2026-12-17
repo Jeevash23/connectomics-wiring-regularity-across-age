@@ -1,0 +1,1152 @@
+{
+ "label": "Machine synapses with joined pieces. Settings chosen by one-to-one agreement with hand marks. No couples, no dispersion",
+ "animal": "dataset6",
+ "settings_tried": {
+  "threshold_0.5_d_0_g_0_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2765,
+    "share_of_hand_marks_found": 0.6126714565643371,
+    "share_of_hand_marks_touched_by_exactly_one": 0.39386022207707383,
+    "share_of_machine_synapses_on_a_mark": 0.5128390596745027,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5066907775768535,
+    "machine_synapses_per_found_hand_mark": 1.537313432835821,
+    "one_to_one_agreement": 0.443207197054949
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 930,
+    "share_of_hand_marks_found": 0.6556701030927835,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4309278350515464,
+    "share_of_machine_synapses_on_a_mark": 0.521505376344086,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.513978494623656,
+    "machine_synapses_per_found_hand_mark": 1.528301886792453,
+    "one_to_one_agreement": 0.46880337869544814
+   }
+  },
+  "threshold_0.5_d_0_g_0_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2302,
+    "share_of_hand_marks_found": 0.581319399085565,
+    "share_of_hand_marks_touched_by_exactly_one": 0.3945133899412149,
+    "share_of_machine_synapses_on_a_mark": 0.5603822762814944,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.552997393570808,
+    "machine_synapses_per_found_hand_mark": 1.4707865168539327,
+    "one_to_one_agreement": 0.46050109436777165
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 792,
+    "share_of_hand_marks_found": 0.6268041237113402,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4247422680412371,
+    "share_of_machine_synapses_on_a_mark": 0.5681818181818182,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5593434343434344,
+    "machine_synapses_per_found_hand_mark": 1.480263157894737,
+    "one_to_one_agreement": 0.4828376194091644
+   }
+  },
+  "threshold_0.5_d_0_g_0_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1482,
+    "share_of_hand_marks_found": 0.4977139124755062,
+    "share_of_hand_marks_touched_by_exactly_one": 0.35336381450032656,
+    "share_of_machine_synapses_on_a_mark": 0.7071524966261808,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6963562753036437,
+    "machine_synapses_per_found_hand_mark": 1.3976377952755905,
+    "one_to_one_agreement": 0.4688242362561373
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 498,
+    "share_of_hand_marks_found": 0.5525773195876289,
+    "share_of_hand_marks_touched_by_exactly_one": 0.3958762886597938,
+    "share_of_machine_synapses_on_a_mark": 0.7690763052208835,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7550200803212851,
+    "machine_synapses_per_found_hand_mark": 1.4328358208955223,
+    "one_to_one_agreement": 0.5194117477767863
+   }
+  },
+  "threshold_0.5_d_6_g_1_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2469,
+    "share_of_hand_marks_found": 0.6133246244284781,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4552580013063357,
+    "share_of_machine_synapses_on_a_mark": 0.4945321992709599,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4848116646415553,
+    "machine_synapses_per_found_hand_mark": 1.334398296059638,
+    "one_to_one_agreement": 0.46957028281975516
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 846,
+    "share_of_hand_marks_found": 0.6597938144329897,
+    "share_of_hand_marks_touched_by_exactly_one": 0.488659793814433,
+    "share_of_machine_synapses_on_a_mark": 0.5059101654846335,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.49527186761229314,
+    "machine_synapses_per_found_hand_mark": 1.353125,
+    "one_to_one_agreement": 0.49194361396720965
+   }
+  },
+  "threshold_0.5_d_6_g_1_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2097,
+    "share_of_hand_marks_found": 0.5832789026779882,
+    "share_of_hand_marks_touched_by_exactly_one": 0.44546048334421945,
+    "share_of_machine_synapses_on_a_mark": 0.5426800190748688,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5312350977587029,
+    "machine_synapses_per_found_hand_mark": 1.3045912653975364,
+    "one_to_one_agreement": 0.4845813741673279
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 728,
+    "share_of_hand_marks_found": 0.6329896907216495,
+    "share_of_hand_marks_touched_by_exactly_one": 0.47835051546391755,
+    "share_of_machine_synapses_on_a_mark": 0.5563186813186813,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5439560439560439,
+    "machine_synapses_per_found_hand_mark": 1.3322475570032573,
+    "one_to_one_agreement": 0.5090481942397411
+   }
+  },
+  "threshold_0.5_d_6_g_1_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1369,
+    "share_of_hand_marks_found": 0.504245591116917,
+    "share_of_hand_marks_touched_by_exactly_one": 0.3990855649902025,
+    "share_of_machine_synapses_on_a_mark": 0.6953981008035062,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6785975164353543,
+    "machine_synapses_per_found_hand_mark": 1.2655440414507773,
+    "one_to_one_agreement": 0.5025939033752178
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 461,
+    "share_of_hand_marks_found": 0.5587628865979382,
+    "share_of_hand_marks_touched_by_exactly_one": 0.43917525773195876,
+    "share_of_machine_synapses_on_a_mark": 0.754880694143167,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.735357917570499,
+    "machine_synapses_per_found_hand_mark": 1.2988929889298892,
+    "one_to_one_agreement": 0.5499223176750138
+   }
+  },
+  "threshold_0.5_d_6_g_2_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2214,
+    "share_of_hand_marks_found": 0.6133246244284781,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5284128020901372,
+    "share_of_machine_synapses_on_a_mark": 0.469286359530262,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.45302619692863594,
+    "machine_synapses_per_found_hand_mark": 1.1554845580404687,
+    "one_to_one_agreement": 0.48782418953930284
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 753,
+    "share_of_hand_marks_found": 0.6577319587628866,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5711340206185567,
+    "share_of_machine_synapses_on_a_mark": 0.4767596281540505,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4581673306772908,
+    "machine_synapses_per_found_hand_mark": 1.1630094043887147,
+    "one_to_one_agreement": 0.5084515809803515
+   }
+  },
+  "threshold_0.5_d_6_g_2_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1877,
+    "share_of_hand_marks_found": 0.5858915741345526,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5166557805355977,
+    "share_of_machine_synapses_on_a_mark": 0.5194459243473628,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5002663825253063,
+    "machine_synapses_per_found_hand_mark": 1.1326644370122632,
+    "one_to_one_agreement": 0.5083290102781493
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 644,
+    "share_of_hand_marks_found": 0.6350515463917525,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5608247422680412,
+    "share_of_machine_synapses_on_a_mark": 0.5295031055900621,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5077639751552795,
+    "machine_synapses_per_found_hand_mark": 1.1428571428571428,
+    "one_to_one_agreement": 0.5329769926564658
+   }
+  },
+  "threshold_0.5_d_6_g_2_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1228,
+    "share_of_hand_marks_found": 0.5101241018941868,
+    "share_of_hand_marks_touched_by_exactly_one": 0.45852384062704116,
+    "share_of_machine_synapses_on_a_mark": 0.6750814332247557,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6457654723127035,
+    "machine_synapses_per_found_hand_mark": 1.1126760563380282,
+    "one_to_one_agreement": 0.5362704520265743
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 404,
+    "share_of_hand_marks_found": 0.5670103092783505,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5092783505154639,
+    "share_of_machine_synapses_on_a_mark": 0.7400990099009901,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7054455445544554,
+    "machine_synapses_per_found_hand_mark": 1.1272727272727272,
+    "one_to_one_agreement": 0.591522311806498
+   }
+  },
+  "threshold_0.5_d_10_g_1_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2356,
+    "share_of_hand_marks_found": 0.6133246244284781,
+    "share_of_hand_marks_touched_by_exactly_one": 0.472893533638145,
+    "share_of_machine_synapses_on_a_mark": 0.4953310696095076,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.47835314091680814,
+    "machine_synapses_per_found_hand_mark": 1.296059637912673,
+    "one_to_one_agreement": 0.47560766977900615
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 820,
+    "share_of_hand_marks_found": 0.6597938144329897,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5051546391752577,
+    "share_of_machine_synapses_on_a_mark": 0.5073170731707317,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4951219512195122,
+    "machine_synapses_per_found_hand_mark": 1.315625,
+    "one_to_one_agreement": 0.5000879816998064
+   }
+  },
+  "threshold_0.5_d_10_g_1_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1998,
+    "share_of_hand_marks_found": 0.5839320705421294,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4598301763553233,
+    "share_of_machine_synapses_on_a_mark": 0.546046046046046,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.526026026026026,
+    "machine_synapses_per_found_hand_mark": 1.2706935123042506,
+    "one_to_one_agreement": 0.4907057230674546
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 710,
+    "share_of_hand_marks_found": 0.6329896907216495,
+    "share_of_hand_marks_touched_by_exactly_one": 0.488659793814433,
+    "share_of_machine_synapses_on_a_mark": 0.5591549295774648,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5450704225352113,
+    "machine_synapses_per_found_hand_mark": 1.3061889250814331,
+    "one_to_one_agreement": 0.5153259449664996
+   }
+  },
+  "threshold_0.5_d_10_g_1_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1328,
+    "share_of_hand_marks_found": 0.5101241018941868,
+    "share_of_hand_marks_touched_by_exactly_one": 0.41410842586544744,
+    "share_of_machine_synapses_on_a_mark": 0.6935240963855421,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6641566265060241,
+    "machine_synapses_per_found_hand_mark": 1.234314980793854,
+    "one_to_one_agreement": 0.5101396071877221
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 458,
+    "share_of_hand_marks_found": 0.5670103092783505,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4536082474226804,
+    "share_of_machine_synapses_on_a_mark": 0.7554585152838428,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7336244541484717,
+    "machine_synapses_per_found_hand_mark": 1.2727272727272727,
+    "one_to_one_agreement": 0.5605945699984832
+   }
+  },
+  "threshold_0.5_d_10_g_2_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2067,
+    "share_of_hand_marks_found": 0.6133246244284781,
+    "share_of_hand_marks_touched_by_exactly_one": 0.550620509470934,
+    "share_of_machine_synapses_on_a_mark": 0.4697629414610547,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4412191582002903,
+    "machine_synapses_per_found_hand_mark": 1.11395101171459,
+    "one_to_one_agreement": 0.48988627012064984
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 717,
+    "share_of_hand_marks_found": 0.6577319587628866,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5876288659793815,
+    "share_of_machine_synapses_on_a_mark": 0.4783821478382148,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.45327754532775455,
+    "machine_synapses_per_found_hand_mark": 1.1253918495297806,
+    "one_to_one_agreement": 0.5117827444263336
+   }
+  },
+  "threshold_0.5_d_10_g_2_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1746,
+    "share_of_hand_marks_found": 0.5871979098628347,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5382103200522534,
+    "share_of_machine_synapses_on_a_mark": 0.52290950744559,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.48911798396334477,
+    "machine_synapses_per_found_hand_mark": 1.0934371523915463,
+    "one_to_one_agreement": 0.5124911786490168
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 619,
+    "share_of_hand_marks_found": 0.6371134020618556,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5752577319587628,
+    "share_of_machine_synapses_on_a_mark": 0.531502423263328,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5024232633279483,
+    "machine_synapses_per_found_hand_mark": 1.1132686084142396,
+    "one_to_one_agreement": 0.5363792591859946
+   }
+  },
+  "threshold_0.5_d_10_g_2_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1172,
+    "share_of_hand_marks_found": 0.519268451992162,
+    "share_of_hand_marks_touched_by_exactly_one": 0.48203788373612017,
+    "share_of_machine_synapses_on_a_mark": 0.6732081911262798,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6228668941979523,
+    "machine_synapses_per_found_hand_mark": 1.079245283018868,
+    "one_to_one_agreement": 0.5434774933091762
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 399,
+    "share_of_hand_marks_found": 0.5773195876288659,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5298969072164949,
+    "share_of_machine_synapses_on_a_mark": 0.731829573934837,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6867167919799498,
+    "machine_synapses_per_found_hand_mark": 1.0964285714285715,
+    "one_to_one_agreement": 0.598199912501646
+   }
+  },
+  "threshold_0.5_d_16_g_1_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2237,
+    "share_of_hand_marks_found": 0.6146309601567603,
+    "share_of_hand_marks_touched_by_exactly_one": 0.47942521227955587,
+    "share_of_machine_synapses_on_a_mark": 0.5064818953956192,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.47921323200715243,
+    "machine_synapses_per_found_hand_mark": 1.2794899043570669,
+    "one_to_one_agreement": 0.47931919870613643
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 792,
+    "share_of_hand_marks_found": 0.6597938144329897,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5092783505154639,
+    "share_of_machine_synapses_on_a_mark": 0.5088383838383839,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.48863636363636365,
+    "machine_synapses_per_found_hand_mark": 1.3,
+    "one_to_one_agreement": 0.4987438660749924
+   }
+  },
+  "threshold_0.5_d_16_g_1_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1918,
+    "share_of_hand_marks_found": 0.5878510777269759,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4676681907250163,
+    "share_of_machine_synapses_on_a_mark": 0.556830031282586,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5250260688216892,
+    "machine_synapses_per_found_hand_mark": 1.258888888888889,
+    "one_to_one_agreement": 0.4946900605659338
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 686,
+    "share_of_hand_marks_found": 0.6350515463917525,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4927835051546392,
+    "share_of_machine_synapses_on_a_mark": 0.5641399416909622,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5408163265306123,
+    "machine_synapses_per_found_hand_mark": 1.2954545454545454,
+    "one_to_one_agreement": 0.5156838398436705
+   }
+  },
+  "threshold_0.5_d_16_g_1_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1301,
+    "share_of_hand_marks_found": 0.5186152841280209,
+    "share_of_hand_marks_touched_by_exactly_one": 0.42586544741998694,
+    "share_of_machine_synapses_on_a_mark": 0.6979246733282091,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6518063028439662,
+    "machine_synapses_per_found_hand_mark": 1.2229219143576826,
+    "one_to_one_agreement": 0.5151508939968507
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 447,
+    "share_of_hand_marks_found": 0.5711340206185567,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4618556701030928,
+    "share_of_machine_synapses_on_a_mark": 0.7539149888143176,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7181208053691275,
+    "machine_synapses_per_found_hand_mark": 1.259927797833935,
+    "one_to_one_agreement": 0.5621606407805702
+   }
+  },
+  "threshold_0.5_d_16_g_2_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1917,
+    "share_of_hand_marks_found": 0.6146309601567603,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5617243631613325,
+    "share_of_machine_synapses_on_a_mark": 0.4825247782994262,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.43766301512780387,
+    "machine_synapses_per_found_hand_mark": 1.0945802337938364,
+    "one_to_one_agreement": 0.49199336271947125
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 677,
+    "share_of_hand_marks_found": 0.6577319587628866,
+    "share_of_hand_marks_touched_by_exactly_one": 0.6082474226804123,
+    "share_of_machine_synapses_on_a_mark": 0.4726735598227474,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4298375184638109,
+    "machine_synapses_per_found_hand_mark": 1.0940438871473355,
+    "one_to_one_agreement": 0.5037113099603931
+   }
+  },
+  "threshold_0.5_d_16_g_2_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1642,
+    "share_of_hand_marks_found": 0.5917700849118224,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5486610058785107,
+    "share_of_machine_synapses_on_a_mark": 0.535931790499391,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4835566382460414,
+    "machine_synapses_per_found_hand_mark": 1.0805739514348787,
+    "one_to_one_agreement": 0.5140556801164132
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 584,
+    "share_of_hand_marks_found": 0.6391752577319587,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5917525773195876,
+    "share_of_machine_synapses_on_a_mark": 0.5308219178082192,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4811643835616438,
+    "machine_synapses_per_found_hand_mark": 1.0903225806451613,
+    "one_to_one_agreement": 0.5307591816856592
+   }
+  },
+  "threshold_0.5_d_16_g_2_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1130,
+    "share_of_hand_marks_found": 0.5290659699542782,
+    "share_of_hand_marks_touched_by_exactly_one": 0.496407576747224,
+    "share_of_machine_synapses_on_a_mark": 0.679646017699115,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6035398230088496,
+    "machine_synapses_per_found_hand_mark": 1.0691358024691358,
+    "one_to_one_agreement": 0.5447564875860641
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 382,
+    "share_of_hand_marks_found": 0.5855670103092784,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5484536082474227,
+    "share_of_machine_synapses_on_a_mark": 0.7277486910994765,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6518324607329843,
+    "machine_synapses_per_found_hand_mark": 1.0774647887323943,
+    "one_to_one_agreement": 0.5956911011480505
+   }
+  },
+  "threshold_0.7_d_0_g_0_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2499,
+    "share_of_hand_marks_found": 0.5858915741345526,
+    "share_of_hand_marks_touched_by_exactly_one": 0.3768778576094056,
+    "share_of_machine_synapses_on_a_mark": 0.5406162464985994,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5354141656662665,
+    "machine_synapses_per_found_hand_mark": 1.5306577480490524,
+    "one_to_one_agreement": 0.4423709482091026
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 861,
+    "share_of_hand_marks_found": 0.6350515463917525,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4144329896907217,
+    "share_of_machine_synapses_on_a_mark": 0.5528455284552846,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5447154471544715,
+    "machine_synapses_per_found_hand_mark": 1.5487012987012987,
+    "one_to_one_agreement": 0.4707259953161592
+   }
+  },
+  "threshold_0.7_d_0_g_0_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2104,
+    "share_of_hand_marks_found": 0.5558458523840627,
+    "share_of_hand_marks_touched_by_exactly_one": 0.3775310254735467,
+    "share_of_machine_synapses_on_a_mark": 0.5879277566539924,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5817490494296578,
+    "machine_synapses_per_found_hand_mark": 1.4712103407755581,
+    "one_to_one_agreement": 0.45790238105717185
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 717,
+    "share_of_hand_marks_found": 0.6103092783505155,
+    "share_of_hand_marks_touched_by_exactly_one": 0.422680412371134,
+    "share_of_machine_synapses_on_a_mark": 0.6108786610878661,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.601115760111576,
+    "machine_synapses_per_found_hand_mark": 1.4831081081081081,
+    "one_to_one_agreement": 0.49634851974608163
+   }
+  },
+  "threshold_0.7_d_0_g_0_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1238,
+    "share_of_hand_marks_found": 0.4526453298497714,
+    "share_of_hand_marks_touched_by_exactly_one": 0.33050293925538865,
+    "share_of_machine_synapses_on_a_mark": 0.7584814216478191,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7487883683360258,
+    "machine_synapses_per_found_hand_mark": 1.3737373737373737,
+    "one_to_one_agreement": 0.4585912160593254
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 400,
+    "share_of_hand_marks_found": 0.49072164948453606,
+    "share_of_hand_marks_touched_by_exactly_one": 0.36082474226804123,
+    "share_of_machine_synapses_on_a_mark": 0.835,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.8175,
+    "machine_synapses_per_found_hand_mark": 1.411764705882353,
+    "one_to_one_agreement": 0.5006671187033838
+   }
+  },
+  "threshold_0.7_d_6_g_1_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2229,
+    "share_of_hand_marks_found": 0.5871979098628347,
+    "share_of_hand_marks_touched_by_exactly_one": 0.44154147615937295,
+    "share_of_machine_synapses_on_a_mark": 0.5190668461193361,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5100942126514132,
+    "machine_synapses_per_found_hand_mark": 1.3192436040044493,
+    "one_to_one_agreement": 0.47334868644095196
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 772,
+    "share_of_hand_marks_found": 0.6350515463917525,
+    "share_of_hand_marks_touched_by_exactly_one": 0.48041237113402063,
+    "share_of_machine_synapses_on_a_mark": 0.5310880829015544,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5207253886010362,
+    "machine_synapses_per_found_hand_mark": 1.3409090909090908,
+    "one_to_one_agreement": 0.49975723363728036
+   }
+  },
+  "threshold_0.7_d_6_g_1_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1903,
+    "share_of_hand_marks_found": 0.5564990202482037,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4284781188765513,
+    "share_of_machine_synapses_on_a_mark": 0.5685759327377824,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.558066211245402,
+    "machine_synapses_per_found_hand_mark": 1.295774647887324,
+    "one_to_one_agreement": 0.4847611062210146
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 658,
+    "share_of_hand_marks_found": 0.6103092783505155,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4618556701030928,
+    "share_of_machine_synapses_on_a_mark": 0.5987841945288754,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5866261398176292,
+    "machine_synapses_per_found_hand_mark": 1.3412162162162162,
+    "one_to_one_agreement": 0.5168169945188613
+   }
+  },
+  "threshold_0.7_d_6_g_1_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1156,
+    "share_of_hand_marks_found": 0.46244284781188766,
+    "share_of_hand_marks_touched_by_exactly_one": 0.36969301110385366,
+    "share_of_machine_synapses_on_a_mark": 0.7508650519031141,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7344290657439446,
+    "machine_synapses_per_found_hand_mark": 1.2542372881355932,
+    "one_to_one_agreement": 0.49181752353367125
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 376,
+    "share_of_hand_marks_found": 0.4948453608247423,
+    "share_of_hand_marks_touched_by_exactly_one": 0.38969072164948454,
+    "share_of_machine_synapses_on_a_mark": 0.824468085106383,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.8031914893617021,
+    "machine_synapses_per_found_hand_mark": 1.3041666666666667,
+    "one_to_one_agreement": 0.5247731389116184
+   }
+  },
+  "threshold_0.7_d_6_g_2_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2012,
+    "share_of_hand_marks_found": 0.5885042455911169,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5062050947093403,
+    "share_of_machine_synapses_on_a_mark": 0.4970178926441352,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.481610337972167,
+    "machine_synapses_per_found_hand_mark": 1.1576026637069923,
+    "one_to_one_agreement": 0.4936015346194787
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 684,
+    "share_of_hand_marks_found": 0.6329896907216495,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5628865979381443,
+    "share_of_machine_synapses_on_a_mark": 0.49707602339181284,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4780701754385965,
+    "machine_synapses_per_found_hand_mark": 1.1433224755700326,
+    "one_to_one_agreement": 0.517022995595479
+   }
+  },
+  "threshold_0.7_d_6_g_2_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1717,
+    "share_of_hand_marks_found": 0.5591116917047682,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4918354016982365,
+    "share_of_machine_synapses_on_a_mark": 0.545719277810134,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5276645311589983,
+    "machine_synapses_per_found_hand_mark": 1.1366822429906542,
+    "one_to_one_agreement": 0.5091203800615451
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 572,
+    "share_of_hand_marks_found": 0.6082474226804123,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5422680412371134,
+    "share_of_machine_synapses_on_a_mark": 0.5699300699300699,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5472027972027972,
+    "machine_synapses_per_found_hand_mark": 1.1423728813559322,
+    "one_to_one_agreement": 0.5447242432363577
+   }
+  },
+  "threshold_0.7_d_6_g_2_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1055,
+    "share_of_hand_marks_found": 0.47419986936642716,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4245591116917048,
+    "share_of_machine_synapses_on_a_mark": 0.7355450236966825,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7071090047393365,
+    "machine_synapses_per_found_hand_mark": 1.115702479338843,
+    "one_to_one_agreement": 0.5305611540388955
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 328,
+    "share_of_hand_marks_found": 0.5092783505154639,
+    "share_of_hand_marks_touched_by_exactly_one": 0.46804123711340206,
+    "share_of_machine_synapses_on_a_mark": 0.7987804878048781,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7591463414634146,
+    "machine_synapses_per_found_hand_mark": 1.105263157894737,
+    "one_to_one_agreement": 0.5790668012150332
+   }
+  },
+  "threshold_0.7_d_10_g_1_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2130,
+    "share_of_hand_marks_found": 0.5885042455911169,
+    "share_of_hand_marks_touched_by_exactly_one": 0.45787067276290006,
+    "share_of_machine_synapses_on_a_mark": 0.5220657276995305,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5065727699530517,
+    "machine_synapses_per_found_hand_mark": 1.2819089900110987,
+    "one_to_one_agreement": 0.4809920513920318
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 753,
+    "share_of_hand_marks_found": 0.6350515463917525,
+    "share_of_hand_marks_touched_by_exactly_one": 0.49072164948453606,
+    "share_of_machine_synapses_on_a_mark": 0.5312084993359893,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5192563081009296,
+    "machine_synapses_per_found_hand_mark": 1.3149350649350648,
+    "one_to_one_agreement": 0.5045858874498779
+   }
+  },
+  "threshold_0.7_d_10_g_1_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1826,
+    "share_of_hand_marks_found": 0.558458523840627,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4402351404310908,
+    "share_of_machine_synapses_on_a_mark": 0.5733844468784228,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5553121577217963,
+    "machine_synapses_per_found_hand_mark": 1.2666666666666666,
+    "one_to_one_agreement": 0.49112267431457357
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 643,
+    "share_of_hand_marks_found": 0.6103092783505155,
+    "share_of_hand_marks_touched_by_exactly_one": 0.47216494845360824,
+    "share_of_machine_synapses_on_a_mark": 0.5972006220839814,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.583203732503888,
+    "machine_synapses_per_found_hand_mark": 1.3141891891891893,
+    "one_to_one_agreement": 0.5218429640072678
+   }
+  },
+  "threshold_0.7_d_10_g_1_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1127,
+    "share_of_hand_marks_found": 0.4683213585891574,
+    "share_of_hand_marks_touched_by_exactly_one": 0.38210320052253427,
+    "share_of_machine_synapses_on_a_mark": 0.7524401064773736,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7240461401952085,
+    "machine_synapses_per_found_hand_mark": 1.2301255230125523,
+    "one_to_one_agreement": 0.5002224153839141
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 371,
+    "share_of_hand_marks_found": 0.49690721649484537,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4,
+    "share_of_machine_synapses_on_a_mark": 0.816711590296496,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7924528301886793,
+    "machine_synapses_per_found_hand_mark": 1.2780082987551866,
+    "one_to_one_agreement": 0.5316455696202531
+   }
+  },
+  "threshold_0.7_d_10_g_2_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1881,
+    "share_of_hand_marks_found": 0.589157413455258,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5310254735467015,
+    "share_of_machine_synapses_on_a_mark": 0.5002658160552897,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.47421584263689526,
+    "machine_synapses_per_found_hand_mark": 1.1130820399113082,
+    "one_to_one_agreement": 0.5010154046505844
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 662,
+    "share_of_hand_marks_found": 0.6329896907216495,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5731958762886598,
+    "share_of_machine_synapses_on_a_mark": 0.4984894259818731,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4743202416918429,
+    "machine_synapses_per_found_hand_mark": 1.1205211726384365,
+    "one_to_one_agreement": 0.5190915956542165
+   }
+  },
+  "threshold_0.7_d_10_g_2_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1610,
+    "share_of_hand_marks_found": 0.5604180274330502,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5133899412148922,
+    "share_of_machine_synapses_on_a_mark": 0.5503105590062112,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5198757763975155,
+    "machine_synapses_per_found_hand_mark": 1.097902097902098,
+    "one_to_one_agreement": 0.5166125029300245
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 556,
+    "share_of_hand_marks_found": 0.6082474226804123,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5505154639175258,
+    "share_of_machine_synapses_on_a_mark": 0.5701438848920863,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5413669064748201,
+    "machine_synapses_per_found_hand_mark": 1.1220338983050848,
+    "one_to_one_agreement": 0.5459028586760496
+   }
+  },
+  "threshold_0.7_d_10_g_2_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1010,
+    "share_of_hand_marks_found": 0.48269105160026127,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4480731548007838,
+    "share_of_machine_synapses_on_a_mark": 0.7376237623762376,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.69009900990099,
+    "machine_synapses_per_found_hand_mark": 1.081190798376184,
+    "one_to_one_agreement": 0.5433533696938635
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 327,
+    "share_of_hand_marks_found": 0.5175257731958763,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4845360824742268,
+    "share_of_machine_synapses_on_a_mark": 0.7889908256880734,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7400611620795107,
+    "machine_synapses_per_found_hand_mark": 1.0836653386454183,
+    "one_to_one_agreement": 0.5856396261874727
+   }
+  },
+  "threshold_0.7_d_16_g_1_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 2032,
+    "share_of_hand_marks_found": 0.5911169170476812,
+    "share_of_hand_marks_touched_by_exactly_one": 0.46636185499673416,
+    "share_of_machine_synapses_on_a_mark": 0.531988188976378,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5063976377952756,
+    "machine_synapses_per_found_hand_mark": 1.2629834254143646,
+    "one_to_one_agreement": 0.48555587167868314
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 729,
+    "share_of_hand_marks_found": 0.6350515463917525,
+    "share_of_hand_marks_touched_by_exactly_one": 0.49072164948453606,
+    "share_of_machine_synapses_on_a_mark": 0.5363511659807956,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5157750342935528,
+    "machine_synapses_per_found_hand_mark": 1.3116883116883118,
+    "one_to_one_agreement": 0.5029365315768471
+   }
+  },
+  "threshold_0.7_d_16_g_1_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1751,
+    "share_of_hand_marks_found": 0.5630306988896147,
+    "share_of_hand_marks_touched_by_exactly_one": 0.45003265839320705,
+    "share_of_machine_synapses_on_a_mark": 0.5836664762992576,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5539691604797259,
+    "machine_synapses_per_found_hand_mark": 1.2494199535962878,
+    "one_to_one_agreement": 0.4966210404646613
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 623,
+    "share_of_hand_marks_found": 0.6103092783505155,
+    "share_of_hand_marks_touched_by_exactly_one": 0.47216494845360824,
+    "share_of_machine_synapses_on_a_mark": 0.6019261637239165,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5778491171749599,
+    "machine_synapses_per_found_hand_mark": 1.3108108108108107,
+    "one_to_one_agreement": 0.5196884642903296
+   }
+  },
+  "threshold_0.7_d_16_g_1_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1108,
+    "share_of_hand_marks_found": 0.47811887655127366,
+    "share_of_hand_marks_touched_by_exactly_one": 0.39386022207707383,
+    "share_of_machine_synapses_on_a_mark": 0.7563176895306859,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7102888086642599,
+    "machine_synapses_per_found_hand_mark": 1.2172131147540983,
+    "one_to_one_agreement": 0.5067332400437582
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 366,
+    "share_of_hand_marks_found": 0.511340206185567,
+    "share_of_hand_marks_touched_by_exactly_one": 0.4144329896907217,
+    "share_of_machine_synapses_on_a_mark": 0.8224043715846995,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7814207650273224,
+    "machine_synapses_per_found_hand_mark": 1.2661290322580645,
+    "one_to_one_agreement": 0.5416156324784714
+   }
+  },
+  "threshold_0.7_d_16_g_2_size_15": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1758,
+    "share_of_hand_marks_found": 0.5917700849118224,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5434356629653821,
+    "share_of_machine_synapses_on_a_mark": 0.5096700796359499,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4681456200227531,
+    "machine_synapses_per_found_hand_mark": 1.0916114790286975,
+    "one_to_one_agreement": 0.5029887951859003
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 629,
+    "share_of_hand_marks_found": 0.6329896907216495,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5814432989690722,
+    "share_of_machine_synapses_on_a_mark": 0.49920508744038156,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.4578696343402226,
+    "machine_synapses_per_found_hand_mark": 1.1074918566775245,
+    "one_to_one_agreement": 0.5123100505270329
+   }
+  },
+  "threshold_0.7_d_16_g_2_size_40": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 1517,
+    "share_of_hand_marks_found": 0.56629653821032,
+    "share_of_hand_marks_touched_by_exactly_one": 0.527106466361855,
+    "share_of_machine_synapses_on_a_mark": 0.5603164139749506,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5121951219512195,
+    "machine_synapses_per_found_hand_mark": 1.0795847750865053,
+    "one_to_one_agreement": 0.5195438241515681
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 528,
+    "share_of_hand_marks_found": 0.6082474226804123,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5587628865979382,
+    "share_of_machine_synapses_on_a_mark": 0.5700757575757576,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.5208333333333334,
+    "machine_synapses_per_found_hand_mark": 1.1084745762711865,
+    "one_to_one_agreement": 0.5391318187243863
+   }
+  },
+  "threshold_0.7_d_16_g_2_size_80": {
+   "first_half": {
+    "hand_marks": 1531,
+    "machine_synapses_in_named_cells": 981,
+    "share_of_hand_marks_found": 0.4970607446113651,
+    "share_of_hand_marks_touched_by_exactly_one": 0.46701502286087526,
+    "share_of_machine_synapses_on_a_mark": 0.744138634046891,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.6707441386340469,
+    "machine_synapses_per_found_hand_mark": 1.0696452036793693,
+    "one_to_one_agreement": 0.5506395375035185
+   },
+   "second_half": {
+    "hand_marks": 485,
+    "machine_synapses_in_named_cells": 319,
+    "share_of_hand_marks_found": 0.534020618556701,
+    "share_of_hand_marks_touched_by_exactly_one": 0.5030927835051546,
+    "share_of_machine_synapses_on_a_mark": 0.7931034482758621,
+    "share_of_machine_synapses_on_exactly_one_mark": 0.7115987460815048,
+    "machine_synapses_per_found_hand_mark": 1.0772200772200773,
+    "one_to_one_agreement": 0.5894503833853915
+   }
+  }
+ },
+ "settings_chosen": {
+  "threshold": 0.7,
+  "d": 16,
+  "g": 2,
+  "minimum_size": 80,
+  "on_first_half": {
+   "hand_marks": 1531,
+   "machine_synapses_in_named_cells": 981,
+   "share_of_hand_marks_found": 0.4970607446113651,
+   "share_of_hand_marks_touched_by_exactly_one": 0.46701502286087526,
+   "share_of_machine_synapses_on_a_mark": 0.744138634046891,
+   "share_of_machine_synapses_on_exactly_one_mark": 0.6707441386340469,
+   "machine_synapses_per_found_hand_mark": 1.0696452036793693,
+   "one_to_one_agreement": 0.5506395375035185
+  },
+  "on_second_half": {
+   "hand_marks": 485,
+   "machine_synapses_in_named_cells": 319,
+   "share_of_hand_marks_found": 0.534020618556701,
+   "share_of_hand_marks_touched_by_exactly_one": 0.5030927835051546,
+   "share_of_machine_synapses_on_a_mark": 0.7931034482758621,
+   "share_of_machine_synapses_on_exactly_one_mark": 0.7115987460815048,
+   "machine_synapses_per_found_hand_mark": 1.0772200772200773,
+   "one_to_one_agreement": 0.5894503833853915
+  }
+ },
+ "amendment_1_units_at_their_chosen_setting": {
+  "first_half": {
+   "hand_marks": 1531,
+   "machine_synapses_in_named_cells": 1482,
+   "share_of_hand_marks_found": 0.4977139124755062,
+   "share_of_hand_marks_touched_by_exactly_one": 0.35336381450032656,
+   "share_of_machine_synapses_on_a_mark": 0.7071524966261808,
+   "share_of_machine_synapses_on_exactly_one_mark": 0.6963562753036437,
+   "machine_synapses_per_found_hand_mark": 1.3976377952755905,
+   "one_to_one_agreement": 0.4688242362561373
+  },
+  "second_half": {
+   "hand_marks": 485,
+   "machine_synapses_in_named_cells": 498,
+   "share_of_hand_marks_found": 0.5525773195876289,
+   "share_of_hand_marks_touched_by_exactly_one": 0.3958762886597938,
+   "share_of_machine_synapses_on_a_mark": 0.7690763052208835,
+   "share_of_machine_synapses_on_exactly_one_mark": 0.7550200803212851,
+   "machine_synapses_per_found_hand_mark": 1.4328358208955223,
+   "one_to_one_agreement": 0.5194117477767863
+  }
+ },
+ "partner_rules_tried": {
+  "k_6_f_0.1": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.8981958762886598,
+    "share_of_table_partners_found": 0.6638095238095238,
+    "agreement": 0.7634173055859803,
+    "partners_given": 776
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9267399267399268,
+    "share_of_table_partners_found": 0.6710875331564987,
+    "agreement": 0.7784615384615385,
+    "partners_given": 273
+   }
+  },
+  "k_6_f_0.2": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9246676514032496,
+    "share_of_table_partners_found": 0.5961904761904762,
+    "agreement": 0.7249565720903299,
+    "partners_given": 677
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9462809917355371,
+    "share_of_table_partners_found": 0.6074270557029178,
+    "agreement": 0.7399030694668821,
+    "partners_given": 242
+   }
+  },
+  "k_6_f_0.3": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9316666666666666,
+    "share_of_table_partners_found": 0.5323809523809524,
+    "agreement": 0.6775757575757576,
+    "partners_given": 600
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.946078431372549,
+    "share_of_table_partners_found": 0.5119363395225465,
+    "agreement": 0.6643717728055077,
+    "partners_given": 204
+   }
+  },
+  "k_10_f_0.1": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.895152198421646,
+    "share_of_table_partners_found": 0.7561904761904762,
+    "agreement": 0.8198244708311823,
+    "partners_given": 887
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9198717948717948,
+    "share_of_table_partners_found": 0.7612732095490716,
+    "agreement": 0.8330914368650219,
+    "partners_given": 312
+   }
+  },
+  "k_10_f_0.2": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.927536231884058,
+    "share_of_table_partners_found": 0.6704761904761904,
+    "agreement": 0.7783305693753455,
+    "partners_given": 759
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9448529411764706,
+    "share_of_table_partners_found": 0.6816976127320955,
+    "agreement": 0.7919876733436055,
+    "partners_given": 272
+   }
+  },
+  "k_10_f_0.3": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9394409937888198,
+    "share_of_table_partners_found": 0.5761904761904761,
+    "agreement": 0.7142857142857143,
+    "partners_given": 644
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9493670886075949,
+    "share_of_table_partners_found": 0.596816976127321,
+    "agreement": 0.7328990228013029,
+    "partners_given": 237
+   }
+  },
+  "k_16_f_0.1": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.8767967145790554,
+    "share_of_table_partners_found": 0.8133333333333334,
+    "agreement": 0.8438735177865614,
+    "partners_given": 974
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9101449275362319,
+    "share_of_table_partners_found": 0.8328912466843501,
+    "agreement": 0.8698060941828255,
+    "partners_given": 345
+   }
+  },
+  "k_16_f_0.2": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9196102314250914,
+    "share_of_table_partners_found": 0.719047619047619,
+    "agreement": 0.8070550507749867,
+    "partners_given": 821
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9421768707482994,
+    "share_of_table_partners_found": 0.7347480106100795,
+    "agreement": 0.8256333830104322,
+    "partners_given": 294
+   }
+  },
+  "k_16_f_0.3": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9473684210526315,
+    "share_of_table_partners_found": 0.6,
+    "agreement": 0.7346938775510204,
+    "partners_given": 665
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9508196721311475,
+    "share_of_table_partners_found": 0.6153846153846154,
+    "agreement": 0.7471819645732689,
+    "partners_given": 244
+   }
+  }
+ },
+ "partner_rule_chosen": {
+  "k": 16,
+  "f": 0.1,
+  "on_first_half": {
+   "share_of_machine_partners_in_the_table": 0.8767967145790554,
+   "share_of_table_partners_found": 0.8133333333333334,
+   "agreement": 0.8438735177865614,
+   "partners_given": 974
+  },
+  "on_second_half": {
+   "share_of_machine_partners_in_the_table": 0.9101449275362319,
+   "share_of_table_partners_found": 0.8328912466843501,
+   "agreement": 0.8698060941828255,
+   "partners_given": 345
+  },
+  "machine_synapses_used_to_choose": 885
+ },
+ "detector_errors_for_the_benchmark": {
+  "share_found": 0.534020618556701,
+  "false_per_true_found": 0.26086956521739124,
+  "measured_on": "second half of the sections, which played no part in choosing the settings"
+ },
+ "gates": {
+  "mean_purity_of_a_cell_name": {
+   "needs_at_least": 0.95,
+   "value": 1.0,
+   "passes": true
+  },
+  "share_of_hand_marks_found": {
+   "needs_at_least": 0.3,
+   "value": 0.534020618556701,
+   "passes": true
+  },
+  "share_of_machine_synapses_on_a_mark": {
+   "needs_at_least": 0.5,
+   "value": 0.7931034482758621,
+   "passes": true
+  },
+  "share_of_machine_partners_in_the_table": {
+   "needs_at_least": 0.8,
+   "value": 0.9101449275362319,
+   "passes": true
+  }
+ },
+ "usable": true,
+ "seconds": 343.9
+}

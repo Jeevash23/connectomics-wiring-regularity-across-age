@@ -1,0 +1,112 @@
+{
+ "label": "Exploratory, Dataset 6 only. The lead under the error bounds of our measure.",
+ "couples_newborn": 234,
+ "couples_other": 134,
+ "sd_n_weighted_of_c": {
+  "newborn": 0.08231957535283667,
+  "other": 0.1469340150752553
+ },
+ "sigma_star": {
+  "value": 0.05525038309658206,
+  "interval": [
+   0.0,
+   0.08405289636824521
+  ],
+  "share_of_resamples_with_no_positive_solution": 0.159,
+  "note": "equal error sd of c at which b/(1 - sigma^2/var) is the same in both groups"
+ },
+ "b_as_measured": {
+  "newborn": 0.22005466655056216,
+  "other": 0.3438212219361315
+ },
+ "b_corrected_under_each_error": {
+  "odd_even_lower_bound": {
+   "error_sd_used": {
+    "newborn": 0.013858060879905909,
+    "other": 0.021598730680495833
+   },
+   "reliability": {
+    "newborn": 0.9716600756303118,
+    "other": 0.9783921395676415
+   },
+   "b_corrected": {
+    "newborn": 0.22647289115775765,
+    "other": 0.35141453823215363
+   },
+   "b_corrected_interval": {
+    "newborn": [
+     0.05805277923888622,
+     0.41386697822887264
+    ],
+    "other": [
+     0.20979378296453402,
+     0.4938490638801786
+    ]
+   },
+   "difference_other_minus_newborn": 0.12494164707439598,
+   "difference_interval": [
+    -0.1173614403700822,
+    0.35251146237359743
+   ]
+  },
+  "authors_table_bound_if_independent": {
+   "error_sd_used": {
+    "newborn": 0.030136600485559696,
+    "other": 0.043822386970946495
+   },
+   "reliability": {
+    "newborn": 0.8659760915860181,
+    "other": 0.9110497103187065
+   },
+   "b_corrected": {
+    "newborn": 0.25411171126853677,
+    "other": 0.3773901885286312
+   },
+   "b_corrected_interval": {
+    "newborn": [
+     0.0648579571069117,
+     0.4775655327391766
+    ],
+    "other": [
+     0.22512193324738308,
+     0.5339158529500316
+    ]
+   },
+   "difference_other_minus_newborn": 0.12327847726009444,
+   "difference_interval": [
+    -0.15893434833334572,
+    0.3761587395783174
+   ]
+  },
+  "review_0.076": {
+   "error_sd_used": {
+    "newborn": 0.076,
+    "other": 0.076
+   },
+   "reliability": {
+    "newborn": 0.14764415889416682,
+    "other": 0.7324638381657966
+   },
+   "b_corrected": {
+    "newborn": 1.490439365828892,
+    "other": 0.46940368113887143
+   },
+   "b_corrected_interval": {
+    "newborn": [
+     0.21727169207946612,
+     20.942493651571198
+    ],
+    "other": [
+     0.2801399202013836,
+     0.693025414377466
+    ]
+   },
+   "difference_other_minus_newborn": -1.0210356846900206,
+   "difference_interval": [
+    -20.465397966135022,
+    0.26726681910949573
+   ]
+  }
+ },
+ "run_at": "2026-11-29 23:42:22 +0530"
+}

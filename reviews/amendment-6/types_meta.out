@@ -1,0 +1,153 @@
+type_ann name ncells_total pairs class reference
+celltype60 INCM 2 1 Interneuron | Bezares-Calderon et al. 2018
+celltype53 INCrossbow 2 1 Interneuron | Bezares-Calderon et al. 2018
+celltype72 INFVa-pyg 2 1 Interneuron | Shahidi et al. 2015
+celltype194 INMBdesc3 2 1 Interneuron | this study
+celltype185 INMBdescFMRF 2 1 Interneuron | this study
+celltype75 INMC3 2 1 Interneuron | this study
+celltype144 INUturn 2 1 Interneuron | this study
+celltype192 INUturnMB 2 1 Interneuron | this study
+celltype55 INarc1 2 1 Interneuron | Bezares-Calderon et al. 2018    Randel et al. 2015 Shahidi et al. 2015
+celltype56 INarc2 2 1 Interneuron | Shahidi et al. 2015
+celltype105 INbackcross3 6 2 Interneuron | this study
+celltype76 INbiax 2 1 Interneuron | this study
+celltype109 INbiaxH 5 1 Interneuron | this study
+celltype180 INbiaxHmid 2 1 Interneuron | this study
+celltype70 INchaeMech 2 1 Interneuron | this study
+celltype158 INcomm-DownL 2 1 Interneuron | Bezares-Calderon et al. 2018
+celltype155 INcomm-Upcross 9 1 Interneuron | Bezares-Calderon et al. 2018
+celltype146 INcomm-Upstairs 13 1 Interneuron | Bezares-Calderon et al. 2018
+celltype177 INcommdescFVa 2 1 Interneuron | this study
+celltype176 INcosplit 2 1 Interneuron | this study
+celltype22 INdecussPre 2 1 Interneuron | this study
+celltype152 INdecussfoot 2 1 Interneuron | this study
+celltype153 INdecusshook 2 1 Interneuron | this study
+celltype175 INdescLuqinPDF 2 1 Interneuron | this study
+celltype188 INexsn 2 1 Interneuron | this study
+celltype193 INface 2 1 Interneuron | this study
+celltype119 INhook 2 1 Interneuron | this study
+celltype183 INhorn 2 1 Interneuron | this study
+celltype160 INlasso-postSN 2 1 Interneuron | this study
+celltype150 INleucoPU 2 1 Interneuron | Shahidi et al. 2015
+celltype174 INmus 2 1 Interneuron | this study
+celltype154 INpreLadder 4 2 Interneuron | this study
+celltype4 INpreSer 2 1 Interneuron | this study
+celltype58 INrope 2 1 Interneuron | Bezares-Calderon et al. 2018
+celltype149 INsplitBronto 2 1 Interneuron | this study
+celltype74 INsplitCRATO 2 1 Interneuron | Bezares-Calderon et al. 2018
+celltype79 INsplitPB 16 1 Interneuron | this study
+celltype77 INsplitPB-RF/Ya 2 1 Interneuron | Shahidi et al. 2015
+celltype78 INsplitPBant 2 1 Interneuron | this study
+celltype157 INsplitVent 2 1 Interneuron | this study
+celltype191 INtorii 2 1 Interneuron | Bezares-Calderon et al. 2018
+celltype_non_neuronal30 InterparaGland 4 1 gland cell | this study
+celltype59 Loop 2 1 Motoneuron | Bezares-Calderon et al. 2018  Veraszto et al. 2017
+celltype87 MC3cover 2 1 Motoneuron | this study
+celltype85 MN1 2 1 Motoneuron | Veraszto et al. 2017  Randel et al. 2015
+celltype86 MN2 2 1 Motoneuron | Veraszto et al. 2017  Randel et al. 2015
+celltype84 MN3 2 1 Motoneuron | Veraszto et al. 2017  Randel et al. 2015
+celltype156 MNacic 3 1 Motoneuron | Bezares-Calderon et al. 2018
+celltype69 MNacicX 3 1 Motoneuron | this study
+celltype164 MNakro 2 1 Motoneuron | this study
+celltype19 MNant 2 1 Motoneuron | Bezares-Calderon et al. 2018  Veraszto et al. 2017  Randel et al. 2015
+celltype181 MNantelope 3 1 Motoneuron | this study
+celltype63 MNbiramous 6 3 Motoneuron | Bezares-Calderon et al. 2018
+celltype67 MNbow 2 1 Motoneuron | Bezares-Calderon et al. 2018
+celltype65 MNcrab 4 2 Motoneuron | Bezares-Calderon et al. 2018
+celltype166 MNgland-head 2 1 Motoneuron | this study
+celltype66 MNhose 6 3 Motoneuron | Bezares-Calderon et al. 2018
+celltype151 MNladder 2 1 Motoneuron | this study
+celltype106 MNmouth 2 1 Motoneuron | Bezares-Calderon et al. 2018
+celltype107 MNob-ipsi 4 2 Motoneuron | this study
+celltype128 MNpostv 4 2 Motoneuron | this study
+celltype62 MNspider-post 5 1 Motoneuron | Bezares-Calderon et al. 2018
+celltype61 MNspiderATO-ant 4 2 Motoneuron | Bezares-Calderon et al. 2018
+celltype47 MNspinning 2 1 Motoneuron | this study
+celltype37 MS3 2 1 Sensory neuron | Bezares-Calderon et al. 2018
+celltype38 MS5 2 1 Sensory neuron | Bezares-Calderon et al. 2018
+celltype_non_neuronal43 MUSac-neuDy 4 1 muscle | Bezares-Calderon et al. 2018      Jasek et al. 2022
+celltype_non_neuronal77 MUSax 12 2 muscle | Bezares-Calderon et al. 2018      Jasek et al. 2022
+celltype_non_neuronal73 MUSchae-Are 6 1 muscle | Bezares-Calderon et al. 2018      Jasek et al. 2022
+celltype_non_neuronal61 MUSobP-noty 6 3 muscle | Bezares-Calderon et al. 2018      Jasek et al. 2022
+celltype39 SN-ASTC 2 1 Sensory neuron | Williams et al. 2017
+celltype103 SN-DLSO1.0 2 1 Sensory neuron | this study
+celltype172 SN-DLSO1.1NP 2 1 Sensory neuron | this study
+celltype28 SN-DLSO1.2 2 1 Sensory neuron | Williams et al. 2017    Shahidi et al. 2015
+celltype30 SN-DLSO1.2-1 2 1 Sensory neuron | this study
+celltype40 SN-DLSO3-PDF 2 1 Sensory neuron | Shahidi et al. 2015
+celltype46 SN-MIP1 2 1 Sensory neuron | Williams et al. 2017
+celltype110 SN-NS1 2 1 Sensory neuron | Williams et al. 2017
+celltype113 SN-NS15 2 1 Sensory neuron | Williams et al. 2017
+celltype139 SN-NS16 2 1 Sensory neuron | Williams et al. 2017
+celltype138 SN-NS18 2 1 Sensory neuron | Williams et al. 2017
+celltype133 SN-NS19 2 1 Sensory neuron | Williams et al. 2017
+celltype134 SN-NS20 2 1 Sensory neuron | Williams et al. 2017
+celltype137 SN-NS27 2 1 Sensory neuron | Williams et al. 2017
+celltype136 SN-NS29 2 1 Sensory neuron | Williams et al. 2017
+celltype130 SN-NS5 2 1 Sensory neuron | Williams et al. 2017
+celltype48 SN-WLD 2 1 Sensory neuron | Williams et al. 2017
+celltype143 SNFVa 4 2 Sensory neuron | Shahidi et al. 2015
+celltype24 SNMIP-vc 2 1 Sensory neuron | Shahidi et al. 2015
+celltype27 SNPDF-dcl1 2 1 Sensory neuron | Shahidi et al. 2015
+celltype115 SNPDF-pyg 2 1 Sensory neuron | Shahidi et al. 2015
+celltype141 SNadNS22 2 1 Sensory neuron | this study
+celltype26 SNantlerPDF 2 1 Sensory neuron | this study
+celltype50 SNbicil 2 1 Sensory neuron | this study
+celltype148 SNblunt 2 1 Sensory neuron | this study
+celltype168 SNbronto 2 1 Sensory neuron | this study
+celltype16 SNgolden 2 1 Sensory neuron | this study
+celltype18 SNhook 2 1 Sensory neuron | this study
+celltype17 SNhorn 2 1 Sensory neuron | this study
+celltype20 SNlasso 2 1 Sensory neuron | this study
+celltype15 SNnuchBx 2 1 Sensory neuron | Shahidi et al. 2015
+celltype170 SNpygM 2 1 Sensory neuron | this study
+celltype187 SNtorii 2 1 Sensory neuron | this study
+celltype8 Ser-h1 2 1 Motoneuron | Veraszto et al. 2017
+celltype142 Ser-tr1 2 1 Motoneuron | Veraszto et al. 2017
+celltype101 VentralpygCR2 21 1 Sensory neuron | Bezares-Calderon et al. 2018
+celltype34 eyespot-PRCR1 2 1 Sensory neuron | Randel et al. 2015
+celltype33 eyespot-PRCR3 2 1 Sensory neuron | Veraszto et al. 2017  Randel et al. 2015
+celltype_non_neuronal15 flat-glia 21 1 glia cell | Bezares-Calderon et al. 2018      Jasek et al. 2022
+celltype92 hPUc1 2 1 Sensory neuron | Bezares-Calderon et al. 2018
+celltype81 interparaPM1 4 1 Sensory neuron | Bezares-Calderon et al. 2018
+celltype_non_neuronal7 spinGland 4 2 gland cell | this study
+pairs by class {'Interneuron': 43, 'gland cell': 3, 'Motoneuron': 32, 'Sensory neuron': 41, 'muscle': 7, 'glia cell': 1}
+pairs by reference {'earlier': 69, 'this study/empty': 58}
+couples n>=2 by (sender class, receiver class)
+  ('Interneuron', 'Motoneuron') 82
+  ('Interneuron', 'Interneuron') 51
+  ('Motoneuron', 'Motoneuron') 44
+  ('Sensory neuron', 'Interneuron') 39
+  ('Sensory neuron', 'Motoneuron') 34
+  ('Sensory neuron', 'Sensory neuron') 23
+  ('Motoneuron', 'Interneuron') 21
+  ('Interneuron', 'Sensory neuron') 10
+  ('Motoneuron', 'muscle') 5
+  ('Motoneuron', 'Sensory neuron') 3
+  ('Motoneuron', 'glia cell') 2
+  ('Motoneuron', 'gland cell') 2
+  ('Sensory neuron', 'glia cell') 1
+couples per cluster: [21, 12, 11, 10, 9, 9, 9, 8, 8, 8, 8, 7, 7, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+couples per receiving type: [16, 12, 11, 10, 9, 9, 9, 9, 8, 8, 7, 7, 7, 7, 7, 7, 7, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4] n receiving types 81
+SF1 reference values (counts):
+   'this study' 105
+   'Bezares-Calderon et al. 2018' 42
+   'Jasek et al. 2022' 39
+   'Bezares-Calderon et al. 2018      Jasek et al. 2022' 34
+   'Williams et al. 2017' 26
+   'Shahidi et al. 2015' 12
+   'Randel et al. 2015' 9
+   'Veraszto et al. 2017' 5
+   'Veraszto et al. 2017  Randel et al. 2015' 4
+   'Williams et al. 2017    Shahidi et al. 2015' 3
+   'Bezares-Calderon et al. 2018  Veraszto et al. 2017  Randel et al. 2015' 2
+   'Bezares-Calderon et al. 2018  Veraszto et al. 2017' 2
+   'Veraszto et al. 2017    Jasek et al. 2022' 2
+   'Bezares-Calderon et al. 2018    Randel et al. 2015  Jasek et al. 2022' 2
+   'Veraszto et al. 2018' 1
+   'Veraszto et al. 2017   Shahidi et al. 2015' 1
+   'Bezares-Calderon et al. 2018  Veraszto et al. 2017   Shahidi et al. 2015' 1
+   'Bezares-Calderon et al. 2018    Randel et al. 2015 Shahidi et al. 2015' 1
+   'Veraszto et al. 2018  Shahidi et al. 2015' 1
+   'Bezares-Calderon et al. 2018  Veraszto et al. 2017    Jasek et al. 2022' 1
+   'Bezares-Calderon et al. 2018  Veraszto et al. 2017  Randel et al. 2015  Jasek et al. 2022' 1

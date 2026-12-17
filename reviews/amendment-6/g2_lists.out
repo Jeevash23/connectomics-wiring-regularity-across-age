@@ -1,0 +1,4 @@
+type->type pooled synapses, partner listed: n=245 min=5 median=22
+not listed: n=2078 max=10 median=1; not listed with >=10: 14
+listed partners with pooled <10: 10
+rank of listed partners among a type's outputs (0=strongest): Counter({0: 102, 1: 54, 2: 34, 3: 22, 4: 15, 5: 9, 6: 3, 7: 3, 8: 1, 9: 1, 10: 1})

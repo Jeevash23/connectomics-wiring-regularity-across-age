@@ -1,0 +1,28 @@
+{
+ "U2 animals": {
+  "scrambles": 300,
+  "couples_with_two_or_more": 1030,
+  "verdicts": {
+   "more regular than chance": 8,
+   "less regular than chance": 6,
+   "not told apart from chance": 286
+  },
+  "mean_D": 0.9957835257149232,
+  "sd_D": 0.06127084054938764,
+  "share_called_more_regular": 0.02666666666666667,
+  "share_called_less_regular": 0.02
+ },
+ "M2 animals": {
+  "scrambles": 300,
+  "couples_with_two_or_more": 993,
+  "verdicts": {
+   "more regular than chance": 3,
+   "less regular than chance": 1,
+   "not told apart from chance": 296
+  },
+  "mean_D": 0.9933726326927037,
+  "sd_D": 0.05043109049920843,
+  "share_called_more_regular": 0.01,
+  "share_called_less_regular": 0.0033333333333333335
+ }
+}

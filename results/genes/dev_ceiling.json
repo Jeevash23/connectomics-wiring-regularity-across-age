@@ -1,0 +1,41 @@
+{
+ "label": "Development look 1. Is a pair's tightness a stable property? Development neuron types only. Exploratory.",
+ "rows": {
+  "rows": 858,
+  "rows_sealed": 2270,
+  "rows_outside_the_type_universe": 253
+ },
+ "pairs_in_both_sets": 93,
+ "rows_per_pair_in_a_set": {
+  "median": 4.0,
+  "quartiles": [
+   2.0,
+   5.0
+  ]
+ },
+ "tightness_of_all_rows": {
+  "set_A": 0.5086347672400099,
+  "set_B": 0.5014459739413439,
+  "newborn": 0.46872475304505096,
+  "other": 0.7234244122984422
+ },
+ "L1_gap_loose_minus_tight_in_the_other_set": {
+  "value": 0.18619660404120345,
+  "interval": [
+   0.05979361049157491,
+   0.340365046180601
+  ]
+ },
+ "L2_shuffled_inside_strata_of_newborn_and_strength": {
+  "middle": 0.0173275700789704,
+  "range": [
+   -0.12066965254147234,
+   0.1819908121806858
+  ],
+  "share_of_shuffles_at_or_above_seen": 0.02048975512243878
+ },
+ "L3_gap_by_mean_total_weak_minus_strong": 0.06471298060918437,
+ "L3_gap_by_newborn_other_minus_newborn": 0.12400146357098651,
+ "seconds": 3.1,
+ "run_at": "2026-11-29 23:33:36 +0530"
+}

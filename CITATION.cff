@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the preprint (link to be added when it is posted) and this repository."
+title: "Left and right copies of nerve-ring connections in normally developing C. elegans carry more similar synapse numbers than binomial chance: code, frozen records and results"
+abstract: "Code, frozen protocols, freeze records and results of a study of left-right regularity of synapse counts in nematode connectomes, with tests by hand-scored and machine-scored counts, measured contact and a second kind of animal."
+authors:
+  - family-names: Jeevash
+    given-names: Richard
+    affiliation: "Independent researcher"
+    email: jeevash@richardjeevash.com
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/Jeevash23/connectomics-wiring-regularity-across-age"
+# PLACEHOLDER: add the data deposit DOI once it exists, in the form
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.0000000"
+#     description: "Data deposit with the detector outputs"
+keywords:
+  - connectomics
+  - Caenorhabditis elegans
+  - synapse counts
+  - left-right symmetry
+  - pre-registration

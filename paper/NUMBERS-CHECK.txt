@@ -1,0 +1,179 @@
+     source                                               what                                       expected string
+ok   results/discovery_core.json                          Table 1 ages                               2 (5) | 3 (8) | 4 (16) | 5 (23) | 6 (27) | 7 (adult) | 8 (adult) |
+ok   results/discovery_core.json                          Table 1 newborn row                        | Present in the newborn | 0.39 | 0.45 | 0.51 | 0.49 | 0.43 | 0.72 | 0.58 |
+ok   results/discovery_core.json                          Table 1 other row                          | Absent from the newborn | 0.48 | 0.66 | 0.69 | 0.92 | 0.77 | 1.08 | 0.93 |
+ok   results/discovery_core.json                          adults pooled, newborn                     gave 0.64 (0.54 to 0.77) for the newborn's connections and 1.00 (0.81 to 1.24) for the others
+ok   results/discovery_core.json                          adults pooled, matched gap                 shrank to 0.12 (−0.15 to 0.45)
+ok   results/discovery_core.json                          animals 2 against 3                        Animals 2 and 3 compared with each other gave 0.45 (0.38 to 0.52)
+ok   results/discovery_core.json                          own sides of animals 2 and 3               (0.39 and 0.45)
+ok   results/discovery_core.json                          adults against each other                  two adults compared with each other gave 0.88 (0.64 to 1.16)
+ok   results/discovery_core.json                          Table B1 first group ages                  birth to 8 h
+ok   results/discovery_core.json                          Table B1 second group ages                 (16 to 27 h)
+ok   results/stage_A.json                                 H1 and H2 overall                          H1 and H2 are each partly supported
+ok   results/stage_A.json                                 Table 2 White et al. 1986, N2U and JSH     | White et al. 1986, N2U and JSH | 
+ok   results/stage_A.json                                 Table 2 values White et al. 1986, N2U and JSH | 0.63 (0.51 to 0.78) | 488 | more regular than chance | 0.87 (0.67 to 1.11) |
+ok   results/stage_A.json                                 Table 2 N2U alone, adult                   | N2U alone, adult | 
+ok   results/stage_A.json                                 Table 2 values N2U alone, adult            | 0.61 (0.50 to 0.75) | 240 | more regular than chance | 0.82 (0.64 to 1.04) |
+ok   results/stage_A.json                                 Table 2 JSH alone, fourth larval stage     | JSH alone, fourth larval stage | 
+ok   results/stage_A.json                                 Table 2 values JSH alone, fourth larval stage | 0.64 (0.41 to 0.88) | 248 | more regular than chance | 0.92 (0.63 to 1.28) |
+ok   results/stage_A.json                                 Table 2 Cook et al. 2025, two *P. pacificus* adults | Cook et al. 2025, two *P. pacificus* adults | 
+ok   results/stage_A.json                                 Table 2 values Cook et al. 2025, two *P. pacificus* adults | 0.94 (0.76 to 1.16) | 301 | not told apart from chance | 1.31 (1.06 to 1.63) |
+ok   results/stage_A.json                                 Table 2 Yim et al. 2024, *C. elegans* dauer | Yim et al. 2024, *C. elegans* dauer | 
+ok   results/stage_A.json                                 Table 2 values Yim et al. 2024, *C. elegans* dauer | 0.99 (0.76 to 1.22) | 251 | not told apart from chance | 1.12 (0.98 to 1.28) |
+ok   results/stage_A.json                                 abstract White                             dispersion of 0.63 (95% interval 0.51 to 0.78)
+ok   results/stage_A.json                                 White pooled in text                       0.63 (0.51 to 0.78) over 488 couples
+ok   results/stage_A.json                                 White chance test                          chance test of 0.0005
+ok   results/stage_A.json                                 Pristionchus and dauer in text             0.94 (0.76 to 1.16) and the dauer gave 0.99 (0.76 to 1.22)
+ok   results/stage_A.json                                 abstract Pristionchus                      *Pristionchus pacificus* (0.94)
+ok   results/stage_A.json                                 abstract dauer                             arrested larval stage (0.99)
+ok   results/stage_A.json                                 White gap H2                               gap of 0.24 (0.01 to 0.49)
+ok   results/stage_A.json                                 Pristionchus other connections             less regular than chance, at 1.31 (1.06 to 1.63)
+ok   results/stage_A.json                                 White matched gap                          0.12 (−0.17 to 0.56) for the White team
+ok   results/stage_A.json                                 two-sided evenness, newborn's              (0.60 in each animal, chance test 0.0005)
+ok   results/stage_A.json                                 two-sided evenness, others                 (0.55 in N2U and 0.67 in JSH)
+ok   results/stage_A.json                                 JSH against N2U                            the newborn's connections gave 0.73 (0.59 to 0.87)
+ok   results/stage_A.json                                 N2U against adults 7 and 8                 N2U against the two discovery adults gave 1.15 (0.96 to 1.36) and 1.53 (1.04 to 2.16)
+ok   results/stage_A.json                                 JSH against animal 6                       JSH against discovery animal 6 gave 0.85 (0.61 to 1.13)
+ok   results/stage_A.json                                 dauer against animal 6                     the dauer against animal 6 gave 1.18 (0.97 to 1.47)
+ok   results/stage_A.json                                 cross-team verdicts                        at chance or looser
+ok   results/stage_A.json                                 Pristionchus 14 against 15                 gave 1.42, also looser
+ok   results/stage_A.json                                 adult minus larva, White                   the adult minus the larva gave −0.03 (−0.30 to 0.25)
+ok   results/stage_A.json                                 Table 4 H1 White et al. 1986               | White et al. 1986 | 0.63 (0.51 to 0.78) | supported |
+ok   results/stage_A.json                                 Table 4 H2 White et al. 1986               | White et al. 1986 | gap 0.24 (0.01 to 0.49) | supported |
+ok   results/stage_A.json                                 Table 4 H1 Cook et al. 2025                | Cook et al. 2025 | 0.94 (0.76 to 1.16) | not established |
+ok   results/stage_A.json                                 Table 4 H2 Cook et al. 2025                | Cook et al. 2025 | gap 0.37 (0.01 to 0.74) | supported |
+ok   results/stage_A.json                                 Table 4 H1 Yim et al. 2024                 | Yim et al. 2024 | 0.99 (0.76 to 1.22) | not established |
+ok   results/stage_A.json                                 Table 4 H2 Yim et al. 2024                 | Yim et al. 2024 | gap 0.14 (−0.13 to 0.38) | not established |
+ok   results/stage_A.json                                 upper end of the White interval            (0.78 and
+ok   results/structure_gate.json                          Pristionchus synapses of the two series    holds 1,408 synapses against 4,697 in the first
+ok   results/simulated_controls.json                      power, couples                             with 296 couples on average
+ok   results/simulated_controls.json                      power at 0.6 and 0.75                      in 98% of sets and one of 0.75 in 64%
+ok   results/simulated_controls.json                      merging simulation                         merging turned a chance truth into 0.90 or 0.73
+ok   results/machine/test.json                            A1 control                                 gave 0.46 (0.39 to 0.54)
+ok   results/machine/test.json                            A1 machine                                 0.93 (0.66 to 1.16) over 190 couples
+ok   results/machine/test.json                            A1 expected range                          (0.60 to 0.92)
+ok   results/machine/test.json                            A1 reading                                 By the frozen rule the reading was "the result points to hand scoring"
+ok   results/machine/test.json                            Table 3 D6 first cut                       | Dataset 6 | 0.93 (0.66 to 1.16) | 190 | not told apart from chance |
+ok   results/machine/test.json                            Table 4 M1                                 | Dataset 6 | 0.93 (0.66 to 1.16) | the result points to hand scoring |
+ok   results/machine/calibration.json                     A1 hand marks found                        55% of 485 hand-marked synapses
+ok   results/machine/calibration.json                     A1 objects on a mark                       77% of its objects
+ok   results/machine/calibration.json                     Table B2 Dataset 6 first cut               | Dataset 6 | 0.5, 80, *k* 16, *f* 0.1 |
+ok   results/machine*/calibration*.json                   name purity                                (mean name purity 1.0)
+ok   results/posthoc/found_marks_dataset6.json            found marks Dataset 6                      still regular, at 0.52, where
+ok   results/posthoc/found_marks_dataset6.json            blind uniform Dataset 6                    would give 0.54 to 0.89
+ok   results/machine2/units_dataset6.json                 pieces per found mark, first cut           touched by 1.43 machine objects on average
+ok   results/machine2/units_dataset6.json                 pieces per found mark, joined              with 1.08 objects for each found hand mark
+ok   results/posthoc/joined_units_dataset6.json           joined Dataset 6                           joined count gave 0.67 (0.51 to 0.83)
+ok   results/posthoc/joined_units_dataset6.json           Table 3 D6 joined                          | Dataset 6 | 0.67 (0.51 to 0.83) | 178 | more regular than chance |
+ok   results/machine2/test.json                           Dataset 4 gate                             authors' table for joined objects (0.798 where 0.80 was needed)
+ok   results/machine2/test.json                           Dataset 8 gate                             hand marks found for the count as first cut (0.252 where 0.30 was needed)
+ok   results/machine2/test.json                           U2 animals                                 used joined objects in Datasets 2, 3, 5 and 8
+ok   results/machine2/test.json                           abstract U2                                four other animals of the discovery series gave 0.66 (0.58 to 0.75)
+ok   results/machine2/test.json                           U2                                         gave 0.66 (0.58 to 0.75) over 638 couples, more regular than chance with a chance test of 0.0005
+ok   results/machine2/test.json                           U2 control                                 control passed at 0.54 (0.43 to 0.67)
+ok   results/machine2/test.json                           U2 reading                                 The frozen reading for U2 is "the regularity does not depend on hand scoring"
+ok   results/machine2/test.json                           M2                                         The count as first cut (M2) gave 1.02 (0.86 to 1.17), at chance, which the frozen rule reads as "the result points to hand scoring"
+ok   results/machine2/test.json                           F2                                         (F2) gave 0.56 (0.48 to 0.64)
+ok   results/machine2/test.json                           F2 reading                                 the frozen reading is "the marks the detector confirms are regular"
+ok   results/machine2/test.json                           F2 blind range at one rate                 blind pick of marks at one rate (0.60 to 0.77)
+ok   results/machine2/test.json                           F2 blind range by size                     weighted by size gives 0.53 to 0.69, where a pick at one rate gives 0.60 to 0.77
+ok   results/machine2/test.json                           all five whatever the gates                gave 0.66 (0.59 to 0.75) with joined objects
+ok   results/machine2/test.json                           U2 expected range                          seen through the detector (0.73 to 0.93)
+ok   results/machine2/test.json                           Dataset 5 alone                            Dataset 5 gave 0.79 (0.60 to 1.07)
+ok   results/machine2/test.json                           U2 animals alone                           three of the four U2 animals were more regular than chance
+ok   results/machine2/test.json                           animals below their own range              Two lay below their own expected ranges, Dataset 3 at 0.46 against 0.65 to 0.99 and Dataset 8 at 0.67 against 0.74 to 1.13
+ok   results/machine2/test.json                           Dataset 3 hand value                       as low as its hand value (0.45)
+ok   results/machine2/units_dataset3.json                 Dataset 3 share found                      finds only 47% of its marks
+ok   results/machine2/test.json                           Table 3 Hand counts of the same animals (discovery data) | Hand counts of the same animals (discovery data) | Datasets 2, 3, 5, 8 | 0.51 (0.42 to 0.61) | 1030 | more regular than chance |
+ok   results/machine2/test.json                           Table 3 Control, hand marks with machine naming and partners | Control, hand marks with machine naming and partners | Datasets 2, 3, 5, 8 | 0.54 (0.43 to 0.67) | 818 | more regular than chance |
+ok   results/machine2/test.json                           Table 3 U2, joined machine objects (prospective) | U2, joined machine objects (prospective) | Datasets 2, 3, 5, 8 | 0.66 (0.58 to 0.75) | 638 | more regular than chance |
+ok   results/machine2/test.json                           Table 3 Joined objects on a hand mark      | Joined objects on a hand mark | Datasets 2, 3, 5, 8 | 0.60 (0.51 to 0.71) | 543 | more regular than chance |
+ok   results/machine2/test.json                           Table 3 Named secondary, joined objects on no hand mark | Named secondary, joined objects on no hand mark | Datasets 2, 3, 5, 8 | 0.97 (0.79 to 1.16) | 154 | not told apart from chance |
+ok   results/machine2/test.json                           Table 3 M2, machine objects as first cut (prospective) | M2, machine objects as first cut (prospective) | Datasets 2, 3, 4, 5 | 1.02 (0.86 to 1.17) | 751 | not told apart from chance |
+ok   results/machine2/test.json                           Table 3 F2, hand marks the detector finds (prospective) | F2, hand marks the detector finds (prospective) | Datasets 2, 3, 4, 5 | 0.56 (0.48 to 0.64) | 627 | more regular than chance |
+ok   results/machine2/test.json                           Table 4 M2                                 | Datasets 2, 3, 4, 5 | 1.02 (0.86 to 1.17) | the result points to hand scoring |
+ok   results/machine2/test.json                           Table 4 F2                                 | Datasets 2, 3, 4, 5 | 0.56 (0.48 to 0.64) | the marks the detector confirms are regular |
+ok   results/machine2/test.json                           Table 4 U2                                 | Datasets 2, 3, 5, 8 | 0.66 (0.58 to 0.75) | the regularity does not depend on hand scoring |
+ok   results/machine2/test.json                           upper end of the U2 interval               (0.78 and 0.75)
+ok   results/machine2/calibration_dataset2.json           Table B2 first cut dataset2                | Dataset 2 | 0.5, 115, *k* 19, *f* 0.1 |
+ok   results/machine2/units_dataset2.json                 Table B2 joined dataset2                   | 0.5, *d* 19, *g* 2, 115, *k* 12, *f* 0.1 |
+ok   results/machine2/calibration_dataset3.json           Table B2 first cut dataset3                | Dataset 3 | 0.5, 315, *k* 15, *f* 0.1 |
+ok   results/machine2/units_dataset3.json                 Table B2 joined dataset3                   | 0.7, *d* 25, *g* 2, 315, *k* 15, *f* 0.1 |
+ok   results/machine2/calibration_dataset4.json           Table B2 first cut dataset4                | Dataset 4 | 0.7, 157, *k* 25, *f* 0.1 |
+ok   results/machine2/units_dataset4.json                 Table B2 joined dataset4                   | 0.5, *d* 25, *g* 2, 315, *k* 15, *f* 0.1 |
+ok   results/machine2/calibration_dataset5.json           Table B2 first cut dataset5                | Dataset 5 | 0.7, 157, *k* 25, *f* 0.1 |
+ok   results/machine2/units_dataset5.json                 Table B2 joined dataset5                   | 0.5, *d* 25, *g* 2, 315, *k* 25, *f* 0.1 |
+ok   results/machine2/units_dataset6.json                 Table B2 joined dataset6                   | 0.7, *d* 16, *g* 2, 80, *k* 16, *f* 0.1 |
+ok   results/machine2/calibration_dataset8.json           Table B2 first cut dataset8                | Dataset 8 | 0.5, 79, *k* 12, *f* 0.1 |
+ok   results/machine2/units_dataset8.json                 Table B2 joined dataset8                   | 0.5, *d* 12, *g* 2, 79, *k* 12, *f* 0.1 |
+ok   results/machine2/units_dataset{2,3,5,8}.json         joined objects per found mark              with 1.03 to 1.14 joined objects for each found hand mark
+ok   results/machine2/units_dataset{2,3,5,8}.json         joined objects on two or more marks        but 5% to 15% of joined objects on a mark span two or more marks
+ok   results/machine2/units_dataset{2,3,5,8}.json         limits, same share                         in 5% to 15% of cases
+ok   results/machine2/units_dataset{2,3,5,8}.json and calibration grids chosen squares in nm                       chosen squares were 96 to 100 nm
+ok   results/machine2/units_dataset*.json                 widest settings chosen everywhere          in every animal the largest square and the largest section gap on offer were chosen
+ok   results/contact2/test.json                           reliability range                          reliability of the contact share was 0.92 to 0.99
+ok   results/contact2/test.json                           coverage range                             and 0.92 to 0.98 of the newborn's couples
+ok   results/contact2/test.json                           animals                                    The test used Datasets 2, 3, 4, 5 and 8
+ok   results/contact2/test.json                           benchmark B1                               benchmark slope of 0.82
+ok   results/contact2/test.json                           slope b                                    Over 1,120 couples of the newborn's connections the slope was 0.33 (0.23 to 0.42), or 0.41 (0.28 to 0.51) of the benchmark
+ok   results/contact2/test.json                           abstract, slope over benchmark             at about 0.41 of proportional following
+ok   results/contact2/test.json                           C1 bar and upper end                       Its bar was 0.409 and the upper end of the interval was 0.420
+ok   results/contact2/test.json                           C2 holds, C1 does not                      C2 holds. C1 does not.
+ok   results/contact2/test.json                           frozen reading                             The frozen reading is "Among the newborn's connections present on both sides, the count follows the measured contact. That it follows by less than half of what counts drawn in proportion to it give is not shown."
+ok   results/contact2/test.json                           Table 4 contact                            slope 0.33 (0.23 to 0.42), bar 0.409 |
+ok   results/contact2/test.json                           others over benchmark                      at 0.42 (0.25 to 0.60) of their own benchmark, a difference of 0.01 (−0.19 to 0.24)
+ok   results/contact2/test.json                           S1                                         was not confirmed, at 0.04 (−0.11 to 0.19)
+ok   results/contact2/test.json                           S4                                         a dispersion of 0.46 (0.37 to 0.52) against an equal split and 0.62 (0.54 to 0.70) against a split by contact, a difference of 0.17 (0.10 to 0.26)
+ok   results/contact2/test.json                           authors' table                             the slope was 0.38 (0.26 to 0.49)
+ok   results/contact2/test.json                           reaches                                    With reaches of 49 and 141 nm it was 0.37 and 0.38, with 18 nm it was 0.15
+ok   results/contact2/test.json                           leverage                                   most leverage it was 0.29 (0.18 to 0.38)
+ok   results/contact2/test.json                           corrected                                  do not share, the slope was 0.38 (0.27 to 0.47)
+ok   results/exploratory/contact_dataset6.json            packing thirds                             they gave 0.51, 0.45 and 0.37, regular in every third
+ok   results/genes/dev_ceiling.json                       tightness stable                           with a gap of 0.19 (0.06 to 0.34)
+ok   results/genes/dev_ceiling.json                       shuffle share                              the gap lay at the top 2% of shuffles
+ok   results/posthoc/dauer_units.json                     dauer public table                         repeats the dispersion of 0.99 (0.76 to 1.22)
+ok   results/posthoc/dauer_units.json                     neighbours within 50 voxels                Only 1.6% of active zones
+ok   results/posthoc/dauer_units.json                     neighbours within 100 voxels               and 5.4% within 100 voxels
+ok   results/posthoc/dauer_units.json                     joined 2 sections 100 voxels               left the reading at chance (0.95)
+ok   results/posthoc/dauer_units.json                     wider joining                              within 4 sections and 200 voxels, moved it to 0.85 and 0.77 (0.64 to 0.93)
+ok   results/posthoc/dauer_units.json                     merging shares and values                  joining that cut the number of synapses by 10% and 18% moved a count at 0.99 to 0.85 and 0.77
+ok   results/posthoc/dauer_units.json                     limits, about 0.8                          to about 0.8
+ok   results/posthoc/size_balance.json                    dauer above the three named animals        less even than the three discovery animals it named (Datasets 5, 6 and 8) in every third of size
+ok   results/posthoc/size_balance.json                    dauer size imbalance                       0.347, 0.157 and 0.078 from the weakest to the strongest third
+ok   results/posthoc/size_balance.json                    Dataset 3 strongest third                  did not exceed Dataset 3 (0.085)
+ok   results/platynereis/test.json                        pairs                                      which gave 173 pairs
+ok   results/platynereis/test.json                        main set                                   Over 317 couples the dispersion was 2.85 (1.76 to 4.05), less regular than chance
+ok   results/platynereis/test.json                        full set                                   full set of 333 couples, which adds the pairs the published graph left out, gave 2.85 (1.83 to 3.93)
+ok   results/platynereis/test.json                        one copy empty                             empty in 0.44 of couples where chance expects 0.24
+ok   results/platynereis/test.json                        frozen reading                             "The two sides differ more than chance, as uneven tracing or real differences between the sides would make them."
+ok   results/platynereis/test.json                        first copy share                           held 0.49 of the synapses
+ok   results/platynereis/test.json                        cell totals                                with a dispersion of 3.95 for the totals
+ok   results/platynereis/test.json                        Table 4 P1                                 | *Platynereis* larva | 2.85 (1.76 to 4.05) | the two sides differ more than chance, as uneven tracing or real differences between the sides would make them |
+ok   results/platynereis/posthoc/cell_completeness.json   model value and chance range               looser than chance (4.31, against 1.73 to 3.53 when the model holds)
+ok   results/platynereis/posthoc/cell_completeness.json   model reads near 2.5                       reads near 2.5 even when it is true
+ok   results/platynereis/posthoc/cell_completeness.json   regular truth range                        a regular truth at 0.6 gives 1.52 to 2.91
+ok   results/posthoc/floor_v2.json                        Table B1 Witvliet animals 1 to 3 (birth to 8 h) | Witvliet animals 1 to 3 (birth to 8 h) | 681 | 0.32 (0.22 to 0.40) | 0.47 |
+ok   results/posthoc/floor_v2.json                        Table B1 Witvliet animals 4 to 6 (16 to 27 h) | Witvliet animals 4 to 6 (16 to 27 h) | 782 | 0.37 (0.29 to 0.46) | 0.85 |
+ok   results/posthoc/floor_v2.json                        Table B1 Witvliet animals 7 and 8 (adults) | Witvliet animals 7 and 8 (adults) | 578 | 0.52 (0.39 to 0.65) | 1.62 |
+ok   results/posthoc/floor_v2.json                        Table B1 White et al., JSH and N2U         | White et al., JSH and N2U | 488 | 0.57 (0.41 to 0.75) | 0.51 |
+ok   results/posthoc/floor_v2.json                        Table B1 *P. pacificus* adults             | *P. pacificus* adults | 301 | 0.90 (0.59 to 1.31) | 0.33 |
+ok   results/posthoc/floor_v2.json                        Table B1 *C. elegans* dauer                | *C. elegans* dauer | 251 | 0.93 (0.54 to 1.25) | 0.57 |
+ok   results/posthoc/floor_v2.json                        floor in text                              goes from 0.32 in the first three animals to 0.52 in the adults
+ok   results/posthoc/floor_v2.json                        intervals meet at their edges              with intervals that meet at their edges
+ok   sources/papers/durbin1987/EXTRACT.md                 Durbin, homologous pairs                   tested 391 homologous pairs
+ok   frozen_digests.json                                  protocol frozen                            2026-11-29 13:25:17
+ok   results/stage_A.json                                 stage A run                                2026-11-29 13:25:37
+ok   frozen_amendment1.json                               A1 frozen                                  2026-11-29 15:33:55
+ok   results/machine/test.json                            A1 run                                     2026-11-29 16:41:05
+ok   frozen_amendment2_run1.json                          A2 first freeze                            2026-11-29 19:31:35
+ok   results/machine2/test.json                           A2 run                                     2026-11-29 22:36:33
+ok   frozen_amendment6.json                               A6 frozen                                  2026-11-30 01:19:27
+ok   results/platynereis/test.json                        A6 run                                     2026-11-30 01:19:31
+ok   frozen_amendment5.json                               A5 frozen                                  2026-11-30 01:33:42
+ok   results/contact2/test.json                           A5 run                                     2026-11-30 01:33:43
+ok   frozen_amendment2.json                               A2 second freeze                           again 21:15:59
+ok   frozen_amendment5.json and frozen_amendment6.json    time order                                 in the order the tests ran
+
+pass 2. numbers not produced by an entry and not an allowed setting:
+   none
+entries checked 174, missing 0, unexplained numbers 0

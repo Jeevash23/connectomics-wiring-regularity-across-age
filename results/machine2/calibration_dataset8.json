@@ -1,0 +1,488 @@
+{
+ "label": "Settings and names for the machine scoring. Agreement with hand marks only. No couples, no dispersion",
+ "animal": "dataset8",
+ "grid": {
+  "lab_nm": 8.0,
+  "sec_nm": 30.0,
+  "sizes": [
+   15,
+   39,
+   79
+  ],
+  "ks": [
+   5,
+   8,
+   12
+  ],
+  "floor": 15,
+  "bin": 2,
+  "half": 320,
+  "nx": 4608,
+  "ny": 3072,
+  "z0": 0,
+  "z1": 640
+ },
+ "hand_marks": {
+  "groups": 3675,
+  "in_the_authors_table": 3674,
+  "records_in_the_table": 3674,
+  "share_whose_cell_gets_the_right_name": 1.0,
+  "cells_named": 161,
+  "distinct_names": 161,
+  "mean_purity_of_a_cell_name": 1.0
+ },
+ "machine_voxels_at_0.5": 3400305,
+ "detector_settings_tried": {
+  "threshold_0.5_size_15": {
+   "first_half": {
+    "hand_marks": 1815,
+    "share_of_hand_marks_found": 0.5388429752066116,
+    "machine_synapses_in_named_cells": 6048,
+    "share_of_machine_synapses_on_a_mark": 0.24057539682539683,
+    "agreement": 0.3326387142990887
+   },
+   "second_half": {
+    "hand_marks": 1859,
+    "share_of_hand_marks_found": 0.5293168370091447,
+    "machine_synapses_in_named_cells": 6175,
+    "share_of_machine_synapses_on_a_mark": 0.24615384615384617,
+    "agreement": 0.3360368820968155
+   }
+  },
+  "threshold_0.5_size_39": {
+   "first_half": {
+    "hand_marks": 1815,
+    "share_of_hand_marks_found": 0.4931129476584022,
+    "machine_synapses_in_named_cells": 4370,
+    "share_of_machine_synapses_on_a_mark": 0.2993135011441648,
+    "agreement": 0.37251498368381447
+   },
+   "second_half": {
+    "hand_marks": 1859,
+    "share_of_hand_marks_found": 0.4690693921463152,
+    "machine_synapses_in_named_cells": 4227,
+    "share_of_machine_synapses_on_a_mark": 0.30849302105512183,
+    "agreement": 0.37220069131664396
+   }
+  },
+  "threshold_0.5_size_79": {
+   "first_half": {
+    "hand_marks": 1815,
+    "share_of_hand_marks_found": 0.3002754820936639,
+    "machine_synapses_in_named_cells": 1083,
+    "share_of_machine_synapses_on_a_mark": 0.6463527239150508,
+    "agreement": 0.4100530166842672
+   },
+   "second_half": {
+    "hand_marks": 1859,
+    "share_of_hand_marks_found": 0.2517482517482518,
+    "machine_synapses_in_named_cells": 832,
+    "share_of_machine_synapses_on_a_mark": 0.6959134615384616,
+    "agreement": 0.3697416385067717
+   }
+  },
+  "threshold_0.7_size_15": {
+   "first_half": {
+    "hand_marks": 1815,
+    "share_of_hand_marks_found": 0.5101928374655648,
+    "machine_synapses_in_named_cells": 5282,
+    "share_of_machine_synapses_on_a_mark": 0.26050738356683073,
+    "agreement": 0.3449045363569578
+   },
+   "second_half": {
+    "hand_marks": 1859,
+    "share_of_hand_marks_found": 0.4981172673480366,
+    "machine_synapses_in_named_cells": 5356,
+    "share_of_machine_synapses_on_a_mark": 0.26530993278566095,
+    "agreement": 0.34621626972772407
+   }
+  },
+  "threshold_0.7_size_39": {
+   "first_half": {
+    "hand_marks": 1815,
+    "share_of_hand_marks_found": 0.46005509641873277,
+    "machine_synapses_in_named_cells": 3657,
+    "share_of_machine_synapses_on_a_mark": 0.33470057424118127,
+    "agreement": 0.38749193151670425
+   },
+   "second_half": {
+    "hand_marks": 1859,
+    "share_of_hand_marks_found": 0.44163528778913397,
+    "machine_synapses_in_named_cells": 3499,
+    "share_of_machine_synapses_on_a_mark": 0.3429551300371535,
+    "agreement": 0.38608956752834683
+   }
+  },
+  "threshold_0.7_size_79": {
+   "first_half": {
+    "hand_marks": 1815,
+    "share_of_hand_marks_found": 0.2578512396694215,
+    "machine_synapses_in_named_cells": 814,
+    "share_of_machine_synapses_on_a_mark": 0.7088452088452089,
+    "agreement": 0.37814686526532915
+   },
+   "second_half": {
+    "hand_marks": 1859,
+    "share_of_hand_marks_found": 0.20656266810112964,
+    "machine_synapses_in_named_cells": 620,
+    "share_of_machine_synapses_on_a_mark": 0.7677419354838709,
+    "agreement": 0.325538485650475
+   }
+  }
+ },
+ "detector_settings_chosen": {
+  "threshold": 0.5,
+  "minimum_size": 79,
+  "on_first_half": {
+   "hand_marks": 1815,
+   "share_of_hand_marks_found": 0.3002754820936639,
+   "machine_synapses_in_named_cells": 1083,
+   "share_of_machine_synapses_on_a_mark": 0.6463527239150508,
+   "agreement": 0.4100530166842672
+  },
+  "on_second_half": {
+   "hand_marks": 1859,
+   "share_of_hand_marks_found": 0.2517482517482518,
+   "machine_synapses_in_named_cells": 832,
+   "share_of_machine_synapses_on_a_mark": 0.6959134615384616,
+   "agreement": 0.3697416385067717
+  }
+ },
+ "partner_rules_tried": {
+  "k_5_f_0.1": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9873417721518988,
+    "share_of_table_partners_found": 0.5974468085106382,
+    "agreement": 0.7444326617179214,
+    "partners_given": 711
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9812606473594548,
+    "share_of_table_partners_found": 0.5987525987525988,
+    "agreement": 0.7437056165267916,
+    "partners_given": 587
+   }
+  },
+  "k_5_f_0.2": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.989329268292683,
+    "share_of_table_partners_found": 0.5523404255319149,
+    "agreement": 0.7089022392135444,
+    "partners_given": 656
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9813780260707635,
+    "share_of_table_partners_found": 0.5478170478170478,
+    "agreement": 0.7031354236157438,
+    "partners_given": 537
+   }
+  },
+  "k_5_f_0.3": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9900826446280991,
+    "share_of_table_partners_found": 0.5097872340425532,
+    "agreement": 0.6730337078651686,
+    "partners_given": 605
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.982,
+    "share_of_table_partners_found": 0.5103950103950103,
+    "agreement": 0.6716826265389877,
+    "partners_given": 500
+   }
+  },
+  "k_8_f_0.1": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9852579852579852,
+    "share_of_table_partners_found": 0.6825531914893617,
+    "agreement": 0.8064353946706887,
+    "partners_given": 814
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9821693907875185,
+    "share_of_table_partners_found": 0.6871101871101871,
+    "agreement": 0.8085626911314985,
+    "partners_given": 673
+   }
+  },
+  "k_8_f_0.2": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9853333333333333,
+    "share_of_table_partners_found": 0.6289361702127659,
+    "agreement": 0.7677922077922077,
+    "partners_given": 750
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9819078947368421,
+    "share_of_table_partners_found": 0.6205821205821206,
+    "agreement": 0.7605095541401274,
+    "partners_given": 608
+   }
+  },
+  "k_8_f_0.3": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.986784140969163,
+    "share_of_table_partners_found": 0.5719148936170213,
+    "agreement": 0.7241379310344828,
+    "partners_given": 681
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.982174688057041,
+    "share_of_table_partners_found": 0.5727650727650727,
+    "agreement": 0.7235718975705844,
+    "partners_given": 561
+   }
+  },
+  "k_12_f_0.1": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.979498861047836,
+    "share_of_table_partners_found": 0.7319148936170212,
+    "agreement": 0.8377983438869946,
+    "partners_given": 878
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9757412398921833,
+    "share_of_table_partners_found": 0.7525987525987526,
+    "agreement": 0.8497652582159625,
+    "partners_given": 742
+   }
+  },
+  "k_12_f_0.2": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9850931677018634,
+    "share_of_table_partners_found": 0.6748936170212766,
+    "agreement": 0.8010101010101011,
+    "partners_given": 805
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.982089552238806,
+    "share_of_table_partners_found": 0.683991683991684,
+    "agreement": 0.8063725490196079,
+    "partners_given": 670
+   }
+  },
+  "k_12_f_0.3": {
+   "first_half": {
+    "share_of_machine_partners_in_the_table": 0.9862448418156808,
+    "share_of_table_partners_found": 0.6102127659574468,
+    "agreement": 0.7539432176656151,
+    "partners_given": 727
+   },
+   "second_half": {
+    "share_of_machine_partners_in_the_table": 0.9850498338870431,
+    "share_of_table_partners_found": 0.6164241164241164,
+    "agreement": 0.7583120204603582,
+    "partners_given": 602
+   }
+  }
+ },
+ "partner_rule_chosen": {
+  "k": 12,
+  "f": 0.1,
+  "on_first_half": {
+   "share_of_machine_partners_in_the_table": 0.979498861047836,
+   "share_of_table_partners_found": 0.7319148936170212,
+   "agreement": 0.8377983438869946,
+   "partners_given": 878
+  },
+  "on_second_half": {
+   "share_of_machine_partners_in_the_table": 0.9757412398921833,
+   "share_of_table_partners_found": 0.7525987525987526,
+   "agreement": 0.8497652582159625,
+   "partners_given": 742
+  },
+  "machine_synapses_used_to_choose": 1268
+ },
+ "detector_errors_for_the_benchmark": {
+  "share_found": 0.2517482517482518,
+  "false_per_true_found": 0.43696027633851464,
+  "measured_on": "second half of the sections, which played no part in choosing the settings"
+ },
+ "gates": {
+  "mean_purity_of_a_cell_name": {
+   "needs_at_least": 0.95,
+   "value": 1.0,
+   "passes": true
+  },
+  "share_of_hand_marks_found": {
+   "needs_at_least": 0.3,
+   "value": 0.2517482517482518,
+   "passes": false
+  },
+  "share_of_machine_synapses_on_a_mark": {
+   "needs_at_least": 0.5,
+   "value": 0.6959134615384616,
+   "passes": true
+  },
+  "share_of_machine_partners_in_the_table": {
+   "needs_at_least": 0.8,
+   "value": 0.9757412398921833,
+   "passes": true
+  }
+ },
+ "usable": false,
+ "names": {
+  "133": "ADAL",
+  "169": "ADAR",
+  "80": "ADEL",
+  "184": "ADER",
+  "70": "ADFL",
+  "112": "ADFR",
+  "151": "ADLL",
+  "42": "ADLR",
+  "84": "AFDL",
+  "51": "AFDR",
+  "116": "AIAL",
+  "148": "AIAR",
+  "76": "AIBL",
+  "187": "AIBR",
+  "4": "AIML",
+  "66": "AIMR",
+  "10": "AINL",
+  "170": "AINR",
+  "127": "AIYL",
+  "45": "AIYR",
+  "25": "AIZL",
+  "111": "AIZR",
+  "131": "ALA",
+  "123": "ALML",
+  "211": "ALMR",
+  "179": "ALNL",
+  "14": "ALNR",
+  "150": "AQR",
+  "78": "ASEL",
+  "140": "ASER",
+  "27": "ASGL",
+  "193": "ASGR",
+  "60": "ASHL",
+  "113": "ASHR",
+  "53": "ASIL",
+  "172": "ASIR",
+  "182": "ASJL",
+  "6": "ASJR",
+  "109": "ASKL",
+  "104": "ASKR",
+  "114": "AUAL",
+  "145": "AUAR",
+  "205": "AVFL",
+  "68": "AVFR",
+  "110": "AVHL",
+  "37": "AVHR",
+  "217": "AVJL",
+  "215": "AVJR",
+  "203": "AVKL",
+  "156": "AVKR",
+  "97": "AVL",
+  "102": "AVM",
+  "128": "AWAL",
+  "71": "AWAR",
+  "135": "AWBL",
+  "134": "AWBR",
+  "87": "AWCL",
+  "15": "AWCR",
+  "98": "BAGL",
+  "154": "BAGR",
+  "190": "BDUL",
+  "130": "BDUR",
+  "41": "CEPDL",
+  "34": "CEPDR",
+  "202": "CEPVL",
+  "121": "CEPVR",
+  "164": "DVA",
+  "198": "DVC",
+  "176": "FLPL",
+  "67": "FLPR",
+  "101": "HSNL",
+  "64": "HSNR",
+  "171": "IL1DL",
+  "103": "IL1DR",
+  "20": "IL1L",
+  "5": "IL1R",
+  "13": "IL1VL",
+  "19": "IL1VR",
+  "197": "IL2DL",
+  "105": "IL2DR",
+  "39": "IL2L",
+  "136": "IL2R",
+  "96": "IL2VL",
+  "161": "IL2VR",
+  "200": "OLLL",
+  "201": "OLLR",
+  "16": "OLQDL",
+  "115": "OLQDR",
+  "118": "OLQVL",
+  "94": "OLQVR",
+  "208": "PLNL",
+  "119": "PLNR",
+  "124": "PVCL",
+  "9": "PVCR",
+  "12": "PVNL",
+  "185": "PVNR",
+  "204": "PVPL",
+  "117": "PVPR",
+  "32": "PVQL",
+  "90": "PVQR",
+  "206": "PVR",
+  "166": "PVT",
+  "189": "RIAL",
+  "99": "RIAR",
+  "55": "RIBL",
+  "100": "RIBR",
+  "81": "RICL",
+  "79": "RICR",
+  "29": "RIFL",
+  "40": "RIFR",
+  "199": "RIGL",
+  "22": "RIGR",
+  "92": "RIH",
+  "49": "RIML",
+  "1": "RIMR",
+  "142": "RIR",
+  "160": "RIS",
+  "2": "RIVL",
+  "147": "RIVR",
+  "73": "RMDDL",
+  "75": "RMDDR",
+  "159": "RMDL",
+  "191": "RMDR",
+  "139": "RMDVL",
+  "83": "RMDVR",
+  "120": "RMED",
+  "65": "RMEL",
+  "183": "RMER",
+  "122": "RMEV",
+  "157": "RMFL",
+  "162": "RMFR",
+  "23": "RMGL",
+  "43": "RMGR",
+  "89": "RMHL",
+  "17": "RMHR",
+  "11": "SAADL",
+  "50": "SAADR",
+  "77": "SAAVL",
+  "86": "SAAVR",
+  "158": "SDQL",
+  "44": "SDQR",
+  "35": "SMBDL",
+  "196": "SMBDR",
+  "153": "SMBVL",
+  "18": "SMBVR",
+  "58": "SMDDL",
+  "168": "SMDDR",
+  "62": "SMDVL",
+  "186": "SMDVR",
+  "95": "URADL",
+  "173": "URADR",
+  "163": "URAVL",
+  "24": "URAVR",
+  "167": "URBL",
+  "38": "URBR",
+  "57": "URXL",
+  "132": "URXR",
+  "107": "URYDL",
+  "33": "URYDR",
+  "72": "URYVL",
+  "181": "URYVR"
+ },
+ "seconds": 814.4
+}

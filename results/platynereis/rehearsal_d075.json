@@ -1,0 +1,98 @@
+{
+ "mode": "d075",
+ "seeds": 200,
+ "workers": 4,
+ "seconds_wall": 35.7,
+ "seconds_per_seed_mean": 0.6855000000000001,
+ "dispersion_against_one_half_mean": 0.7823694130317717,
+ "readings": {
+  "The regularity is also seen in a second kind of animal, traced by hand in another laboratory": 0.56,
+  "The regularity is not seen in this animal": 0.44
+ },
+ "reading_notes": {
+  "": 0.44,
+  "Cells were paired through cell types that the authors defined partly by wiring, which can make the two sides look alike.": 0.435,
+  "Cells were paired through cell types that the authors defined partly by wiring, which can make the two sides look alike. | G1: The result may rest on the grouping into types.": 0.05,
+  "Cells were paired through cell types that the authors defined partly by wiring, which can make the two sides look alike. | G1: The result may rest on the grouping into types. | G2: The result may rest on the grouping into types.": 0.01,
+  "Cells were paired through cell types that the authors defined partly by wiring, which can make the two sides look alike. | G2: The result may rest on the grouping into types.": 0.065
+ },
+ "gates_used": {
+  "structure": "passes",
+  "count_unit": "passes"
+ },
+ "P1_all_couples": {
+  "verdicts": {
+   "more regular than chance": 0.56,
+   "not told apart from chance": 0.44
+  },
+  "dispersion_mean": 0.7779845161616472,
+  "dispersion_sd": 0.09907765870788289,
+  "interval_upper_mean": 0.9555510861103406,
+  "n_couples": 317
+ },
+ "G1_types_known_before": {
+  "verdicts": {
+   "more regular than chance": 0.335,
+   "not told apart from chance": 0.665
+  },
+  "dispersion_mean": 0.7807623685295491,
+  "dispersion_sd": 0.12767582705760555,
+  "interval_upper_mean": 1.024236617179586,
+  "n_couples": 128
+ },
+ "G2_without_connections_that_describe_a_type": {
+  "verdicts": {
+   "more regular than chance": 0.61,
+   "not told apart from chance": 0.39
+  },
+  "dispersion_mean": 0.8074735995316297,
+  "dispersion_sd": 0.08251864475359114,
+  "interval_upper_mean": 0.9624428305089628,
+  "n_couples": 242
+ },
+ "total_2_to_4": {
+  "verdicts": {
+   "more regular than chance": 0.615,
+   "not told apart from chance": 0.385
+  },
+  "dispersion_mean": 0.8181333115807555,
+  "dispersion_sd": 0.07757319076183057,
+  "interval_upper_mean": 0.9687721876141763,
+  "n_couples": 202
+ },
+ "total_5_up": {
+  "verdicts": {
+   "more regular than chance": 0.395,
+   "not told apart from chance": 0.605
+  },
+  "dispersion_mean": 0.757884084995608,
+  "dispersion_sd": 0.13193076649069094,
+  "interval_upper_mean": 0.9959081187802202,
+  "n_couples": 115
+ },
+ "episphere": {
+  "verdicts": {
+   "more regular than chance": 0.325,
+   "not told apart from chance": 0.675
+  },
+  "dispersion_mean": 0.7733403356374267,
+  "dispersion_sd": 0.1429750981703607,
+  "interval_upper_mean": 1.0263502739646504,
+  "n_couples": 114
+ },
+ "trunk": {
+  "verdicts": {
+   "more regular than chance": 0.25,
+   "not told apart from chance": 0.75
+  },
+  "dispersion_mean": 0.757827559412087,
+  "dispersion_sd": 0.204924519631669,
+  "interval_upper_mean": 1.0726418766414876,
+  "n_couples": 100
+ },
+ "two_sided_evenness": {
+  "ratio_mean": 0.7926581778360489,
+  "share_p_le_0.025": 0.385
+ },
+ "share_of_first_copy_mean": 0.5000423162583519
+}

@@ -1,0 +1,52 @@
+{
+ "label": "Amendment 5, rehearsal with synthetic counts (proportional), summary over seeds",
+ "mode": "proportional",
+ "seeds": 200,
+ "pool": [
+  "dataset2",
+  "dataset3",
+  "dataset4",
+  "dataset5",
+  "dataset8"
+ ],
+ "b_newborn": {
+  "mean": 0.8181617224389367,
+  "sd": 0.05199841307972428
+ },
+ "b_other": {
+  "mean": 0.6237719950172252,
+  "sd": 0.06162534667688005
+ },
+ "gamma_newborn_mean": 0.34816579397470293,
+ "b_newborn_interval_width_mean": 0.20205390328549733,
+ "share_C1": 0.0,
+ "share_C2": 1.0,
+ "share_of_seeds_per_reading": {
+  "follows_weakly": 0.0,
+  "not_shown": 0.0,
+  "not_confirmed": 1.0,
+  "uninformative": 0.0
+ },
+ "share_of_seeds_per_reading_if_three_animal_rule_ignored": {
+  "Among the newborn's connections present on both sides, the count follows the measured contact, and less than half as much as full following would give": 0.0,
+  "Among the newborn's connections present on both sides, the count is not shown to follow the measured contact": 0.0,
+  "Weak following is not confirmed": 1.0,
+  "Uninformative": 0.0
+ },
+ "S3_mean": -0.19438972742171157,
+ "S3_share_interval_excludes_0": 0.59,
+ "S4_contact_minus_equal_mean": -0.2940880447271566,
+ "S3_scaled_mean": -1.3378187446733137e-16,
+ "S3_scaled_share_interval_excludes_0": 0.055,
+ "S2_contrast_mean": -0.02329509513859814,
+ "S2_contrast_scaled_mean": 0.17109463228311328,
+ "S2_contrast_scaled_share_interval_excludes_0": 0.215,
+ "gamma_other_mean": 0.17707116169158954,
+ "B1_used": 0.8181617224389367,
+ "B1_other_used": 0.6237719950172252,
+ "seconds": 36.1,
+ "run_at": "2026-11-30 01:04:24 +0530",
+ "B1": 0.8181617224389367,
+ "B1_other": 0.6237719950172252,
+ "B1_note": "mean b of each group over the seeds, counts drawn with p = c, rules 1 to 4 applied. B1 is the newborn's"
+}

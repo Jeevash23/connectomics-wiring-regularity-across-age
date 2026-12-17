@@ -1,0 +1,153 @@
+{
+ "label": "Pilot. One block of 16 sections per animal. Voxel agreement only, no count of any connection",
+ "new_detector_script_against_the_stored_block_of_dataset6": [
+  "seg identical: True | lab identical: True",
+  "prob: largest difference 0 | voxels differing 0 of 104857600 | hot voxels 11720 11720 | shared 11720"
+ ],
+ "blocks": [
+  {
+   "animal": "dataset2",
+   "z": 128,
+   "shape": [
+    2048,
+    2048,
+    16
+   ],
+   "hot_voxels": 34883,
+   "hand_marked_voxels": 37516,
+   "hand_marks": 112,
+   "cells": 171,
+   "share_of_block_inside_a_cell": 0.2130693793296814,
+   "share_of_hand_marked_voxels_inside_a_cell": 0.7231314639087323,
+   "share_of_hot_voxels_near_a_mark": 0.4880314193159992,
+   "share_of_marked_voxels_that_are_hot": 0.2849717453886342,
+   "share_of_hand_marks_touched": 0.6428571428571429,
+   "overlap_at_no_shift": 17024,
+   "best_shift_in_voxels": [
+    0,
+    0
+   ],
+   "overlap_at_best_shift": 17024
+  },
+  {
+   "animal": "dataset3",
+   "z": 96,
+   "shape": [
+    3072,
+    2560,
+    16
+   ],
+   "hot_voxels": 130895,
+   "hand_marked_voxels": 95813,
+   "hand_marks": 146,
+   "cells": 128,
+   "share_of_block_inside_a_cell": 0.2773739417394002,
+   "share_of_hand_marked_voxels_inside_a_cell": 0.4936908352728753,
+   "share_of_hot_voxels_near_a_mark": 0.4230566484586883,
+   "share_of_marked_voxels_that_are_hot": 0.31924686629163057,
+   "share_of_hand_marks_touched": 0.7123287671232876,
+   "overlap_at_no_shift": 55376,
+   "best_shift_in_voxels": [
+    0,
+    0
+   ],
+   "overlap_at_best_shift": 55376
+  },
+  {
+   "animal": "dataset4",
+   "z": 128,
+   "shape": [
+    3584,
+    3072,
+    16
+   ],
+   "hot_voxels": 95766,
+   "hand_marked_voxels": 48792,
+   "hand_marks": 70,
+   "cells": 145,
+   "share_of_block_inside_a_cell": 0.0890557709194365,
+   "share_of_hand_marked_voxels_inside_a_cell": 0.46208394818822757,
+   "share_of_hot_voxels_near_a_mark": 0.4395296869452624,
+   "share_of_marked_voxels_that_are_hot": 0.48653467781603543,
+   "share_of_hand_marks_touched": 0.8285714285714286,
+   "overlap_at_no_shift": 42092,
+   "best_shift_in_voxels": [
+    0,
+    0
+   ],
+   "overlap_at_best_shift": 42092
+  },
+  {
+   "animal": "dataset5",
+   "z": 432,
+   "shape": [
+    3584,
+    4096,
+    16
+   ],
+   "hot_voxels": 131765,
+   "hand_marked_voxels": 44705,
+   "hand_marks": 79,
+   "cells": 128,
+   "share_of_block_inside_a_cell": 0.08974340132304601,
+   "share_of_hand_marked_voxels_inside_a_cell": 0.5510121910300861,
+   "share_of_hot_voxels_near_a_mark": 0.18321253747201457,
+   "share_of_marked_voxels_that_are_hot": 0.2614025276814674,
+   "share_of_hand_marks_touched": 0.620253164556962,
+   "overlap_at_no_shift": 24141,
+   "best_shift_in_voxels": [
+    0,
+    0
+   ],
+   "overlap_at_best_shift": 24141
+  },
+  {
+   "animal": "dataset8",
+   "z": 320,
+   "shape": [
+    4608,
+    3072,
+    16
+   ],
+   "hot_voxels": 70552,
+   "hand_marked_voxels": 22917,
+   "hand_marks": 116,
+   "cells": 151,
+   "share_of_block_inside_a_cell": 0.0770108214131108,
+   "share_of_hand_marked_voxels_inside_a_cell": 0.3562857267530654,
+   "share_of_hot_voxels_near_a_mark": 0.10680065767093774,
+   "share_of_marked_voxels_that_are_hot": 0.1403761399834184,
+   "share_of_hand_marks_touched": 0.4482758620689655,
+   "overlap_at_no_shift": 7535,
+   "best_shift_in_voxels": [
+    0,
+    0
+   ],
+   "overlap_at_best_shift": 7535
+  },
+  {
+   "animal": "dataset6",
+   "z": 160,
+   "shape": [
+    2560,
+    2560,
+    16
+   ],
+   "hot_voxels": 42574,
+   "hand_marked_voxels": 36825,
+   "hand_marks": 187,
+   "cells": 148,
+   "share_of_block_inside_a_cell": 0.14817933082580567,
+   "share_of_hand_marked_voxels_inside_a_cell": 0.7192939579090292,
+   "share_of_hot_voxels_near_a_mark": 0.49191995114389064,
+   "share_of_marked_voxels_that_are_hot": 0.3092192803801765,
+   "share_of_hand_marks_touched": 0.6256684491978609,
+   "overlap_at_no_shift": 20943,
+   "best_shift_in_voxels": [
+    0,
+    0
+   ],
+   "overlap_at_best_shift": 20943
+  }
+ ]
+}

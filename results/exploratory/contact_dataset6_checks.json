@@ -1,0 +1,176 @@
+{
+ "label": "Exploratory checks. Dataset 6 only. Is the low slope of the newborn's connections strength or size of contact?",
+ "K1_by_total": {
+  "2 to 4": {
+   "newborn": {
+    "n_couples": 77,
+    "slope_b": 0.3573063527991731,
+    "interval": [
+     -0.2462187336660462,
+     0.7438639264321203
+    ],
+    "dispersion_equal_split": 0.6013493253373311,
+    "mean_total": 2.987012987012987,
+    "median_contact": 2809466.0
+   },
+   "other": {
+    "n_couples": 127,
+    "slope_b": 0.7741323977644786,
+    "interval": [
+     0.5335650581875502,
+     0.9776060124779734
+    ],
+    "dispersion_equal_split": 0.8052873514965787,
+    "mean_total": 2.6141732283464565,
+    "median_contact": 1545983.0
+   }
+  },
+  "5 to 8": {
+   "newborn": {
+    "n_couples": 81,
+    "slope_b": 0.362849169411347,
+    "interval": [
+     0.044106746875731524,
+     0.744696638703794
+    ],
+    "dispersion_equal_split": 0.4391076115485565,
+    "mean_total": 6.296296296296297,
+    "median_contact": 2613472.0
+   },
+   "other": {
+    "n_couples": 40,
+    "slope_b": 0.4376010013360263,
+    "interval": [
+     -0.028031678953705938,
+     0.9894194471314564
+    ],
+    "dispersion_equal_split": 0.6671279717319865,
+    "mean_total": 5.95,
+    "median_contact": 2544536.5
+   }
+  },
+  "9 or more": {
+   "newborn": {
+    "n_couples": 103,
+    "slope_b": 0.2445427399491076,
+    "interval": [
+     0.05486405468729024,
+     0.45349624681361855
+    ],
+    "dispersion_equal_split": 0.39939337597507674,
+    "mean_total": 16.04854368932039,
+    "median_contact": 5466868.0
+   },
+   "other": {
+    "n_couples": 14
+   }
+  }
+ },
+ "K2_by_third_of_contact_area_small_to_large": [
+  {
+   "newborn": {
+    "n_couples": 62,
+    "slope_b": 0.4139766438906682,
+    "interval": [
+     0.08616094227435887,
+     0.6556706813454227
+    ],
+    "dispersion_equal_split": 0.4160708550952453,
+    "mean_total": 5.032258064516129,
+    "median_contact": 1032682.5
+   },
+   "other": {
+    "n_couples": 86,
+    "slope_b": 0.6446258395084054,
+    "interval": [
+     0.44110618990676925,
+     0.8435557169552227
+    ],
+    "dispersion_equal_split": 0.7366077338482536,
+    "mean_total": 3.0232558139534884,
+    "median_contact": 889911.5
+   }
+  },
+  {
+   "newborn": {
+    "n_couples": 79,
+    "slope_b": 0.062155329209074,
+    "interval": [
+     -0.26609524536071766,
+     0.38171386771924776
+    ],
+    "dispersion_equal_split": 0.4072619532553832,
+    "mean_total": 7.227848101265823,
+    "median_contact": 2819941.0
+   },
+   "other": {
+    "n_couples": 68,
+    "slope_b": 0.8352122615695047,
+    "interval": [
+     0.39320118166918555,
+     1.2112653976630192
+    ],
+    "dispersion_equal_split": 0.7963549871806751,
+    "mean_total": 4.8088235294117645,
+    "median_contact": 2680887.5
+   }
+  },
+  {
+   "newborn": {
+    "n_couples": 120,
+    "slope_b": 0.36570135595207803,
+    "interval": [
+     -0.05678916974594382,
+     0.7765170491901653
+    ],
+    "dispersion_equal_split": 0.4282878494487619,
+    "mean_total": 12.583333333333334,
+    "median_contact": 6161971.0
+   },
+   "other": {
+    "n_couples": 27,
+    "slope_b": -0.14749352246106495,
+    "interval": [
+     -1.2421183962069626,
+     0.675829768264786
+    ],
+    "dispersion_equal_split": 0.5,
+    "mean_total": 4.7407407407407405,
+    "median_contact": 5091102.0
+   }
+  }
+ ],
+ "K3_matched_on_total_and_contact_area": {
+  "pairs": 129,
+  "newborn": {
+   "n_couples": 129,
+   "slope_b": 0.22379513164574028,
+   "interval": [
+    -0.14564620597045425,
+    0.5715638221922436
+   ],
+   "dispersion_equal_split": 0.48729324935724505,
+   "mean_total": 4.782945736434108,
+   "median_contact": 2480670.0
+  },
+  "other": {
+   "n_couples": 129,
+   "slope_b": 0.6578957916034018,
+   "interval": [
+    0.3704683967773458,
+    0.9011540514190338
+   ],
+   "dispersion_equal_split": 0.7335449482191949,
+   "mean_total": 4.62015503875969,
+   "median_contact": 2314075.0
+  },
+  "difference_other_minus_newborn": {
+   "value": 0.43410065995766156,
+   "interval": [
+    0.020562354135097757,
+    0.891112795780918
+   ]
+  }
+ },
+ "run_at": "2026-11-29 22:55:13 +0530"
+}

@@ -1,0 +1,36 @@
+{
+ "scenario": "E_formation_b0",
+ "params": {
+  "beta_newborn": 0.0,
+  "beta_other": 0.0,
+  "true_sd_newborn": 0.08,
+  "true_sd_other": 0.15,
+  "err_sd_newborn": 0.0,
+  "err_sd_other": 0.0,
+  "offset_newborn": 0,
+  "offset_other": 0,
+  "formation": true
+ },
+ "reps": 200,
+ "means": {
+  "b_newborn": 0.003,
+  "b_newborn_hi": 0.119,
+  "b_other": 0.248,
+  "b_other_lo": 0.065,
+  "diff": 0.264,
+  "diff_lo": -0.188,
+  "diff_hi": 0.716,
+  "pairs": 380.185,
+  "b_newborn_both_sides": 0.002,
+  "b_other_both_sides": -0.006
+ },
+ "rate_control": 0.77,
+ "rate_K1": 1.0,
+ "rate_K2": 0.23,
+ "readings": {
+  "a set number for the newborn's connectio": 112,
+  "uninformative: the contact tables show n": 46,
+  "two ways of making synapses are supporte": 42
+ },
+ "seconds": 13.7
+}

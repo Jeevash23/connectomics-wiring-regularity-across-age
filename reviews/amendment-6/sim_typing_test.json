@@ -1,0 +1,84 @@
+{
+ "A_filter_drop_0.0": {
+  "D_mean": 1.0133025350508194,
+  "D_sd": 0.03413930760546325,
+  "couples_mean": 355.0,
+  "share_more_regular_verdict": 0.0,
+  "verdict_seeds": 4
+ },
+ "A_filter_drop_0.1": {
+  "D_mean": 0.8615672039118918,
+  "D_sd": 0.06080207639093828,
+  "couples_mean": 313.25,
+  "share_more_regular_verdict": 0.0,
+  "verdict_seeds": 4
+ },
+ "A_filter_drop_0.2": {
+  "D_mean": 0.6523220005252169,
+  "D_sd": 0.04644291023924136,
+  "couples_mean": 240.0,
+  "share_more_regular_verdict": 0.75,
+  "verdict_seeds": 4
+ },
+ "A_filter_drop_0.3": {
+  "D_mean": 0.6327780628811247,
+  "D_sd": 0.07447203556816764,
+  "couples_mean": 187.0,
+  "share_more_regular_verdict": 0.75,
+  "verdict_seeds": 4
+ },
+ "B_match_k2_share1.0_counts": {
+  "D_true_pairing_mean": 0.9057495319487769,
+  "D_matched_mean": 0.7555539692319638,
+  "D_matched_sd": 0.04418075075036966,
+  "D_matched_after_G2_like_removal_mean": 0.8264488565240529,
+  "couples_mean": 450.0,
+  "share_more_regular_verdict": 1.0,
+  "verdict_seeds": 4
+ },
+ "B_match_k2_share1.0_presence": {
+  "D_true_pairing_mean": 1.035643088686136,
+  "D_matched_mean": 0.9955846684488194,
+  "D_matched_sd": 0.07311889924642975,
+  "D_matched_after_G2_like_removal_mean": 0.8924734140479957,
+  "couples_mean": 466.0,
+  "share_more_regular_verdict": 0.0,
+  "verdict_seeds": 4
+ },
+ "B_match_k2_share0.4_counts": {
+  "D_true_pairing_mean": 0.9381970317516133,
+  "D_matched_mean": 0.8093482658548783,
+  "D_matched_sd": 0.0732462402249945,
+  "D_matched_after_G2_like_removal_mean": 0.9029625937676806,
+  "couples_mean": 389.75,
+  "share_more_regular_verdict": 0.75,
+  "verdict_seeds": 4
+ },
+ "B_match_k2_share0.4_presence": {
+  "D_true_pairing_mean": 0.9902103361621399,
+  "D_matched_mean": 0.9356651445327855,
+  "D_matched_sd": 0.05966620948862987,
+  "D_matched_after_G2_like_removal_mean": 0.8879526011773349,
+  "couples_mean": 402.5,
+  "share_more_regular_verdict": 0.0,
+  "verdict_seeds": 4
+ },
+ "B_match_k3_share1.0_counts": {
+  "D_true_pairing_mean": 0.9689428773118508,
+  "D_matched_mean": 0.7272049046392461,
+  "D_matched_sd": 0.047975548425699635,
+  "D_matched_after_G2_like_removal_mean": 0.7837551420617653,
+  "couples_mean": 455.75,
+  "share_more_regular_verdict": 0.75,
+  "verdict_seeds": 4
+ },
+ "B_match_k3_share1.0_presence": {
+  "D_true_pairing_mean": 0.9448875444514366,
+  "D_matched_mean": 0.8722056631213262,
+  "D_matched_sd": 0.04911510317514669,
+  "D_matched_after_G2_like_removal_mean": 0.8093213003163328,
+  "couples_mean": 472.0,
+  "share_more_regular_verdict": 0.5,
+  "verdict_seeds": 4
+ }
+}

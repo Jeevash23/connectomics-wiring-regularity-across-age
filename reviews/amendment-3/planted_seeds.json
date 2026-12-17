@@ -1,0 +1,23 @@
+{
+ "newborn": {
+  "half": [
+   0.985,
+   0.055
+  ],
+  "centred": [
+   0.995,
+   0.056
+  ]
+ },
+ "other": {
+  "half": [
+   0.991,
+   0.051
+  ],
+  "centred": [
+   0.997,
+   0.051
+  ]
+ },
+ "note": "mean and sd over 50 seeds of the planted slope; truth is 1"
+}

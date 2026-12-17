@@ -1,0 +1,121 @@
+{
+ "records": {
+  "paired_cells": 346,
+  "records_before": 152,
+  "records_after": 346,
+  "unknown_to_the_site": 0,
+  "stopped": null,
+  "seconds": 488.5
+ },
+ "structure": {
+  "pairs": 173,
+  "pairs_wholly_in_graph": 127,
+  "pairs_with_a_cell_absent_from_graph": 46,
+  "paired_cells_with_records": 346,
+  "paired_cells": 346,
+  "non_neuronal_pairs": 47,
+  "cells_left_out": {
+   "type SN-YF5cil or pygPBunp": 2,
+   "listed under two types": 2,
+   "midline (no side)": 22,
+   "sided but no single segment": 99,
+   "group without exactly one cell on each side": 2288,
+   "pair with an immature neuron": 2,
+   "type with a cell of unclear side or segment": 1321
+  },
+  "sets": {
+   "main": {
+    "couples_n_ge_1": 705,
+    "couples_n_ge_2": 317,
+    "couples_n_ge_5": 115,
+    "synapses_in_couples_n_ge_2": 1857,
+    "sender_clusters_n_ge_2": 78,
+    "receiver_clusters_n_ge_2": 81,
+    "within_pair_n_ge_2": 9,
+    "same_side_n_ge_2": 179,
+    "cross_n_ge_2": 138,
+    "published_earlier_n_ge_2": 128,
+    "g2_listed_n_ge_2": 75,
+    "named_set_n_ge_2": 161,
+    "by_region_n_ge_2": {
+     "episphere": 114,
+     "between": 103,
+     "trunk": 100
+    },
+    "total_2_to_4": 202,
+    "total_5_up": 115,
+    "count_source": {
+     "graph": 705
+    }
+   },
+   "full": {
+    "couples_n_ge_1": 743,
+    "couples_n_ge_2": 333,
+    "couples_n_ge_5": 117,
+    "synapses_in_couples_n_ge_2": 1906,
+    "sender_clusters_n_ge_2": 85,
+    "receiver_clusters_n_ge_2": 89,
+    "within_pair_n_ge_2": 9,
+    "same_side_n_ge_2": 187,
+    "cross_n_ge_2": 146,
+    "published_earlier_n_ge_2": 142,
+    "g2_listed_n_ge_2": 77,
+    "named_set_n_ge_2": 172,
+    "by_region_n_ge_2": {
+     "episphere": 120,
+     "trunk": 110,
+     "between": 103
+    },
+    "total_2_to_4": 216,
+    "total_5_up": 117,
+    "count_source": {
+     "graph": 705,
+     "records": 38
+    }
+   }
+  },
+  "result": "passes"
+ },
+ "inputs": {
+  "digests": {
+   "data/raw/_scout-2026-11-30/platynereis-annotations/full_connectome_graph.gexf": "1a381554f8e70c5c1fa410334d6b6e2ac1184819f53b82c0a6e75a21ec21463b",
+   "data/raw/_scout-2026-11-30/platynereis-annotations/with_soma_all_annot.txt": "9c157e2e16ea89f9387bb0958ff79d171f25225c9efe26f03bb8d5cc9636e130",
+   "data/raw/_scout-2026-11-30/platynereis-annotations/neuronal_celltypes_table.csv": "25a46a8b1887675df8c955e90ee44b088fab76d4b3cf977beaf6b4da647f7870",
+   "data/raw/platynereis-veraszto2024/Supplementary_File1.csv": "c8cce6dfc4d8f2c4131224d125cca86a103b0047472e6d571ddc63c7616bee88"
+  },
+  "graph_nodes": 2675,
+  "graph_edges": 14066,
+  "graph_duplicate_edges": 0,
+  "graph_synapses": 26881,
+  "typed_cells": 4082,
+  "types": 288
+ },
+ "count_unit": {
+  "couples_used": 100,
+  "edges": 200,
+  "cells_read": 152,
+  "project": 11,
+  "section_nm": 40.0,
+  "radius_nm": 500.0,
+  "threshold": 0.25,
+  "smallest_couple_total_used": 5,
+  "edges_with_markers": 188,
+  "markers": 1252,
+  "graph_weight_of_these_edges": 1254,
+  "share_of_edges_where_markers_equal_graph_weight": 0.9893617021276596,
+  "edges_with_more_markers_than_weight": 0,
+  "edges_with_fewer_markers_than_weight": 2,
+  "pooled_share_with_neighbour_in_next_section": 0.03913738019169329,
+  "description_only_pooled_share_with_neighbour_one_or_two_sections_away": 0.13178913738019168,
+  "median_share_per_edge": 0.0,
+  "share_of_edges_above_threshold": 0.047872340425531915,
+  "result": "passes",
+  "note": "The gate saw only couples with totals of 5 or more."
+ },
+ "records_against_graph": {
+  "edges_compared": 884,
+  "share_equal": 0.997737556561086
+ },
+ "seconds": 490.0,
+ "run_at": "2026-11-30 00:49:55 +0530"
+}

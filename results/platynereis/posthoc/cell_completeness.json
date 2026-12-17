@@ -1,0 +1,289 @@
+{
+ "label": "POST HOC, EXPLORATORY",
+ "caveats": [
+  "This analysis was written after the one-shot test result was seen.",
+  "The model that gives each cell its own size was chosen after the result was seen.",
+  "A cell's totals may be wrong for the same reason its connections are, so the model can absorb real differences between the sides as well as differences of tracing."
+ ],
+ "data": "main set of the test (couples among pairs wholly in the published graph), couples of 2 or more",
+ "pseudo_count": 0.5,
+ "Q1_cell_totals_partner_against_partner": {
+  "sending_totals": {
+   "pairs": 121,
+   "share_left": 0.48876059452155757,
+   "dispersion": 5.883934443907681
+  },
+  "receiving_totals": {
+   "pairs": 140,
+   "share_left": 0.48735768150229186,
+   "dispersion": 2.5068447852710842
+  }
+ },
+ "Q2_Q4_real": {
+  "all": {
+   "n_couples": 317,
+   "full_model": {
+    "dispersion": 4.3135319323264385,
+    "interval": [
+     2.5444629344698213,
+     6.152279883196589
+    ],
+    "n_clusters": 78
+   },
+   "sending_only": {
+    "dispersion": 3.745754605997797,
+    "interval": [
+     2.2605918303282264,
+     5.338623332295246
+    ],
+    "n_clusters": 78
+   },
+   "receiving_only": {
+    "dispersion": 3.4140862370357574,
+    "interval": [
+     1.9942845993614648,
+     4.908210508861736
+    ],
+    "n_clusters": 78
+   },
+   "protocol_one_share": 2.851292332146108
+  },
+  "total_2_to_4": {
+   "n_couples": 202,
+   "full_model": {
+    "dispersion": 2.0249449616108937,
+    "interval": [
+     1.6652818893841452,
+     2.409453133211389
+    ],
+    "n_clusters": 68
+   },
+   "sending_only": {
+    "dispersion": 1.7302472523608554,
+    "interval": [
+     1.4983612066290268,
+     1.9905219341514475
+    ],
+    "n_clusters": 68
+   },
+   "receiving_only": {
+    "dispersion": 1.9549698669589017,
+    "interval": [
+     1.6286497595898117,
+     2.297972892812307
+    ],
+    "n_clusters": 68
+   },
+   "protocol_one_share": 1.609711307058678
+  },
+  "total_5_up": {
+   "n_couples": 115,
+   "full_model": {
+    "dispersion": 5.19409015062761,
+    "interval": [
+     2.8823402716790456,
+     7.546694428347729
+    ],
+    "n_clusters": 49
+   },
+   "sending_only": {
+    "dispersion": 4.52775196115259,
+    "interval": [
+     2.4680976186083843,
+     6.514778945750206
+    ],
+    "n_clusters": 49
+   },
+   "receiving_only": {
+    "dispersion": 3.9825221894131144,
+    "interval": [
+     2.0279991490777194,
+     6.041901583774785
+    ],
+    "n_clusters": 49
+   },
+   "protocol_one_share": 3.3514577938133123
+  },
+  "episphere": {
+   "n_couples": 114,
+   "full_model": {
+    "dispersion": 4.684755268792636,
+    "interval": [
+     2.2376670671953405,
+     7.540760793924873
+    ],
+    "n_clusters": 39
+   },
+   "sending_only": {
+    "dispersion": 3.724376561277761,
+    "interval": [
+     1.9053037295041582,
+     5.785168340268626
+    ],
+    "n_clusters": 39
+   },
+   "receiving_only": {
+    "dispersion": 4.561335377860049,
+    "interval": [
+     2.0000161532374086,
+     7.945834792812612
+    ],
+    "n_clusters": 39
+   },
+   "protocol_one_share": 3.263897009024445
+  },
+  "trunk": {
+   "n_couples": 100,
+   "full_model": {
+    "dispersion": 6.0367269802029755,
+    "interval": [
+     2.0934695689886684,
+     8.997352429537147
+    ],
+    "n_clusters": 32
+   },
+   "sending_only": {
+    "dispersion": 5.638693348669399,
+    "interval": [
+     2.306873116283258,
+     8.329354538835254
+    ],
+    "n_clusters": 32
+   },
+   "receiving_only": {
+    "dispersion": 3.4683595356708143,
+    "interval": [
+     1.5598175671359917,
+     5.39721589211036
+    ],
+    "n_clusters": 32
+   },
+   "protocol_one_share": 2.769612569875264
+  }
+ },
+ "Q3_calibration": {
+  "counts_at_chance": {
+   "all": {
+    "middle_95": [
+     1.7252738866761161,
+     3.53017483868513
+    ],
+    "median": 2.5145485609316904
+   },
+   "total_2_to_4": {
+    "middle_95": [
+     0.9649277750600054,
+     1.374362074680565
+    ],
+    "median": 1.153144662993903
+   },
+   "total_5_up": {
+    "middle_95": [
+     1.960934146572317,
+     4.447342409832044
+    ],
+    "median": 3.0247454898449053
+   },
+   "episphere": {
+    "middle_95": [
+     0.9169264193342433,
+     1.9085279704222196
+    ],
+    "median": 1.3351560232511062
+   },
+   "trunk": {
+    "middle_95": [
+     2.5710477418157076,
+     7.434415627839519
+    ],
+    "median": 4.570658107782546
+   }
+  },
+  "regular_at_0.6": {
+   "all": {
+    "middle_95": [
+     1.5184278850700592,
+     2.9060653960228646
+    ],
+    "median": 2.10848447233666
+   },
+   "total_2_to_4": {
+    "middle_95": [
+     0.6906359193547742,
+     1.006486494248344
+    ],
+    "median": 0.8424278873231958
+   },
+   "total_5_up": {
+    "middle_95": [
+     1.7712576177023398,
+     3.694608946856611
+    ],
+    "median": 2.587900589778994
+   },
+   "episphere": {
+    "middle_95": [
+     0.6817900497621675,
+     1.3140669573051393
+    ],
+    "median": 0.9368561324001794
+   },
+   "trunk": {
+    "middle_95": [
+     2.581574221784645,
+     6.23785330262129
+    ],
+    "median": 4.095715037825549
+   }
+  }
+ },
+ "reading": {
+  "all": {
+   "real_full_model": 4.3135319323264385,
+   "calibrated_chance_range": [
+    1.7252738866761161,
+    3.53017483868513
+   ],
+   "share_of_simulations_at_or_above_real": 0.0,
+   "reading": "still looser"
+  },
+  "total_2_to_4": {
+   "real_full_model": 2.0249449616108937,
+   "calibrated_chance_range": [
+    0.9649277750600054,
+    1.374362074680565
+   ],
+   "share_of_simulations_at_or_above_real": 0.0,
+   "reading": "still looser"
+  },
+  "total_5_up": {
+   "real_full_model": 5.19409015062761,
+   "calibrated_chance_range": [
+    1.960934146572317,
+    4.447342409832044
+   ],
+   "share_of_simulations_at_or_above_real": 0.0,
+   "reading": "still looser"
+  },
+  "episphere": {
+   "real_full_model": 4.684755268792636,
+   "calibrated_chance_range": [
+    0.9169264193342433,
+    1.9085279704222196
+   ],
+   "share_of_simulations_at_or_above_real": 0.0,
+   "reading": "still looser"
+  },
+  "trunk": {
+   "real_full_model": 6.0367269802029755,
+   "calibrated_chance_range": [
+    2.5710477418157076,
+    7.434415627839519
+   ],
+   "share_of_simulations_at_or_above_real": 0.138,
+   "reading": "at the model's chance"
+  }
+ },
+ "seconds": 1.5,
+ "run_at": "2026-11-30 01:21:41 +0530"
+}

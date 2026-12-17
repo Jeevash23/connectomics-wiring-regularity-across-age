@@ -1,0 +1,10 @@
+{
+ "label": "EXPLORATORY. Dataset 6 only. Geometry extraction, no left-right comparison.",
+ "marks": 2017,
+ "marks_with_record": 2016,
+ "records": 2016,
+ "named_cells": 154,
+ "coarse_bins": 692276,
+ "seconds_marks": 53.6,
+ "seconds_cells": 80.7
+}

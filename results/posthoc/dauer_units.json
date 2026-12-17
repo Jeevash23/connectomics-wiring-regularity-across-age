@@ -1,0 +1,231 @@
+{
+ "label": "Post hoc. The dauer of stage A. Are its published synapses whole, and does joining near neighbours change its reading?",
+ "public_table": {
+  "rows": 6371,
+  "active_zones": 2813,
+  "active_zones_with_more_than_one_sending_cell": 0,
+  "partners_per_active_zone_mean": 2.264841805901173,
+  "z_slices": [
+   1,
+   363
+  ],
+  "x_range": [
+   1208,
+   8536
+  ],
+  "y_range": [
+   1524,
+   8772
+  ]
+ },
+ "U1_public_table_against_the_workbook_of_stage_A": {
+  "connections_in_either": 2200,
+  "synapses_public": 6371,
+  "synapses_workbook": 6369,
+  "connections_with_the_same_count": 2198,
+  "correlation_of_counts": 0.9999461622665297
+ },
+ "U2_dispersion_from_the_public_table": {
+  "newborn_connections": {
+   "n_couples": 251,
+   "dispersion": 0.9890061118390165,
+   "interval": [
+    0.7647396817897467,
+    1.2174327522603854
+   ],
+   "p_more_regular_than_chance": 0.5072463768115942,
+   "verdict": "not told apart from chance"
+  },
+  "other_connections": {
+   "n_couples": 441,
+   "dispersion": 1.1242322863648002,
+   "interval": [
+    0.963346401519266,
+    1.2802033685066254
+   ],
+   "p_more_regular_than_chance": 0.9325337331334332,
+   "verdict": "not told apart from chance"
+  }
+ },
+ "U2_dispersion_from_the_workbook_as_in_stage_A": {
+  "newborn_connections": {
+   "n_couples": 251,
+   "dispersion": 0.9890061118390165,
+   "interval": [
+    0.7594973449845194,
+    1.2287857098033719
+   ],
+   "p_more_regular_than_chance": 0.4992503748125937,
+   "verdict": "not told apart from chance"
+  },
+  "other_connections": {
+   "n_couples": 441,
+   "dispersion": 1.1242322863648002,
+   "interval": [
+    0.9643202991670129,
+    1.2805583092756416
+   ],
+   "p_more_regular_than_chance": 0.9290354822588706,
+   "verdict": "not told apart from chance"
+  }
+ },
+ "U3_share_of_active_zones_with_a_neighbour_within_2_sections_same_sending_cell_and_a_shared_partner": {
+  "50": 0.015641663704230358,
+  "100": 0.05367934589406328,
+  "200": 0.17774617845716317
+ },
+ "U4_joined": {
+  "sections_2_voxels_50": {
+   "units": 2791,
+   "units_per_active_zone": 0.9921791681478849,
+   "synapses": 6333,
+   "newborn_connections": {
+    "n_couples": 251,
+    "dispersion": 0.9855745344735046,
+    "interval": [
+     0.7635065240796121,
+     1.2279844325475855
+    ],
+    "p_more_regular_than_chance": 0.4947526236881559,
+    "verdict": "not told apart from chance"
+   },
+   "other_connections": {
+    "n_couples": 439,
+    "dispersion": 1.10241798159255,
+    "interval": [
+     0.9538040234263663,
+     1.2657487054138714
+    ],
+    "p_more_regular_than_chance": 0.9055472263868066,
+    "verdict": "not told apart from chance"
+   }
+  },
+  "sections_2_voxels_100": {
+   "units": 2735,
+   "units_per_active_zone": 0.9722715961606826,
+   "synapses": 6244,
+   "newborn_connections": {
+    "n_couples": 251,
+    "dispersion": 0.9459200604543585,
+    "interval": [
+     0.7229150148362133,
+     1.1661264380502117
+    ],
+    "p_more_regular_than_chance": 0.34382808595702147,
+    "verdict": "not told apart from chance"
+   },
+   "other_connections": {
+    "n_couples": 434,
+    "dispersion": 1.0715413209729538,
+    "interval": [
+     0.9282130073726967,
+     1.2341015263506918
+    ],
+    "p_more_regular_than_chance": 0.824087956021989,
+    "verdict": "not told apart from chance"
+   }
+  },
+  "sections_2_voxels_200": {
+   "units": 2540,
+   "units_per_active_zone": 0.9029505865623889,
+   "synapses": 5998,
+   "newborn_connections": {
+    "n_couples": 251,
+    "dispersion": 0.8499024385816838,
+    "interval": [
+     0.6595921906990101,
+     1.0610348387204311
+    ],
+    "p_more_regular_than_chance": 0.08395802098950525,
+    "verdict": "not told apart from chance"
+   },
+   "other_connections": {
+    "n_couples": 423,
+    "dispersion": 1.0206256639347908,
+    "interval": [
+     0.8695730928993104,
+     1.1747467445320048
+    ],
+    "p_more_regular_than_chance": 0.6276861569215393,
+    "verdict": "not told apart from chance"
+   }
+  },
+  "sections_4_voxels_50": {
+   "units": 2758,
+   "units_per_active_zone": 0.9804479203697121,
+   "synapses": 6269,
+   "newborn_connections": {
+    "n_couples": 251,
+    "dispersion": 0.9875142216767953,
+    "interval": [
+     0.775332191996974,
+     1.210069614090926
+    ],
+    "p_more_regular_than_chance": 0.5152423788105946,
+    "verdict": "not told apart from chance"
+   },
+   "other_connections": {
+    "n_couples": 438,
+    "dispersion": 1.0931937000965986,
+    "interval": [
+     0.939340955689915,
+     1.2406843816703184
+    ],
+    "p_more_regular_than_chance": 0.8820589705147426,
+    "verdict": "not told apart from chance"
+   }
+  },
+  "sections_4_voxels_100": {
+   "units": 2619,
+   "units_per_active_zone": 0.9310344827586207,
+   "synapses": 6034,
+   "newborn_connections": {
+    "n_couples": 251,
+    "dispersion": 0.9050485938419303,
+    "interval": [
+     0.7093161603840822,
+     1.0880712590584252
+    ],
+    "p_more_regular_than_chance": 0.22688655672163918,
+    "verdict": "not told apart from chance"
+   },
+   "other_connections": {
+    "n_couples": 427,
+    "dispersion": 1.020285367784738,
+    "interval": [
+     0.8899391196923564,
+     1.164376621620449
+    ],
+    "p_more_regular_than_chance": 0.6226886556721639,
+    "verdict": "not told apart from chance"
+   }
+  },
+  "sections_4_voxels_200": {
+   "units": 2294,
+   "units_per_active_zone": 0.8154994667614647,
+   "synapses": 5597,
+   "newborn_connections": {
+    "n_couples": 250,
+    "dispersion": 0.7698017620511709,
+    "interval": [
+     0.6394413383035026,
+     0.9308386753604357
+    ],
+    "p_more_regular_than_chance": 0.00849575212393803,
+    "verdict": "more regular than chance"
+   },
+   "other_connections": {
+    "n_couples": 411,
+    "dispersion": 0.9408580390803973,
+    "interval": [
+     0.8051381655949372,
+     1.0839820515531204
+    ],
+    "p_more_regular_than_chance": 0.25537231384307846,
+    "verdict": "not told apart from chance"
+   }
+  }
+ },
+ "seconds": 1.7,
+ "run_at": "2026-11-29 23:56:23 +0530"
+}

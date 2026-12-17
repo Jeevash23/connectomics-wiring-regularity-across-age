@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<study>/code/slot_register.py", line 46, in <module>
+    import slot_common as S
+ModuleNotFoundError: No module named 'slot_common'

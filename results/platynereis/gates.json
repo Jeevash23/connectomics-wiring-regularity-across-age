@@ -1,0 +1,98 @@
+{
+ "structure": {
+  "pairs": 127,
+  "cells_in_pairs": 254,
+  "pairs_by_region": {
+   "segment_1": 19,
+   "episphere": 63,
+   "segment_3": 18,
+   "segment_2": 23,
+   "pygidium": 3,
+   "segment_0": 1
+  },
+  "couples_n_ge_1": 705,
+  "couples_n_ge_2": 317,
+  "couples_n_ge_5": 115,
+  "synapses_in_couples_n_ge_2": 1857,
+  "clusters_n_ge_2": 78,
+  "couples_n_ge_2_within_pair": 9,
+  "autapse_couples_n_ge_2_left_out": 0,
+  "couples_n_ge_2_g1": 128,
+  "couples_n_ge_2_not_g2_listed": 242,
+  "couples_n_ge_2_g2_listed": 75,
+  "couples_n_ge_2_by_region": {
+   "episphere": 114,
+   "between": 103,
+   "trunk": 100
+  },
+  "couples_n_ge_2_total_2_to_4": 202,
+  "couples_n_ge_2_total_5_up": 115,
+  "types_with_a_pair": 112,
+  "types_with_a_pair_carrying_earlier_reference": 59,
+  "cells_left_out": {
+   "type SN-YF5cil or pygPBunp": 2,
+   "listed under two types": 2,
+   "midline (no side)": 22,
+   "sided but no single segment": 99,
+   "group without exactly one cell on each side": 2288,
+   "pair with a cell not in the graph": 92,
+   "pair with an immature neuron": 2,
+   "type with a cell of unclear side or segment": 1321
+  },
+  "result": "passes"
+ },
+ "inputs": {
+  "digests": {
+   "data/raw/_scout-2026-11-30/platynereis-annotations/full_connectome_graph.gexf": "1a381554f8e70c5c1fa410334d6b6e2ac1184819f53b82c0a6e75a21ec21463b",
+   "data/raw/_scout-2026-11-30/platynereis-annotations/with_soma_all_annot.txt": "9c157e2e16ea89f9387bb0958ff79d171f25225c9efe26f03bb8d5cc9636e130",
+   "data/raw/_scout-2026-11-30/platynereis-annotations/neuronal_celltypes_table.csv": "25a46a8b1887675df8c955e90ee44b088fab76d4b3cf977beaf6b4da647f7870",
+   "data/raw/platynereis-veraszto2024/Supplementary_File1.csv": "c8cce6dfc4d8f2c4131224d125cca86a103b0047472e6d571ddc63c7616bee88"
+  },
+  "graph_nodes": 2675,
+  "graph_edges": 14066,
+  "graph_duplicate_edges": 0,
+  "graph_synapses": 26881,
+  "typed_cells": 4082,
+  "types": 288,
+  "excluded_types_found": [
+   "SN-YF5cil",
+   "pygPBunp"
+  ],
+  "typed_cells_whose_table_type_differs_from_their_annotation": 4
+ },
+ "count_unit": {
+  "couples_used": 100,
+  "edges": 200,
+  "cells_read": 152,
+  "project": 11,
+  "section_nm": 40.0,
+  "radius_nm": 500.0,
+  "threshold": 0.25,
+  "smallest_couple_total_used": 5,
+  "seconds_fetching": 546.2,
+  "edges_with_markers": 188,
+  "markers": 1252,
+  "graph_weight_of_these_edges": 1254,
+  "edges_with_synapses_in_graph_or_markers": 188,
+  "share_of_those_edges_where_markers_equal_graph_weight": 0.9893617021276596,
+  "edges_with_more_markers_than_weight": 0,
+  "edges_with_fewer_markers_than_weight": 2,
+  "pooled_share_with_neighbour_in_next_section": 0.03913738019169329,
+  "median_share_per_edge": 0.0,
+  "share_of_edges_above_threshold": 0.047872340425531915,
+  "description_only": {
+   "pooled_share_within_250_nm": 0.023961661341853034,
+   "pooled_share_within_500_nm": 0.03913738019169329,
+   "pooled_share_within_1000_nm": 0.06549520766773163
+  },
+  "description_only_marker_pairs_within_radius_by_section_gap": {
+   "0": 36,
+   "1": 26,
+   "2": 68,
+   "3_or_more": 606
+  },
+  "result": "passes"
+ },
+ "seconds": 548.6,
+ "run_at": "2026-11-30 00:12:32 +0530"
+}

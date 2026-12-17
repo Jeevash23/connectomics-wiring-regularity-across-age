@@ -1,0 +1,835 @@
+{
+ "label": "Amendment 5. Gates on contact alone. Counts decide only which couples exist.",
+ "thresholds": {
+  "coverage": 0.8,
+  "precision": 0.9,
+  "names": 0.85
+ },
+ "animals": {
+  "dataset2": {
+   "newborn_couples_rules_1_and_2": 226,
+   "of_which_pass_rules_3_and_4": 218,
+   "of_which_fail_rule_3_unnamed_cell": 8,
+   "of_which_fail_rule_4_no_contact_on_a_side": 0,
+   "coverage": 0.9646017699115044,
+   "couples_with_both_halves": 218,
+   "odd_even_correlation": 0.9189195845960979,
+   "reliability": 0.957746840433145,
+   "sd_of_c": 0.10231392654419447,
+   "error_sd_of_c": 0.0210312142160989,
+   "names_hidden_check_right": 1.0,
+   "names_cells_checked": 43,
+   "pass": {
+    "coverage": true,
+    "precision": true,
+    "names": true
+   },
+   "passes_all": true,
+   "other_couples_rules_1_and_2": 31,
+   "other_coverage": 1.0,
+   "measure": {
+    "voxel_nm": 5.12,
+    "section_nm": 50.0,
+    "reach_nm": [
+     31.0,
+     18.0,
+     49.0,
+     141.0
+    ],
+    "reach_voxels": [
+     6,
+     4,
+     10,
+     28
+    ],
+    "sections": 256,
+    "empty_sections": 11,
+    "marks": 817,
+    "seconds_to_measure": 98.1,
+    "gap_median_nm": 35.84,
+    "share_of_gaps_bridged_by_primary_reach": 0.7723615813565188
+   },
+   "names": {
+    "from_calibration": 143,
+    "added_by_the_rule": 9,
+    "check_on_named_cells": {
+     "cells_checked": 43,
+     "share_right_under_the_rule": 1.0,
+     "tied_votes_not_checked": 3,
+     "share_right_if_ties_counted_wrong": 0.9347826086956522
+    },
+    "added": {
+     "AVAL": {
+      "label": 71,
+      "votes": 26,
+      "marks_around": 26,
+      "purity": 1.0,
+      "recall": 0.929
+     },
+     "AVAR": {
+      "label": 109,
+      "votes": 21,
+      "marks_around": 21,
+      "purity": 1.0,
+      "recall": 0.778
+     },
+     "AVBL": {
+      "label": 177,
+      "votes": 21,
+      "marks_around": 21,
+      "purity": 1.0,
+      "recall": 0.875
+     },
+     "AVBR": {
+      "label": 62,
+      "votes": 17,
+      "marks_around": 17,
+      "purity": 1.0,
+      "recall": 0.81
+     },
+     "AVEL": {
+      "label": 76,
+      "votes": 26,
+      "marks_around": 27,
+      "purity": 0.963,
+      "recall": 0.634
+     },
+     "AVER": {
+      "label": 75,
+      "votes": 39,
+      "marks_around": 39,
+      "purity": 1.0,
+      "recall": 0.796
+     },
+     "RIPL": {
+      "label": 131,
+      "votes": 17,
+      "marks_around": 17,
+      "purity": 1.0,
+      "recall": 0.68
+     },
+     "RIPR": {
+      "label": 148,
+      "votes": 15,
+      "marks_around": 15,
+      "purity": 1.0,
+      "recall": 0.625
+     },
+     "SIAVL": {
+      "label": 33,
+      "votes": 6,
+      "marks_around": 6,
+      "purity": 1.0,
+      "recall": 0.857
+     }
+    },
+    "rejected_candidates_same_name": 0,
+    "names_with_equal_claims_given_to_no_one": 0,
+    "unnamed_labels_with_a_tied_vote": 9
+   },
+   "role": "test animal"
+  },
+  "dataset3": {
+   "newborn_couples_rules_1_and_2": 206,
+   "of_which_pass_rules_3_and_4": 202,
+   "of_which_fail_rule_3_unnamed_cell": 4,
+   "of_which_fail_rule_4_no_contact_on_a_side": 0,
+   "coverage": 0.9805825242718447,
+   "couples_with_both_halves": 202,
+   "odd_even_correlation": 0.8553509301795176,
+   "reliability": 0.9220368139161218,
+   "sd_of_c": 0.09282500343167743,
+   "error_sd_of_c": 0.025918494015367576,
+   "names_hidden_check_right": 1.0,
+   "names_cells_checked": 43,
+   "pass": {
+    "coverage": true,
+    "precision": true,
+    "names": true
+   },
+   "passes_all": true,
+   "other_couples_rules_1_and_2": 40,
+   "other_coverage": 0.975,
+   "measure": {
+    "voxel_nm": 4.0,
+    "section_nm": 30.0,
+    "reach_nm": [
+     31.0,
+     18.0,
+     49.0,
+     141.0
+    ],
+    "reach_voxels": [
+     8,
+     5,
+     12,
+     35
+    ],
+    "sections": 224,
+    "empty_sections": 0,
+    "marks": 941,
+    "seconds_to_measure": 300.5,
+    "gap_median_nm": 44.0,
+    "share_of_gaps_bridged_by_primary_reach": 0.6491350029975325
+   },
+   "names": {
+    "from_calibration": 143,
+    "added_by_the_rule": 9,
+    "check_on_named_cells": {
+     "cells_checked": 43,
+     "share_right_under_the_rule": 1.0,
+     "tied_votes_not_checked": 6,
+     "share_right_if_ties_counted_wrong": 0.8775510204081632
+    },
+    "added": {
+     "AVAL": {
+      "label": 44,
+      "votes": 15,
+      "marks_around": 15,
+      "purity": 1.0,
+      "recall": 0.652
+     },
+     "AVAR": {
+      "label": 67,
+      "votes": 20,
+      "marks_around": 20,
+      "purity": 1.0,
+      "recall": 0.645
+     },
+     "AVBL": {
+      "label": 89,
+      "votes": 21,
+      "marks_around": 21,
+      "purity": 1.0,
+      "recall": 0.778
+     },
+     "AVBR": {
+      "label": 88,
+      "votes": 31,
+      "marks_around": 31,
+      "purity": 1.0,
+      "recall": 0.912
+     },
+     "AVDL": {
+      "label": 164,
+      "votes": 7,
+      "marks_around": 7,
+      "purity": 1.0,
+      "recall": 0.778
+     },
+     "AVDR": {
+      "label": 50,
+      "votes": 5,
+      "marks_around": 5,
+      "purity": 1.0,
+      "recall": 0.833
+     },
+     "AVEL": {
+      "label": 162,
+      "votes": 23,
+      "marks_around": 23,
+      "purity": 1.0,
+      "recall": 0.535
+     },
+     "AVER": {
+      "label": 171,
+      "votes": 31,
+      "marks_around": 31,
+      "purity": 1.0,
+      "recall": 0.646
+     },
+     "RIPR": {
+      "label": 27,
+      "votes": 16,
+      "marks_around": 16,
+      "purity": 1.0,
+      "recall": 0.593
+     }
+    },
+    "rejected_candidates_same_name": 0,
+    "names_with_equal_claims_given_to_no_one": 0,
+    "unnamed_labels_with_a_tied_vote": 11
+   },
+   "role": "test animal"
+  },
+  "dataset4": {
+   "newborn_couples_rules_1_and_2": 232,
+   "of_which_pass_rules_3_and_4": 222,
+   "of_which_fail_rule_3_unnamed_cell": 9,
+   "of_which_fail_rule_4_no_contact_on_a_side": 1,
+   "coverage": 0.9568965517241379,
+   "couples_with_both_halves": 221,
+   "odd_even_correlation": 0.937409840095744,
+   "reliability": 0.9676938980029322,
+   "sd_of_c": 0.12136053199527497,
+   "error_sd_of_c": 0.0218132185928462,
+   "names_hidden_check_right": 0.9821428571428571,
+   "names_cells_checked": 56,
+   "pass": {
+    "coverage": true,
+    "precision": true,
+    "names": true
+   },
+   "passes_all": true,
+   "other_couples_rules_1_and_2": 73,
+   "other_coverage": 0.9315068493150684,
+   "measure": {
+    "voxel_nm": 4.0,
+    "section_nm": 30.0,
+    "reach_nm": [
+     31.0,
+     18.0,
+     49.0,
+     141.0
+    ],
+    "reach_voxels": [
+     8,
+     5,
+     12,
+     35
+    ],
+    "sections": 272,
+    "empty_sections": 5,
+    "marks": 1296,
+    "seconds_to_measure": 554.9,
+    "gap_median_nm": 40.0,
+    "share_of_gaps_bridged_by_primary_reach": 0.6900961226127412
+   },
+   "names": {
+    "from_calibration": 147,
+    "added_by_the_rule": 13,
+    "check_on_named_cells": {
+     "cells_checked": 56,
+     "share_right_under_the_rule": 0.9821428571428571,
+     "tied_votes_not_checked": 6,
+     "share_right_if_ties_counted_wrong": 0.8870967741935484
+    },
+    "added": {
+     "AVAL": {
+      "label": 97,
+      "votes": 29,
+      "marks_around": 29,
+      "purity": 1.0,
+      "recall": 0.674
+     },
+     "AVAR": {
+      "label": 190,
+      "votes": 23,
+      "marks_around": 23,
+      "purity": 1.0,
+      "recall": 0.767
+     },
+     "AVBL": {
+      "label": 52,
+      "votes": 29,
+      "marks_around": 29,
+      "purity": 1.0,
+      "recall": 0.744
+     },
+     "AVBR": {
+      "label": 54,
+      "votes": 28,
+      "marks_around": 28,
+      "purity": 1.0,
+      "recall": 0.737
+     },
+     "AVDL": {
+      "label": 140,
+      "votes": 7,
+      "marks_around": 7,
+      "purity": 1.0,
+      "recall": 0.583
+     },
+     "AVDR": {
+      "label": 55,
+      "votes": 13,
+      "marks_around": 13,
+      "purity": 1.0,
+      "recall": 0.722
+     },
+     "AVEL": {
+      "label": 132,
+      "votes": 51,
+      "marks_around": 51,
+      "purity": 1.0,
+      "recall": 0.75
+     },
+     "AVER": {
+      "label": 120,
+      "votes": 43,
+      "marks_around": 44,
+      "purity": 0.977,
+      "recall": 0.597
+     },
+     "RIPR": {
+      "label": 92,
+      "votes": 19,
+      "marks_around": 19,
+      "purity": 1.0,
+      "recall": 0.576
+     },
+     "SIADL": {
+      "label": 164,
+      "votes": 7,
+      "marks_around": 8,
+      "purity": 0.875,
+      "recall": 0.583
+     },
+     "SIAVL": {
+      "label": 23,
+      "votes": 5,
+      "marks_around": 5,
+      "purity": 1.0,
+      "recall": 0.833
+     },
+     "SIAVR": {
+      "label": 121,
+      "votes": 5,
+      "marks_around": 5,
+      "purity": 1.0,
+      "recall": 1.0
+     },
+     "SIBDL": {
+      "label": 118,
+      "votes": 5,
+      "marks_around": 5,
+      "purity": 1.0,
+      "recall": 0.833
+     }
+    },
+    "rejected_candidates_same_name": 0,
+    "names_with_equal_claims_given_to_no_one": 0,
+    "unnamed_labels_with_a_tied_vote": 8
+   },
+   "role": "test animal"
+  },
+  "dataset5": {
+   "newborn_couples_rules_1_and_2": 247,
+   "of_which_pass_rules_3_and_4": 232,
+   "of_which_fail_rule_3_unnamed_cell": 15,
+   "of_which_fail_rule_4_no_contact_on_a_side": 0,
+   "coverage": 0.9392712550607287,
+   "couples_with_both_halves": 232,
+   "odd_even_correlation": 0.977263896204906,
+   "reliability": 0.9885012294824514,
+   "sd_of_c": 0.1102488588921859,
+   "error_sd_of_c": 0.011822240949758577,
+   "names_hidden_check_right": 0.9791666666666666,
+   "names_cells_checked": 48,
+   "pass": {
+    "coverage": true,
+    "precision": true,
+    "names": true
+   },
+   "passes_all": true,
+   "other_couples_rules_1_and_2": 109,
+   "other_coverage": 0.9357798165137615,
+   "measure": {
+    "voxel_nm": 4.0,
+    "section_nm": 30.0,
+    "reach_nm": [
+     31.0,
+     18.0,
+     49.0,
+     141.0
+    ],
+    "reach_voxels": [
+     8,
+     5,
+     12,
+     35
+    ],
+    "sections": 640,
+    "empty_sections": 19,
+    "marks": 1887,
+    "seconds_to_measure": 1191.5,
+    "gap_median_nm": 52.0,
+    "share_of_gaps_bridged_by_primary_reach": 0.6116176915369562
+   },
+   "names": {
+    "from_calibration": 153,
+    "added_by_the_rule": 11,
+    "check_on_named_cells": {
+     "cells_checked": 48,
+     "share_right_under_the_rule": 0.9791666666666666,
+     "tied_votes_not_checked": 2,
+     "share_right_if_ties_counted_wrong": 0.94
+    },
+    "added": {
+     "AVAL": {
+      "label": 191,
+      "votes": 41,
+      "marks_around": 41,
+      "purity": 1.0,
+      "recall": 0.651
+     },
+     "AVAR": {
+      "label": 28,
+      "votes": 43,
+      "marks_around": 44,
+      "purity": 0.977,
+      "recall": 0.717
+     },
+     "AVBR": {
+      "label": 131,
+      "votes": 47,
+      "marks_around": 47,
+      "purity": 1.0,
+      "recall": 0.671
+     },
+     "AVDL": {
+      "label": 108,
+      "votes": 17,
+      "marks_around": 17,
+      "purity": 1.0,
+      "recall": 0.708
+     },
+     "AVDR": {
+      "label": 64,
+      "votes": 13,
+      "marks_around": 13,
+      "purity": 1.0,
+      "recall": 0.591
+     },
+     "AVEL": {
+      "label": 71,
+      "votes": 53,
+      "marks_around": 53,
+      "purity": 1.0,
+      "recall": 0.589
+     },
+     "AVER": {
+      "label": 83,
+      "votes": 49,
+      "marks_around": 49,
+      "purity": 1.0,
+      "recall": 0.583
+     },
+     "RIPL": {
+      "label": 36,
+      "votes": 25,
+      "marks_around": 25,
+      "purity": 1.0,
+      "recall": 0.51
+     },
+     "RIPR": {
+      "label": 185,
+      "votes": 24,
+      "marks_around": 24,
+      "purity": 1.0,
+      "recall": 0.545
+     },
+     "SIAVL": {
+      "label": 196,
+      "votes": 9,
+      "marks_around": 9,
+      "purity": 1.0,
+      "recall": 0.643
+     },
+     "SIBDL": {
+      "label": 152,
+      "votes": 6,
+      "marks_around": 6,
+      "purity": 1.0,
+      "recall": 0.667
+     }
+    },
+    "rejected_candidates_same_name": 0,
+    "names_with_equal_claims_given_to_no_one": 0,
+    "unnamed_labels_with_a_tied_vote": 6
+   },
+   "role": "test animal"
+  },
+  "dataset8": {
+   "newborn_couples_rules_1_and_2": 266,
+   "of_which_pass_rules_3_and_4": 246,
+   "of_which_fail_rule_3_unnamed_cell": 20,
+   "of_which_fail_rule_4_no_contact_on_a_side": 0,
+   "coverage": 0.924812030075188,
+   "couples_with_both_halves": 246,
+   "odd_even_correlation": 0.9866838358479252,
+   "reliability": 0.993297290735548,
+   "sd_of_c": 0.11682124494848713,
+   "error_sd_of_c": 0.009564164145418013,
+   "names_hidden_check_right": 0.975609756097561,
+   "names_cells_checked": 41,
+   "pass": {
+    "coverage": true,
+    "precision": true,
+    "names": true
+   },
+   "passes_all": true,
+   "other_couples_rules_1_and_2": 271,
+   "other_coverage": 0.9114391143911439,
+   "measure": {
+    "voxel_nm": 8.0,
+    "section_nm": 30.0,
+    "reach_nm": [
+     31.0,
+     18.0,
+     49.0,
+     141.0
+    ],
+    "reach_voxels": [
+     4,
+     2,
+     6,
+     18
+    ],
+    "sections": 640,
+    "empty_sections": 0,
+    "marks": 3675,
+    "seconds_to_measure": 1120.4,
+    "gap_median_nm": 72.0,
+    "share_of_gaps_bridged_by_primary_reach": 0.49177452697997304
+   },
+   "names": {
+    "from_calibration": 161,
+    "added_by_the_rule": 12,
+    "check_on_named_cells": {
+     "cells_checked": 41,
+     "share_right_under_the_rule": 0.975609756097561,
+     "tied_votes_not_checked": 5,
+     "share_right_if_ties_counted_wrong": 0.8695652173913043
+    },
+    "added": {
+     "AVAR": {
+      "label": 26,
+      "votes": 81,
+      "marks_around": 82,
+      "purity": 0.988,
+      "recall": 0.547
+     },
+     "AVBL": {
+      "label": 216,
+      "votes": 77,
+      "marks_around": 77,
+      "purity": 1.0,
+      "recall": 0.554
+     },
+     "AVBR": {
+      "label": 213,
+      "votes": 87,
+      "marks_around": 87,
+      "purity": 1.0,
+      "recall": 0.626
+     },
+     "AVEL": {
+      "label": 214,
+      "votes": 98,
+      "marks_around": 98,
+      "purity": 1.0,
+      "recall": 0.566
+     },
+     "AVER": {
+      "label": 212,
+      "votes": 96,
+      "marks_around": 96,
+      "purity": 1.0,
+      "recall": 0.615
+     },
+     "SIADL": {
+      "label": 93,
+      "votes": 13,
+      "marks_around": 13,
+      "purity": 1.0,
+      "recall": 0.591
+     },
+     "SIAVL": {
+      "label": 174,
+      "votes": 14,
+      "marks_around": 14,
+      "purity": 1.0,
+      "recall": 0.636
+     },
+     "SIAVR": {
+      "label": 46,
+      "votes": 9,
+      "marks_around": 9,
+      "purity": 1.0,
+      "recall": 0.5
+     },
+     "SIBDL": {
+      "label": 54,
+      "votes": 8,
+      "marks_around": 8,
+      "purity": 1.0,
+      "recall": 0.667
+     },
+     "SIBDR": {
+      "label": 106,
+      "votes": 11,
+      "marks_around": 12,
+      "purity": 0.917,
+      "recall": 0.524
+     },
+     "SIBVL": {
+      "label": 155,
+      "votes": 7,
+      "marks_around": 7,
+      "purity": 1.0,
+      "recall": 0.5
+     },
+     "SIBVR": {
+      "label": 192,
+      "votes": 11,
+      "marks_around": 11,
+      "purity": 1.0,
+      "recall": 0.786
+     }
+    },
+    "rejected_candidates_same_name": 0,
+    "names_with_equal_claims_given_to_no_one": 0,
+    "unnamed_labels_with_a_tied_vote": 5
+   },
+   "role": "test animal"
+  },
+  "dataset6": {
+   "newborn_couples_rules_1_and_2": 243,
+   "of_which_pass_rules_3_and_4": 234,
+   "of_which_fail_rule_3_unnamed_cell": 8,
+   "of_which_fail_rule_4_no_contact_on_a_side": 1,
+   "coverage": 0.9629629629629629,
+   "couples_with_both_halves": 234,
+   "odd_even_correlation": 0.9619175794886682,
+   "reliability": 0.9805891843217709,
+   "sd_of_c": 0.09946735559465386,
+   "error_sd_of_c": 0.013858060879905909,
+   "names_hidden_check_right": 0.9423076923076923,
+   "names_cells_checked": 52,
+   "pass": {
+    "coverage": true,
+    "precision": true,
+    "names": true
+   },
+   "passes_all": true,
+   "other_couples_rules_1_and_2": 143,
+   "other_coverage": 0.9370629370629371,
+   "measure": {
+    "voxel_nm": 6.144,
+    "section_nm": 50.0,
+    "reach_nm": [
+     31.0,
+     18.0,
+     49.0,
+     141.0
+    ],
+    "reach_voxels": [
+     5,
+     3,
+     8,
+     23
+    ],
+    "sections": 320,
+    "empty_sections": 13,
+    "marks": 2017,
+    "seconds_to_measure": 220.1,
+    "gap_median_nm": 49.152,
+    "share_of_gaps_bridged_by_primary_reach": 0.6142435998746322
+   },
+   "names": {
+    "from_calibration": 154,
+    "added_by_the_rule": 11,
+    "check_on_named_cells": {
+     "cells_checked": 52,
+     "share_right_under_the_rule": 0.9423076923076923,
+     "tied_votes_not_checked": 6,
+     "share_right_if_ties_counted_wrong": 0.8448275862068966
+    },
+    "added": {
+     "AVAL": {
+      "label": 44,
+      "votes": 60,
+      "marks_around": 60,
+      "purity": 1.0,
+      "recall": 0.769
+     },
+     "AVAR": {
+      "label": 63,
+      "votes": 59,
+      "marks_around": 59,
+      "purity": 1.0,
+      "recall": 0.756
+     },
+     "AVBL": {
+      "label": 111,
+      "votes": 61,
+      "marks_around": 61,
+      "purity": 1.0,
+      "recall": 0.678
+     },
+     "AVBR": {
+      "label": 99,
+      "votes": 46,
+      "marks_around": 47,
+      "purity": 0.979,
+      "recall": 0.59
+     },
+     "AVDL": {
+      "label": 95,
+      "votes": 19,
+      "marks_around": 19,
+      "purity": 1.0,
+      "recall": 0.613
+     },
+     "AVEL": {
+      "label": 162,
+      "votes": 53,
+      "marks_around": 54,
+      "purity": 0.981,
+      "recall": 0.631
+     },
+     "AVER": {
+      "label": 164,
+      "votes": 61,
+      "marks_around": 61,
+      "purity": 1.0,
+      "recall": 0.629
+     },
+     "RIPL": {
+      "label": 210,
+      "votes": 22,
+      "marks_around": 22,
+      "purity": 1.0,
+      "recall": 0.579
+     },
+     "RIPR": {
+      "label": 202,
+      "votes": 24,
+      "marks_around": 26,
+      "purity": 0.923,
+      "recall": 0.6
+     },
+     "SIAVL": {
+      "label": 138,
+      "votes": 6,
+      "marks_around": 7,
+      "purity": 0.857,
+      "recall": 0.5
+     },
+     "SIBDR": {
+      "label": 120,
+      "votes": 5,
+      "marks_around": 5,
+      "purity": 1.0,
+      "recall": 0.714
+     }
+    },
+    "rejected_candidates_same_name": 0,
+    "names_with_equal_claims_given_to_no_one": 0,
+    "unnamed_labels_with_a_tied_vote": 6
+   },
+   "role": "development animal, for comparison only"
+  }
+ },
+ "passing_test_animals": [
+  "dataset2",
+  "dataset3",
+  "dataset4",
+  "dataset5",
+  "dataset8"
+ ],
+ "pooled_test_possible": true,
+ "seconds": 0.9,
+ "run_at": "2026-11-30 01:26:08 +0530"
+}

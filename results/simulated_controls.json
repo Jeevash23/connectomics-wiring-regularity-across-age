@@ -1,0 +1,286 @@
+{
+ "label": "Simulated controls on synthetic counts. No real data.",
+ "S1_chance": {
+  "couples_150": {
+   "mean_dispersion": 0.981110305581363,
+   "share_more_regular": 0.0175,
+   "share_less_regular": 0.005,
+   "couples_generated": 150,
+   "mean_couples_with_total_at_least_2": 122.935,
+   "sets": 400
+  },
+  "couples_350": {
+   "mean_dispersion": 0.9886700217399149,
+   "share_more_regular": 0.02,
+   "share_less_regular": 0.0075,
+   "couples_generated": 350,
+   "mean_couples_with_total_at_least_2": 286.8575,
+   "sets": 400
+  },
+  "couples_700": {
+   "mean_dispersion": 0.9884935197751485,
+   "share_more_regular": 0.015,
+   "share_less_regular": 0.0075,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 573.8825,
+   "sets": 400
+  }
+ },
+ "S2_regular_0.5": {
+  "mean_dispersion": 0.4900596247976604,
+  "share_more_regular": 1.0,
+  "share_less_regular": 0.0,
+  "couples_generated": 700,
+  "mean_couples_with_total_at_least_2": 597.81,
+  "sets": 100
+ },
+ "S3_regular_0.5_with_misses": {
+  "recall_0.9": {
+   "mean_dispersion": 0.5465259653436845,
+   "share_more_regular": 1.0,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 580.05,
+   "sets": 60,
+   "expected": 0.55
+  },
+  "recall_0.7": {
+   "mean_dispersion": 0.6472103146020755,
+   "share_more_regular": 1.0,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 529.2,
+   "sets": 60,
+   "expected": 0.65
+  },
+  "recall_0.5": {
+   "mean_dispersion": 0.732092671929676,
+   "share_more_regular": 0.9166666666666666,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 457.6333333333333,
+   "sets": 60,
+   "expected": 0.75
+  }
+ },
+ "S4_regular_0.5_with_false_synapses": {
+  "false_rate_0.1": {
+   "mean_dispersion": 0.540237999544165,
+   "share_more_regular": 1.0,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 605.9166666666666,
+   "sets": 60,
+   "expected": 0.5454545454545454
+  },
+  "false_rate_0.3": {
+   "mean_dispersion": 0.6099079097306868,
+   "share_more_regular": 1.0,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 626.4333333333333,
+   "sets": 60,
+   "expected": 0.6153846153846154
+  }
+ },
+ "S5_unequal_copies": {
+  "truth_1.0_ratio_sd_0.2": {
+   "mean_dispersion": 1.2041991501505889,
+   "share_more_regular": 0.0,
+   "share_less_regular": 0.35,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 575.4333333333333,
+   "sets": 60
+  },
+  "truth_1.0_ratio_sd_0.4": {
+   "mean_dispersion": 2.0141577089358744,
+   "share_more_regular": 0.0,
+   "share_less_regular": 1.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 579.35,
+   "sets": 60
+  },
+  "truth_0.5_ratio_sd_0.2": {
+   "mean_dispersion": 0.7174039602031697,
+   "share_more_regular": 0.7666666666666667,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 596.75,
+   "sets": 60
+  },
+  "truth_0.5_ratio_sd_0.4": {
+   "mean_dispersion": 1.3518952564095421,
+   "share_more_regular": 0.0,
+   "share_less_regular": 0.4166666666666667,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 600.3166666666667,
+   "sets": 60
+  }
+ },
+ "S6_power_H1": {
+  "couples_150_truth_0.6": {
+   "mean_dispersion": 0.5739207506714498,
+   "share_more_regular": 0.84,
+   "share_less_regular": 0.0,
+   "couples_generated": 150,
+   "mean_couples_with_total_at_least_2": 126.49,
+   "sets": 200
+  },
+  "couples_150_truth_0.75": {
+   "mean_dispersion": 0.7275630945308136,
+   "share_more_regular": 0.38,
+   "share_less_regular": 0.0,
+   "couples_generated": 150,
+   "mean_couples_with_total_at_least_2": 124.81,
+   "sets": 200
+  },
+  "couples_150_truth_0.9": {
+   "mean_dispersion": 0.8730488310266241,
+   "share_more_regular": 0.08,
+   "share_less_regular": 0.0,
+   "couples_generated": 150,
+   "mean_couples_with_total_at_least_2": 123.74,
+   "sets": 200
+  },
+  "couples_350_truth_0.6": {
+   "mean_dispersion": 0.5917570730081319,
+   "share_more_regular": 0.985,
+   "share_less_regular": 0.0,
+   "couples_generated": 350,
+   "mean_couples_with_total_at_least_2": 295.62,
+   "sets": 200
+  },
+  "couples_350_truth_0.75": {
+   "mean_dispersion": 0.7488086726109101,
+   "share_more_regular": 0.635,
+   "share_less_regular": 0.0,
+   "couples_generated": 350,
+   "mean_couples_with_total_at_least_2": 292.52,
+   "sets": 200
+  },
+  "couples_350_truth_0.9": {
+   "mean_dispersion": 0.9016648753192331,
+   "share_more_regular": 0.13,
+   "share_less_regular": 0.0,
+   "couples_generated": 350,
+   "mean_couples_with_total_at_least_2": 288.805,
+   "sets": 200
+  },
+  "couples_700_truth_0.6": {
+   "mean_dispersion": 0.5907199118632487,
+   "share_more_regular": 0.995,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 591.68,
+   "sets": 200
+  },
+  "couples_700_truth_0.75": {
+   "mean_dispersion": 0.7429367614650196,
+   "share_more_regular": 0.915,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 583.755,
+   "sets": 200
+  },
+  "couples_700_truth_0.9": {
+   "mean_dispersion": 0.8977918472778049,
+   "share_more_regular": 0.22,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 579.43,
+   "sets": 200
+  }
+ },
+ "S7_power_H2": {
+  "core_150_at_0.6_new_170_at_1.0": {
+   "plain": 0.67,
+   "matched_totals": 0.66
+  },
+  "core_150_at_0.75_new_170_at_1.0": {
+   "plain": 0.305,
+   "matched_totals": 0.28
+  },
+  "core_150_at_0.6_new_170_at_0.6": {
+   "plain": 0.05,
+   "matched_totals": 0.055
+  },
+  "core_150_at_1.0_new_170_at_1.0": {
+   "plain": 0.08,
+   "matched_totals": 0.09
+  },
+  "core_350_at_0.6_new_350_at_1.0": {
+   "plain": 0.905,
+   "matched_totals": 0.885
+  },
+  "core_350_at_0.75_new_350_at_1.0": {
+   "plain": 0.395,
+   "matched_totals": 0.375
+  },
+  "core_350_at_0.6_new_350_at_0.6": {
+   "plain": 0.055,
+   "matched_totals": 0.04
+  },
+  "core_350_at_1.0_new_350_at_1.0": {
+   "plain": 0.05,
+   "matched_totals": 0.055
+  },
+  "core_350_at_0.6_new_600_at_1.0": {
+   "plain": 0.92,
+   "matched_totals": 0.92
+  },
+  "core_350_at_0.75_new_600_at_1.0": {
+   "plain": 0.575,
+   "matched_totals": 0.565
+  },
+  "core_350_at_0.6_new_600_at_0.6": {
+   "plain": 0.03,
+   "matched_totals": 0.045
+  },
+  "core_350_at_1.0_new_600_at_1.0": {
+   "plain": 0.03,
+   "matched_totals": 0.045
+  }
+ },
+ "S8_LIMIT_merged_synapses": {
+  "merge_prob_0.3": {
+   "mean_dispersion": 0.8977627532780399,
+   "share_more_regular": 0.3,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 558.1166666666667,
+   "sets": 60
+  },
+  "merge_prob_0.6": {
+   "mean_dispersion": 0.732807062099615,
+   "share_more_regular": 0.9333333333333333,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 544.8833333333333,
+   "sets": 60
+  }
+ },
+ "S9_LIMIT_copy_filled_from_the_other": {
+  "fill_prob_0.3": {
+   "mean_dispersion": 0.9729066155149858,
+   "share_more_regular": 0.08333333333333333,
+   "share_less_regular": 0.03333333333333333,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 594.4333333333333,
+   "sets": 60
+  },
+  "fill_prob_0.6": {
+   "mean_dispersion": 0.929204489436575,
+   "share_more_regular": 0.15,
+   "share_less_regular": 0.0,
+   "couples_generated": 700,
+   "mean_couples_with_total_at_least_2": 619.15,
+   "sets": 60
+  }
+ },
+ "S10_regular_core_plus_chance_additions": {
+  "all_couples": 0.7334190127571462,
+  "core": 0.4865316519561293,
+  "additions": 0.9779660250129746,
+  "share_contrast_found": 0.99
+ }
+}

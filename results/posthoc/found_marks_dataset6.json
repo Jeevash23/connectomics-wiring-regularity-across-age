@@ -1,0 +1,70 @@
+{
+ "label": "Post hoc. Dataset 6. Do the hand marks the detector finds keep the regularity of the hand counts?",
+ "from_the_test": {
+  "control": 0.4555965337904471,
+  "machine_touching_a_hand_mark": 0.9132808395583024,
+  "machine": 0.9254613399203777
+ },
+ "marks": 2016,
+ "all_marks": {
+  "dispersion": 0.4555965337904471,
+  "couples": 214
+ },
+ "found_marks": {
+  "dispersion": 0.5157393629077892,
+  "couples": 179
+ },
+ "marks_not_found": {
+  "dispersion": 0.7361818212985206,
+  "couples": 156
+ },
+ "blind_detector": {
+  "uniform": {
+   "middle": 0.6983782719929665,
+   "range": [
+    0.5408969506448243,
+    0.8939391161090344
+   ],
+   "share_of_draws_at_or_above_found": 0.9920039980009995
+  },
+  "by region": {
+   "middle": 0.7427344741731813,
+   "range": [
+    0.5660460907524246,
+    0.9475275158744557
+   ],
+   "share_of_draws_at_or_above_found": 0.9975012493753124
+  },
+  "by size": {
+   "middle": 0.6159075365043356,
+   "range": [
+    0.46983434241674654,
+    0.8068276486957325
+   ],
+   "share_of_draws_at_or_above_found": 0.9000499750124937
+  },
+  "by region and size": {
+   "middle": 0.6607831960926345,
+   "range": [
+    0.5038846230950982,
+    0.8517415511922659
+   ],
+   "share_of_draws_at_or_above_found": 0.9630184907546226
+  }
+ },
+ "share_found": 0.5124007936507936,
+ "found_by_fifth_of_size": [
+  0.31435643564356436,
+  0.4292803970223325,
+  0.48883374689826303,
+  0.6104218362282878,
+  0.7196029776674938
+ ],
+ "regional_chance_10_50_90": [
+  0.39705882352941174,
+  0.5128205128205128,
+  0.6236111111111111
+ ],
+ "seconds": 143.5,
+ "run_at": "2026-11-29 16:46:54 +0530"
+}

@@ -1,0 +1,1248 @@
+{
+ "label": "EXPLORATORY, discovery animals only. Written after the pre-freeze review. Not a test",
+ "Q1": {
+  "Dataset1": {
+   "reference": "Dataset2",
+   "all": {
+    "n_couples": 218,
+    "share": 0.5059665871121718,
+    "dispersion": 0.41748113762274974,
+    "interval": [
+     0.3351783125975168,
+     0.5133282162914912
+    ],
+    "mean_total": 3.8440366972477062,
+    "one_copy_empty_observed": 0.11926605504587157,
+    "one_copy_empty_expected": 0.25303354139987,
+    "by_total": {
+     "2-2": {
+      "n_couples": 74,
+      "dispersion": 0.6187693538493375
+     },
+     "3-4": {
+      "n_couples": 82,
+      "dispersion": 0.3965624278333531
+     },
+     "5-8": {
+      "n_couples": 54,
+      "dispersion": 0.310876906204966
+     }
+    }
+   },
+   "in_the_newborn": {
+    "n_couples": 209,
+    "share": 0.5085365853658537,
+    "dispersion": 0.40824613201770477,
+    "interval": [
+     0.32162290740511357,
+     0.5052502514546591
+    ],
+    "mean_total": 3.923444976076555,
+    "one_copy_empty_observed": 0.10526315789473684,
+    "one_copy_empty_expected": 0.24248222537693667,
+    "by_total": {
+     "2-2": {
+      "n_couples": 65,
+      "dispersion": 0.5780122609299466
+     },
+     "3-4": {
+      "n_couples": 82,
+      "dispersion": 0.39572988033478723
+     },
+     "5-8": {
+      "n_couples": 54,
+      "dispersion": 0.3117558345194936
+     }
+    }
+   },
+   "on_both_sides_in_the_newborn": {
+    "n_couples": 188,
+    "share": 0.4986979166666667,
+    "dispersion": 0.38492626281464404,
+    "interval": [
+     0.30096188352867076,
+     0.485603191405994
+    ],
+    "mean_total": 4.085106382978723,
+    "one_copy_empty_observed": 0.0797872340425532,
+    "one_copy_empty_expected": 0.22333971255151713,
+    "by_total": {
+     "2-2": {
+      "n_couples": 50,
+      "dispersion": 0.48001681869044793
+     },
+     "3-4": {
+      "n_couples": 77,
+      "dispersion": 0.3938898136510129
+     },
+     "5-8": {
+      "n_couples": 53,
+      "dispersion": 0.3162056001776378
+     }
+    }
+   },
+   "not_in_the_newborn": {
+    "n_couples": 9
+   }
+  },
+  "Dataset2": {
+   "reference": "Dataset1",
+   "all": {
+    "n_couples": 281,
+    "share": 0.5124416796267496,
+    "dispersion": 0.3947241258278157,
+    "interval": [
+     0.33376286835716107,
+     0.46437003542513117
+    ],
+    "mean_total": 4.576512455516014,
+    "one_copy_empty_observed": 0.07473309608540925,
+    "one_copy_empty_expected": 0.21791372506398116,
+    "by_total": {
+     "2-2": {
+      "n_couples": 84,
+      "dispersion": 0.40980877954761846
+     },
+     "3-4": {
+      "n_couples": 86,
+      "dispersion": 0.45918857122763074
+     },
+     "5-8": {
+      "n_couples": 86,
+      "dispersion": 0.40183852072552023
+     },
+     "9-16": {
+      "n_couples": 22,
+      "dispersion": 0.30691366842889817
+     }
+    }
+   },
+   "in_the_newborn": {
+    "n_couples": 241,
+    "share": 0.512154233025985,
+    "dispersion": 0.38818738711308637,
+    "interval": [
+     0.3251691399124202,
+     0.45839279713586734
+    ],
+    "mean_total": 4.950207468879668,
+    "one_copy_empty_observed": 0.04979253112033195,
+    "one_copy_empty_expected": 0.18269233132495463,
+    "by_total": {
+     "2-2": {
+      "n_couples": 54,
+      "dispersion": 0.3012573670064348
+     },
+     "3-4": {
+      "n_couples": 77,
+      "dispersion": 0.4790574219837425
+     },
+     "5-8": {
+      "n_couples": 85,
+      "dispersion": 0.4041229020470652
+     },
+     "9-16": {
+      "n_couples": 22,
+      "dispersion": 0.3073005281281698
+     }
+    }
+   },
+   "on_both_sides_in_the_newborn": {
+    "n_couples": 175,
+    "share": 0.5217391304347826,
+    "dispersion": 0.33111192817967333,
+    "interval": [
+     0.2718605320863386,
+     0.3979773635235698
+    ],
+    "mean_total": 5.651428571428571,
+    "one_copy_empty_observed": 0.011428571428571429,
+    "one_copy_empty_expected": 0.13210141862163832,
+    "by_total": {
+     "2-2": {
+      "n_couples": 22,
+      "dispersion": 0.08694903581267223
+     },
+     "3-4": {
+      "n_couples": 52,
+      "dispersion": 0.357730531117628
+     },
+     "5-8": {
+      "n_couples": 76,
+      "dispersion": 0.35859655880842317
+     },
+     "9-16": {
+      "n_couples": 22,
+      "dispersion": 0.29841331772662255
+     }
+    }
+   },
+   "not_in_the_newborn": {
+    "n_couples": 40,
+    "share": 0.5161290322580645,
+    "dispersion": 0.4779569892473118,
+    "interval": [
+     0.2965587345157657,
+     0.6786184895833334
+    ],
+    "mean_total": 2.325,
+    "one_copy_empty_observed": 0.225,
+    "one_copy_empty_expected": 0.43026958780579977,
+    "by_total": {
+     "2-2": {
+      "n_couples": 30,
+      "dispersion": 0.6070138888888889
+     }
+    }
+   }
+  },
+  "Dataset3": {
+   "reference": "Dataset1",
+   "all": {
+    "n_couples": 286,
+    "share": 0.5035161744022504,
+    "dispersion": 0.4702749682104712,
+    "interval": [
+     0.3739532942102905,
+     0.5734711346099813
+    ],
+    "mean_total": 4.972027972027972,
+    "one_copy_empty_observed": 0.12237762237762238,
+    "one_copy_empty_expected": 0.20096308009649086,
+    "by_total": {
+     "2-2": {
+      "n_couples": 75,
+      "dispersion": 0.6927163815341763
+     },
+     "3-4": {
+      "n_couples": 94,
+      "dispersion": 0.6353182415899358
+     },
+     "5-8": {
+      "n_couples": 84,
+      "dispersion": 0.4188336084271492
+     },
+     "9-16": {
+      "n_couples": 28,
+      "dispersion": 0.3623159992236503
+     }
+    }
+   },
+   "in_the_newborn": {
+    "n_couples": 231,
+    "share": 0.5027580772261623,
+    "dispersion": 0.4471801657544861,
+    "interval": [
+     0.348078250151777,
+     0.5502644737016739
+    ],
+    "mean_total": 5.4935064935064934,
+    "one_copy_empty_observed": 0.09523809523809523,
+    "one_copy_empty_expected": 0.16573199100209485,
+    "by_total": {
+     "2-2": {
+      "n_couples": 46,
+      "dispersion": 0.6947748392048033
+     },
+     "3-4": {
+      "n_couples": 70,
+      "dispersion": 0.619002907215378
+     },
+     "5-8": {
+      "n_couples": 82,
+      "dispersion": 0.4207373587669238
+     },
+     "9-16": {
+      "n_couples": 28,
+      "dispersion": 0.3621364828221986
+     }
+    }
+   },
+   "on_both_sides_in_the_newborn": {
+    "n_couples": 169,
+    "share": 0.5127478753541076,
+    "dispersion": 0.4400144767226506,
+    "interval": [
+     0.3245797917900202,
+     0.5664760818578897
+    ],
+    "mean_total": 6.266272189349112,
+    "one_copy_empty_observed": 0.07692307692307693,
+    "one_copy_empty_expected": 0.12294081486808359,
+    "by_total": {
+     "2-2": {
+      "n_couples": 20,
+      "dispersion": 0.781411409482205
+     },
+     "3-4": {
+      "n_couples": 47,
+      "dispersion": 0.651462526048656
+     },
+     "5-8": {
+      "n_couples": 69,
+      "dispersion": 0.4248172731439591
+     },
+     "9-16": {
+      "n_couples": 28,
+      "dispersion": 0.36906899101313295
+     }
+    }
+   },
+   "not_in_the_newborn": {
+    "n_couples": 55,
+    "share": 0.5098039215686274,
+    "dispersion": 0.6613373554550023,
+    "interval": [
+     0.44643617526777024,
+     0.9052050139306083
+    ],
+    "mean_total": 2.7818181818181817,
+    "one_copy_empty_observed": 0.23636363636363636,
+    "one_copy_empty_expected": 0.34909738135046214,
+    "by_total": {
+     "2-2": {
+      "n_couples": 29,
+      "dispersion": 0.6906896551724138
+     },
+     "3-4": {
+      "n_couples": 24,
+      "dispersion": 0.682224281742354
+     }
+    }
+   }
+  },
+  "Dataset4": {
+   "reference": "Dataset1",
+   "all": {
+    "n_couples": 352,
+    "share": 0.5235498264749628,
+    "dispersion": 0.5382792942344313,
+    "interval": [
+     0.4584333471030531,
+     0.6299504312886077
+    ],
+    "mean_total": 5.730113636363637,
+    "one_copy_empty_observed": 0.11647727272727272,
+    "one_copy_empty_expected": 0.19184374215934133,
+    "by_total": {
+     "2-2": {
+      "n_couples": 90,
+      "dispersion": 0.7087468620474602
+     },
+     "3-4": {
+      "n_couples": 98,
+      "dispersion": 0.6972966093186872
+     },
+     "5-8": {
+      "n_couples": 94,
+      "dispersion": 0.5995653271151945
+     },
+     "9-16": {
+      "n_couples": 57,
+      "dispersion": 0.450983668863355
+     }
+    }
+   },
+   "in_the_newborn": {
+    "n_couples": 254,
+    "share": 0.5275821596244131,
+    "dispersion": 0.5092284697529214,
+    "interval": [
+     0.40976707970758114,
+     0.6086380953961003
+    ],
+    "mean_total": 6.708661417322834,
+    "one_copy_empty_observed": 0.07480314960629922,
+    "one_copy_empty_expected": 0.139397640045473,
+    "by_total": {
+     "2-2": {
+      "n_couples": 42,
+      "dispersion": 0.706761431660733
+     },
+     "3-4": {
+      "n_couples": 62,
+      "dispersion": 0.5891356321547297
+     },
+     "5-8": {
+      "n_couples": 83,
+      "dispersion": 0.6164777772269442
+     },
+     "9-16": {
+      "n_couples": 54,
+      "dispersion": 0.4470564369566219
+     }
+    }
+   },
+   "on_both_sides_in_the_newborn": {
+    "n_couples": 178,
+    "share": 0.5277177825773938,
+    "dispersion": 0.46834080345744833,
+    "interval": [
+     0.36470326657748886,
+     0.5811864274153242
+    ],
+    "mean_total": 7.803370786516854,
+    "one_copy_empty_observed": 0.03932584269662921,
+    "one_copy_empty_expected": 0.10450459068045703,
+    "by_total": {
+     "2-2": {
+      "n_couples": 19,
+      "dispersion": 0.5223967263098349
+     },
+     "3-4": {
+      "n_couples": 37,
+      "dispersion": 0.6506073404933336
+     },
+     "5-8": {
+      "n_couples": 57,
+      "dispersion": 0.5606073749464459
+     },
+     "9-16": {
+      "n_couples": 52,
+      "dispersion": 0.4370774481888721
+     }
+    }
+   },
+   "not_in_the_newborn": {
+    "n_couples": 98,
+    "share": 0.5015974440894568,
+    "dispersion": 0.6864837915386337,
+    "interval": [
+     0.5490368585856291,
+     0.8630490385342426
+    ],
+    "mean_total": 3.193877551020408,
+    "one_copy_empty_observed": 0.22448979591836735,
+    "one_copy_empty_expected": 0.3274137530513005,
+    "by_total": {
+     "2-2": {
+      "n_couples": 48,
+      "dispersion": 0.7080947350155153
+     },
+     "3-4": {
+      "n_couples": 36,
+      "dispersion": 0.8516284514785827
+     }
+    }
+   }
+  },
+  "Dataset5": {
+   "reference": "Dataset1",
+   "all": {
+    "n_couples": 438,
+    "share": 0.5021082220660577,
+    "dispersion": 0.5796798048382446,
+    "interval": [
+     0.4835645795493186,
+     0.6997258591752432
+    ],
+    "mean_total": 6.497716894977169,
+    "one_copy_empty_observed": 0.16666666666666666,
+    "one_copy_empty_expected": 0.19813824522575704,
+    "by_total": {
+     "2-2": {
+      "n_couples": 127,
+      "dispersion": 0.772101231004678
+     },
+     "3-4": {
+      "n_couples": 98,
+      "dispersion": 0.9134179607172026
+     },
+     "5-8": {
+      "n_couples": 111,
+      "dispersion": 0.6615065324021324
+     },
+     "9-16": {
+      "n_couples": 70,
+      "dispersion": 0.4884848010302046
+     },
+     "17-64": {
+      "n_couples": 32,
+      "dispersion": 0.3873777734324607
+     }
+    }
+   },
+   "in_the_newborn": {
+    "n_couples": 267,
+    "share": 0.5002215330084182,
+    "dispersion": 0.4911867683118097,
+    "interval": [
+     0.3844076871401043,
+     0.6090116013854727
+    ],
+    "mean_total": 8.453183520599252,
+    "one_copy_empty_observed": 0.06367041198501873,
+    "one_copy_empty_expected": 0.11697766702331885,
+    "by_total": {
+     "2-2": {
+      "n_couples": 38,
+      "dispersion": 0.6841644147092946
+     },
+     "3-4": {
+      "n_couples": 54,
+      "dispersion": 0.4918660736218106
+     },
+     "5-8": {
+      "n_couples": 82,
+      "dispersion": 0.6125460813648419
+     },
+     "9-16": {
+      "n_couples": 61,
+      "dispersion": 0.4808386582842476
+     },
+     "17-64": {
+      "n_couples": 32,
+      "dispersion": 0.39525446845050305
+     }
+    }
+   },
+   "on_both_sides_in_the_newborn": {
+    "n_couples": 178,
+    "share": 0.4964226747385801,
+    "dispersion": 0.40517499376060506,
+    "interval": [
+     0.3244710117431681,
+     0.47792774988304904
+    ],
+    "mean_total": 10.207865168539326,
+    "one_copy_empty_observed": 0.02247191011235955,
+    "one_copy_empty_expected": 0.07933034902328323,
+    "by_total": {
+     "2-2": {
+      "n_couples": 17,
+      "dispersion": 0.4673476420483499
+     },
+     "3-4": {
+      "n_couples": 24,
+      "dispersion": 0.3816569227411786
+     },
+     "5-8": {
+      "n_couples": 56,
+      "dispersion": 0.4406323547348737
+     },
+     "9-16": {
+      "n_couples": 50,
+      "dispersion": 0.40399327043278144
+     },
+     "17-64": {
+      "n_couples": 31,
+      "dispersion": 0.38766788770471927
+     }
+    }
+   },
+   "not_in_the_newborn": {
+    "n_couples": 171,
+    "share": 0.5093378607809848,
+    "dispersion": 0.9191976704793572,
+    "interval": [
+     0.6954700108801367,
+     1.21082884095135
+    ],
+    "mean_total": 3.4444444444444446,
+    "one_copy_empty_observed": 0.32748538011695905,
+    "one_copy_empty_expected": 0.32503160700235134,
+    "by_total": {
+     "2-2": {
+      "n_couples": 89,
+      "dispersion": 0.8133274367248554
+     },
+     "3-4": {
+      "n_couples": 44,
+      "dispersion": 1.4893669374299572
+     },
+     "5-8": {
+      "n_couples": 29,
+      "dispersion": 0.805960393101169
+     }
+    }
+   }
+  },
+  "Dataset6": {
+   "reference": "Dataset1",
+   "all": {
+    "n_couples": 450,
+    "share": 0.4992005116725296,
+    "dispersion": 0.5104614609946567,
+    "interval": [
+     0.4490645454176085,
+     0.5916920500560433
+    ],
+    "mean_total": 6.948888888888889,
+    "one_copy_empty_observed": 0.1288888888888889,
+    "one_copy_empty_expected": 0.1716132279747244,
+    "by_total": {
+     "2-2": {
+      "n_couples": 103,
+      "dispersion": 0.8545004225768106
+     },
+     "3-4": {
+      "n_couples": 109,
+      "dispersion": 0.7386690065885982
+     },
+     "5-8": {
+      "n_couples": 121,
+      "dispersion": 0.5190848345779717
+     },
+     "9-16": {
+      "n_couples": 81,
+      "dispersion": 0.5425138729245947
+     },
+     "17-64": {
+      "n_couples": 36,
+      "dispersion": 0.28397884857055067
+     }
+    }
+   },
+   "in_the_newborn": {
+    "n_couples": 261,
+    "share": 0.496447973255328,
+    "dispersion": 0.4274055799136733,
+    "interval": [
+     0.366381099275526,
+     0.5126631544468198
+    ],
+    "mean_total": 9.168582375478927,
+    "one_copy_empty_observed": 0.05747126436781609,
+    "one_copy_empty_expected": 0.09970576400761301,
+    "by_total": {
+     "2-2": {
+      "n_couples": 30,
+      "dispersion": 0.805824845970074
+     },
+     "3-4": {
+      "n_couples": 47,
+      "dispersion": 0.5264482429041862
+     },
+     "5-8": {
+      "n_couples": 81,
+      "dispersion": 0.4391775455309749
+     },
+     "9-16": {
+      "n_couples": 67,
+      "dispersion": 0.5256310171214217
+     },
+     "17-64": {
+      "n_couples": 36,
+      "dispersion": 0.28188804075447754
+     }
+    }
+   },
+   "on_both_sides_in_the_newborn": {
+    "n_couples": 176,
+    "share": 0.48975409836065575,
+    "dispersion": 0.3667582567047116,
+    "interval": [
+     0.3069404109142557,
+     0.4442095558682723
+    ],
+    "mean_total": 11.090909090909092,
+    "one_copy_empty_observed": 0.017045454545454544,
+    "one_copy_empty_expected": 0.0627795426751136,
+    "by_total": {
+     "3-4": {
+      "n_couples": 20,
+      "dispersion": 0.3860994129179844
+     },
+     "5-8": {
+      "n_couples": 52,
+      "dispersion": 0.367861160096275
+     },
+     "9-16": {
+      "n_couples": 56,
+      "dispersion": 0.4715201027679067
+     },
+     "17-64": {
+      "n_couples": 36,
+      "dispersion": 0.2832786900617918
+     }
+    }
+   },
+   "not_in_the_newborn": {
+    "n_couples": 189,
+    "share": 0.5081743869209809,
+    "dispersion": 0.7716198610897145,
+    "interval": [
+     0.6242074353802662,
+     0.9254968252400284
+    ],
+    "mean_total": 3.8835978835978837,
+    "one_copy_empty_observed": 0.2275132275132275,
+    "one_copy_empty_expected": 0.27108181163381373,
+    "by_total": {
+     "2-2": {
+      "n_couples": 73,
+      "dispersion": 0.881065679831132
+     },
+     "3-4": {
+      "n_couples": 62,
+      "dispersion": 0.9074370925955478
+     },
+     "5-8": {
+      "n_couples": 40,
+      "dispersion": 0.6776984876221214
+     }
+    }
+   }
+  },
+  "Dataset7": {
+   "reference": "Dataset1",
+   "all": {
+    "n_couples": 676,
+    "share": 0.48723809523809525,
+    "dispersion": 0.8463439832481628,
+    "interval": [
+     0.7097210877844964,
+     1.0122018160199064
+    ],
+    "mean_total": 7.766272189349112,
+    "one_copy_empty_observed": 0.22337278106508876,
+    "one_copy_empty_expected": 0.2024686098223488,
+    "by_total": {
+     "2-2": {
+      "n_couples": 207,
+      "dispersion": 1.0821606683678457
+     },
+     "3-4": {
+      "n_couples": 149,
+      "dispersion": 1.0695974283292033
+     },
+     "5-8": {
+      "n_couples": 115,
+      "dispersion": 1.119597892625499
+     },
+     "9-16": {
+      "n_couples": 123,
+      "dispersion": 0.9316431481362156
+     },
+     "17-64": {
+      "n_couples": 82,
+      "dispersion": 0.6052827861026335
+     }
+    }
+   },
+   "in_the_newborn": {
+    "n_couples": 287,
+    "share": 0.47732300884955753,
+    "dispersion": 0.7187466561257823,
+    "interval": [
+     0.582650199278352,
+     0.8936204991121851
+    ],
+    "mean_total": 12.599303135888501,
+    "one_copy_empty_observed": 0.09059233449477352,
+    "one_copy_empty_expected": 0.09024333496373137,
+    "by_total": {
+     "2-2": {
+      "n_couples": 34,
+      "dispersion": 0.8936408759461038
+     },
+     "3-4": {
+      "n_couples": 38,
+      "dispersion": 1.1465677631747757
+     },
+     "5-8": {
+      "n_couples": 50,
+      "dispersion": 0.9245631331227254
+     },
+     "9-16": {
+      "n_couples": 89,
+      "dispersion": 0.8364039097472802
+     },
+     "17-64": {
+      "n_couples": 76,
+      "dispersion": 0.5943292812912768
+     }
+    }
+   },
+   "on_both_sides_in_the_newborn": {
+    "n_couples": 179,
+    "share": 0.47909284195605956,
+    "dispersion": 0.6131369893077356,
+    "interval": [
+     0.48794169492895606,
+     0.7730422080479891
+    ],
+    "mean_total": 15.76536312849162,
+    "one_copy_empty_observed": 0.027932960893854747,
+    "one_copy_empty_expected": 0.04847534761130381,
+    "by_total": {
+     "3-4": {
+      "n_couples": 16,
+      "dispersion": 0.7919072111845441
+     },
+     "5-8": {
+      "n_couples": 27,
+      "dispersion": 0.7278365636195308
+     },
+     "9-16": {
+      "n_couples": 58,
+      "dispersion": 0.7409132667102892
+     },
+     "17-64": {
+      "n_couples": 68,
+      "dispersion": 0.5510170697630297
+     }
+    }
+   },
+   "not_in_the_newborn": {
+    "n_couples": 389,
+    "share": 0.5091799265605875,
+    "dispersion": 1.0780937318106671,
+    "interval": [
+     0.8324105310814236,
+     1.3721097563094453
+    ],
+    "mean_total": 4.200514138817481,
+    "one_copy_empty_observed": 0.3213367609254499,
+    "one_copy_empty_expected": 0.2853708312225319,
+    "by_total": {
+     "2-2": {
+      "n_couples": 173,
+      "dispersion": 1.1245630504663202
+     },
+     "3-4": {
+      "n_couples": 111,
+      "dispersion": 1.0473499712511556
+     },
+     "5-8": {
+      "n_couples": 65,
+      "dispersion": 1.222943582451601
+     },
+     "9-16": {
+      "n_couples": 34,
+      "dispersion": 1.1463997774123418
+     }
+    }
+   }
+  },
+  "Dataset8": {
+   "reference": "Dataset1",
+   "all": {
+    "n_couples": 680,
+    "share": 0.4976558430283035,
+    "dispersion": 0.6864703661769804,
+    "interval": [
+     0.558617154660528,
+     0.8318072583646641
+    ],
+    "mean_total": 8.469117647058823,
+    "one_copy_empty_observed": 0.19705882352941176,
+    "one_copy_empty_expected": 0.1947633888360983,
+    "by_total": {
+     "2-2": {
+      "n_couples": 186,
+      "dispersion": 1.0222775745648816
+     },
+     "3-4": {
+      "n_couples": 174,
+      "dispersion": 0.9080014940405514
+     },
+     "5-8": {
+      "n_couples": 104,
+      "dispersion": 0.9072244227414502
+     },
+     "9-16": {
+      "n_couples": 119,
+      "dispersion": 0.7640014528428591
+     },
+     "17-64": {
+      "n_couples": 96,
+      "dispersion": 0.5150668560495177
+     }
+    }
+   },
+   "in_the_newborn": {
+    "n_couples": 291,
+    "share": 0.4972095383054287,
+    "dispersion": 0.5750285266013906,
+    "interval": [
+     0.43514094672383496,
+     0.7137247362804034
+    ],
+    "mean_total": 13.54639175257732,
+    "one_copy_empty_observed": 0.07560137457044673,
+    "one_copy_empty_expected": 0.08447319295061483,
+    "by_total": {
+     "2-2": {
+      "n_couples": 25,
+      "dispersion": 0.7245495994563317
+     },
+     "3-4": {
+      "n_couples": 54,
+      "dispersion": 0.9801949274876126
+     },
+     "5-8": {
+      "n_couples": 46,
+      "dispersion": 0.8242722577611944
+     },
+     "9-16": {
+      "n_couples": 82,
+      "dispersion": 0.6179596785818913
+     },
+     "17-64": {
+      "n_couples": 83,
+      "dispersion": 0.5113641893538076
+     }
+    }
+   },
+   "on_both_sides_in_the_newborn": {
+    "n_couples": 179,
+    "share": 0.49580374435119434,
+    "dispersion": 0.5479038583932828,
+    "interval": [
+     0.3906361303068811,
+     0.7085005816171324
+    ],
+    "mean_total": 17.307262569832403,
+    "one_copy_empty_observed": 0.03910614525139665,
+    "one_copy_empty_expected": 0.04859152767177088,
+    "by_total": {
+     "3-4": {
+      "n_couples": 22,
+      "dispersion": 1.0632319863723911
+     },
+     "5-8": {
+      "n_couples": 22,
+      "dispersion": 0.43711775326790014
+     },
+     "9-16": {
+      "n_couples": 54,
+      "dispersion": 0.6322915535263262
+     },
+     "17-64": {
+      "n_couples": 72,
+      "dispersion": 0.5352241601425797
+     }
+    }
+   },
+   "not_in_the_newborn": {
+    "n_couples": 389,
+    "share": 0.49862410566868465,
+    "dispersion": 0.9258495593298014,
+    "interval": [
+     0.707039302252162,
+     1.1840147470721
+    ],
+    "mean_total": 4.67095115681234,
+    "one_copy_empty_observed": 0.2879177377892031,
+    "one_copy_empty_expected": 0.27726286434323305,
+    "by_total": {
+     "2-2": {
+      "n_couples": 161,
+      "dispersion": 1.0684829518056231
+     },
+     "3-4": {
+      "n_couples": 120,
+      "dispersion": 0.8741846156079166
+     },
+     "5-8": {
+      "n_couples": 58,
+      "dispersion": 0.9757714360941542
+     },
+     "9-16": {
+      "n_couples": 37,
+      "dispersion": 1.0988470819517668
+     }
+    }
+   }
+  }
+ },
+ "Q2": {
+  "all": {
+   "n_couples": 1349,
+   "share": 0.47876682587928787,
+   "dispersion": 0.9242908080850305,
+   "interval": [
+    0.7385348953570982,
+    1.1205398970994567
+   ],
+   "mean_total": 8.535952557449964,
+   "one_copy_empty_observed": 0.18458117123795403,
+   "one_copy_empty_expected": 0.18782581596426684,
+   "by_total": {
+    "2-2": {
+     "n_couples": 371,
+     "dispersion": 0.9952770429939577
+    },
+    "3-4": {
+     "n_couples": 291,
+     "dispersion": 0.9098638972154321
+    },
+    "5-8": {
+     "n_couples": 237,
+     "dispersion": 0.9076655238567652
+    },
+    "9-16": {
+     "n_couples": 258,
+     "dispersion": 0.8218186700431789
+    },
+    "17-64": {
+     "n_couples": 190,
+     "dispersion": 0.7722234108259703
+    }
+   }
+  },
+  "in_the_newborn": {
+   "n_couples": 542,
+   "share": 0.47950874382592445,
+   "dispersion": 0.8820955138052491,
+   "interval": [
+    0.6253871162053473,
+    1.1532604561269362
+   ],
+   "mean_total": 13.821033210332104,
+   "one_copy_empty_observed": 0.06088560885608856,
+   "one_copy_empty_expected": 0.07640388925474821,
+   "by_total": {
+    "2-2": {
+     "n_couples": 49,
+     "dispersion": 0.8210646958573393
+    },
+    "3-4": {
+     "n_couples": 68,
+     "dispersion": 0.926025503491242
+    },
+    "5-8": {
+     "n_couples": 98,
+     "dispersion": 0.7689830174899395
+    },
+    "9-16": {
+     "n_couples": 168,
+     "dispersion": 0.7012402240150596
+    },
+    "17-64": {
+     "n_couples": 157,
+     "dispersion": 0.732656061910207
+    }
+   }
+  },
+  "not_in_the_newborn": {
+   "n_couples": 807,
+   "share": 0.4773856858846918,
+   "dispersion": 1.0041426967784275,
+   "interval": [
+    0.7836956141040552,
+    1.2484595058980552
+   ],
+   "mean_total": 4.98636926889715,
+   "one_copy_empty_observed": 0.26765799256505574,
+   "one_copy_empty_expected": 0.2627586743113995,
+   "by_total": {
+    "2-2": {
+     "n_couples": 322,
+     "dispersion": 1.0215050816948328
+    },
+    "3-4": {
+     "n_couples": 223,
+     "dispersion": 0.905623614025121
+    },
+    "5-8": {
+     "n_couples": 139,
+     "dispersion": 1.0093602348867092
+    },
+    "9-16": {
+     "n_couples": 90,
+     "dispersion": 1.0564176270014523
+    },
+    "17-64": {
+     "n_couples": 33,
+     "dispersion": 1.008637303474715
+    }
+   }
+  }
+ },
+ "Q3": {
+  "Dataset1": {
+   "synapse_sites": 588,
+   "mean_size": 135977.64965986394,
+   "median_size": 96039.5,
+   "mean_sections": 3.7670068027210886,
+   "share_one_section": 0.04931972789115646,
+   "one_section_only": {
+    "share_of_rows": 0.0390625,
+    "n_couples": 2,
+    "dispersion": null,
+    "interval": null,
+    "expected_from_random_thinning": 0.9772453569383887
+   },
+   "larger_only": {
+    "share_of_rows": 0.9609375,
+    "n_couples": 211,
+    "dispersion": 0.3993351835183518,
+    "interval": [
+     0.3147357393667131,
+     0.4861766788303398
+    ],
+    "expected_from_random_thinning": 0.4402357806843611
+   }
+  },
+  "Dataset2": {
+   "synapse_sites": 800,
+   "mean_size": 272732.78,
+   "median_size": 189082.5,
+   "mean_sections": 3.225,
+   "share_one_section": 0.0925,
+   "one_section_only": {
+    "share_of_rows": 0.08595139300533491,
+    "n_couples": 17,
+    "dispersion": 0.7984234234234234,
+    "interval": [
+     0.32990043468045116,
+     1.4264647169843547
+    ],
+    "expected_from_random_thinning": 0.9479756954623789
+   },
+   "larger_only": {
+    "share_of_rows": 0.9140486069946651,
+    "n_couples": 262,
+    "dispersion": 0.3649623479783985,
+    "interval": [
+     0.306678557809324,
+     0.4314303329071385
+    ],
+    "expected_from_random_thinning": 0.44674843036543677
+   }
+  },
+  "Dataset3": {
+   "synapse_sites": 923,
+   "mean_size": 168533.09100758398,
+   "median_size": 103849.0,
+   "mean_sections": 3.8179848320693393,
+   "share_one_section": 0.05200433369447454,
+   "one_section_only": {
+    "share_of_rows": 0.04936305732484077,
+    "n_couples": 7,
+    "dispersion": null,
+    "interval": null,
+    "expected_from_random_thinning": 0.9738511528893704
+   },
+   "larger_only": {
+    "share_of_rows": 0.9506369426751592,
+    "n_couples": 277,
+    "dispersion": 0.43096480965665684,
+    "interval": [
+     0.3348376660427367,
+     0.5277639781024799
+    ],
+    "expected_from_random_thinning": 0.4964238153211008
+   }
+  },
+  "Dataset4": {
+   "synapse_sites": 1263,
+   "mean_size": 222872.95170229612,
+   "median_size": 145958.0,
+   "mean_sections": 4.679334916864608,
+   "share_one_section": 0.011084718923198733,
+   "one_section_only": {
+    "share_of_rows": 0.006743355811186037,
+    "n_couples": 0,
+    "dispersion": null,
+    "interval": null,
+    "expected_from_random_thinning": 0.9968864529956308
+   },
+   "larger_only": {
+    "share_of_rows": 0.993256644188814,
+    "n_couples": 350,
+    "dispersion": 0.5450840804498154,
+    "interval": [
+     0.4619809937140718,
+     0.6327001804442909
+    ],
+    "expected_from_random_thinning": 0.5413928412388005
+   }
+  },
+  "Dataset5": {
+   "synapse_sites": 1824,
+   "mean_size": 223953.03344298244,
+   "median_size": 137023.5,
+   "mean_sections": 5.030701754385965,
+   "share_one_section": 0.006578947368421052,
+   "one_section_only": {
+    "share_of_rows": 0.007135016465422613,
+    "n_couples": 2,
+    "dispersion": null,
+    "interval": null,
+    "expected_from_random_thinning": 0.9970010084867712
+   },
+   "larger_only": {
+    "share_of_rows": 0.9928649835345774,
+    "n_couples": 436,
+    "dispersion": 0.5797823514358098,
+    "interval": [
+     0.4786076170154097,
+     0.6741826025581888
+    ],
+    "expected_from_random_thinning": 0.5826787963514732
+   }
+  },
+  "Dataset6": {
+   "synapse_sites": 1942,
+   "mean_size": 320517.3367662204,
+   "median_size": 216572.5,
+   "mean_sections": 3.744593202883625,
+   "share_one_section": 0.029351184346035016,
+   "one_section_only": {
+    "share_of_rows": 0.025430259440020548,
+    "n_couples": 11,
+    "dispersion": null,
+    "interval": null,
+    "expected_from_random_thinning": 0.9875509079472055
+   },
+   "larger_only": {
+    "share_of_rows": 0.9745697405599795,
+    "n_couples": 446,
+    "dispersion": 0.5333491557242621,
+    "interval": [
+     0.4733697589704417,
+     0.6084101018038992
+    ],
+    "expected_from_random_thinning": 0.5229105530474512
+   }
+  },
+  "Dataset7": {
+   "synapse_sites": 3422,
+   "mean_size": -1.0,
+   "median_size": -1.0,
+   "mean_sections": NaN,
+   "share_one_section": 0.0,
+   "one_section_only": {
+    "share_of_rows": 0.0,
+    "n_couples": 0,
+    "dispersion": null,
+    "interval": null,
+    "expected_from_random_thinning": 1.0
+   },
+   "larger_only": {
+    "share_of_rows": 0.0,
+    "n_couples": 0,
+    "dispersion": null,
+    "interval": null,
+    "expected_from_random_thinning": 1.0
+   }
+  },
+  "Dataset8": {
+   "synapse_sites": 3534,
+   "mean_size": 218518.9091680815,
+   "median_size": 134400.0,
+   "mean_sections": 5.022354272778721,
+   "share_one_section": 0.00311262026032824,
+   "one_section_only": {
+    "share_of_rows": 0.0032398929426679813,
+    "n_couples": 0,
+    "dispersion": null,
+    "interval": null,
+    "expected_from_random_thinning": 0.9989841975520595
+   },
+   "larger_only": {
+    "share_of_rows": 0.996760107057332,
+    "n_couples": 679,
+    "dispersion": 0.6841042844846319,
+    "interval": [
+     0.5590332343841927,
+     0.8299291654361761
+    ],
+    "expected_from_random_thinning": 0.687486168624921
+   }
+  }
+ }
+}

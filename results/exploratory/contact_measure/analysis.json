@@ -1,0 +1,821 @@
+{
+ "label": "Exploratory, Dataset 6 only. Our own contact measure from the public segmentation.",
+ "primary_reach_voxels": 5,
+ "segmentation": {
+  "sections": 320,
+  "empty_sections": [
+   84,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316,
+   317,
+   318,
+   319
+  ],
+  "nonzero_voxels_per_section_10_50_90": [
+   65436.7,
+   500656.0,
+   1458291.6
+  ],
+  "gap_widths_between_different_labels_0_to_40plus": [
+   6269,
+   20237,
+   77668,
+   370812,
+   780922,
+   847135,
+   783839,
+   629410,
+   501327,
+   401074,
+   322095,
+   265032,
+   223369,
+   190827,
+   165333,
+   146135,
+   129329,
+   115410,
+   104159,
+   94008,
+   85268,
+   78418,
+   71679,
+   65862,
+   60206,
+   55688,
+   51235,
+   47376,
+   43696,
+   40602,
+   37817,
+   35106,
+   32503,
+   30282,
+   28443,
+   26804,
+   24904,
+   22986,
+   21388,
+   19845,
+   663593
+  ],
+  "share_of_gaps_up_to_g": {
+   "0": 0.0008122474845139816,
+   "1": 0.003434268914424564,
+   "2": 0.01349737907987869,
+   "4": 0.16272262143579286,
+   "6": 0.37404093836157154,
+   "10": 0.6142435998746322,
+   "16": 0.759360442886719,
+   "23": 0.8390179644163304,
+   "46": 1.0
+  },
+  "median_gap_voxels": 8,
+  "total_border_length_by_reach": {
+   "0": 6269,
+   "1": 125248,
+   "2": 1675611,
+   "3": 4125898,
+   "4": 5506910,
+   "5": 6655786,
+   "6": 7276271,
+   "8": 8100934,
+   "12": 8757524,
+   "23": 9288136
+  }
+ },
+ "names": {
+  "from_presynaptic_marks": 154,
+  "added_from_postsynaptic_names": 12,
+  "check_on_named_cells": {
+   "cells_checked": 56,
+   "share_right_under_the_rule": 0.9464285714285714,
+   "cells_with_any_vote": 122,
+   "share_right_any_vote": 0.5163934426229508
+  },
+  "added": {
+   "AVAL": {
+    "label": 44,
+    "votes": 60,
+    "marks_around": 60,
+    "purity": 1.0,
+    "recall": 0.769
+   },
+   "AVAR": {
+    "label": 63,
+    "votes": 59,
+    "marks_around": 59,
+    "purity": 1.0,
+    "recall": 0.756
+   },
+   "AVDL": {
+    "label": 95,
+    "votes": 19,
+    "marks_around": 19,
+    "purity": 1.0,
+    "recall": 0.613
+   },
+   "AVBR": {
+    "label": 99,
+    "votes": 46,
+    "marks_around": 47,
+    "purity": 0.979,
+    "recall": 0.59
+   },
+   "AVBL": {
+    "label": 111,
+    "votes": 61,
+    "marks_around": 61,
+    "purity": 1.0,
+    "recall": 0.678
+   },
+   "SIBDR": {
+    "label": 120,
+    "votes": 5,
+    "marks_around": 5,
+    "purity": 1.0,
+    "recall": 0.714
+   },
+   "SIAVL": {
+    "label": 138,
+    "votes": 6,
+    "marks_around": 7,
+    "purity": 0.857,
+    "recall": 0.5
+   },
+   "RID": {
+    "label": 142,
+    "votes": 5,
+    "marks_around": 5,
+    "purity": 1.0,
+    "recall": 0.5
+   },
+   "AVEL": {
+    "label": 162,
+    "votes": 53,
+    "marks_around": 54,
+    "purity": 0.981,
+    "recall": 0.631
+   },
+   "AVER": {
+    "label": 164,
+    "votes": 61,
+    "marks_around": 61,
+    "purity": 1.0,
+    "recall": 0.629
+   },
+   "RIPR": {
+    "label": 202,
+    "votes": 24,
+    "marks_around": 26,
+    "purity": 0.923,
+    "recall": 0.6
+   },
+   "RIPL": {
+    "label": 210,
+    "votes": 22,
+    "marks_around": 22,
+    "purity": 1.0,
+    "recall": 0.579
+   }
+  },
+  "rejected_candidates_same_name": 0
+ },
+ "coverage_of_the_study_couples": {
+  "newborn": {
+   "couples_no_shared_cell_two_or_more_synapses_not_same_pair": 258,
+   "all_four_cells_named": 249,
+   "ours_contact_on_both_sides": 248,
+   "authors_contact_on_both_sides": 258,
+   "both_measures_contact_on_both_sides": 248,
+   "ours_contact_zero_on_one_side_among_named": 1,
+   "same_pair_couples_left_out": 3,
+   "share_measurable_by_us": 0.9612403100775194,
+   "share_measurable_by_authors": 1.0
+  },
+  "other": {
+   "couples_no_shared_cell_two_or_more_synapses_not_same_pair": 184,
+   "all_four_cells_named": 172,
+   "ours_contact_on_both_sides": 162,
+   "authors_contact_on_both_sides": 176,
+   "both_measures_contact_on_both_sides": 162,
+   "ours_contact_zero_on_one_side_among_named": 10,
+   "same_pair_couples_left_out": 5,
+   "share_measurable_by_us": 0.8804347826086957,
+   "share_measurable_by_authors": 0.9565217391304348
+  }
+ },
+ "precision_primary": {
+  "newborn": {
+   "all_couples": {
+    "couples": 248,
+    "sd_of_c": 0.10686923840474541,
+    "sd_of_c_n_weighted": 0.08503932514243243,
+    "odd_even": {
+     "couples_with_both_halves": 248,
+     "half_correlation": 0.9679410385544661,
+     "spearman_brown_reliability": 0.9837093892461929,
+     "error_sd_of_c_full_from_reliability": 0.013640220717034758,
+     "error_sd_of_c_full_from_half_differences": 0.013673315925437711,
+     "half_correlation_n_weighted": 0.9622374385292605,
+     "spearman_brown_reliability_n_weighted": 0.9807553557335837,
+     "ratio_to_review_sigma_0.076": 0.17947658838203628
+    },
+    "blocks_of_8": {
+     "couples_with_both_halves": 242,
+     "half_correlation": 0.09529478182492467,
+     "spearman_brown_reliability": 0.17400755195080786,
+     "error_sd_of_c_full_from_reliability": 0.09126074466408614,
+     "error_sd_of_c_full_from_half_differences": 0.09113791387487961,
+     "half_correlation_n_weighted": 0.08843826361846226,
+     "spearman_brown_reliability_n_weighted": 0.16250487799731217,
+     "ratio_to_review_sigma_0.076": 1.2007992718958702
+    }
+   },
+   "couples_with_a_synapse_on_both_copies": {
+    "couples": 234,
+    "sd_of_c": 0.09946735559465386,
+    "sd_of_c_n_weighted": 0.08231957535283664,
+    "odd_even": {
+     "couples_with_both_halves": 234,
+     "half_correlation": 0.961917579488668,
+     "spearman_brown_reliability": 0.9805891843217709,
+     "error_sd_of_c_full_from_reliability": 0.013858060879905909,
+     "error_sd_of_c_full_from_half_differences": 0.013881506763714996,
+     "half_correlation_n_weighted": 0.9595207819360697,
+     "spearman_brown_reliability_n_weighted": 0.979342286932045,
+     "ratio_to_review_sigma_0.076": 0.18234290631455144
+    },
+    "blocks_of_8": {
+     "couples_with_both_halves": 230,
+     "half_correlation": 0.044793437234827156,
+     "spearman_brown_reliability": 0.08574601569737735,
+     "error_sd_of_c_full_from_reliability": 0.09228167887061736,
+     "error_sd_of_c_full_from_half_differences": 0.09250218204810019,
+     "half_correlation_n_weighted": 0.07336437526971877,
+     "spearman_brown_reliability_n_weighted": 0.13669985134597654,
+     "ratio_to_review_sigma_0.076": 1.2142326167186495
+    }
+   }
+  },
+  "other": {
+   "all_couples": {
+    "couples": 162,
+    "sd_of_c": 0.1712675648429709,
+    "sd_of_c_n_weighted": 0.1563326371662658,
+    "odd_even": {
+     "couples_with_both_halves": 159,
+     "half_correlation": 0.9657437182625686,
+     "spearman_brown_reliability": 0.982573373416292,
+     "error_sd_of_c_full_from_reliability": 0.02155167934429303,
+     "error_sd_of_c_full_from_half_differences": 0.021615114422791428,
+     "half_correlation_n_weighted": 0.9624750923479528,
+     "spearman_brown_reliability_n_weighted": 0.9808787852654214,
+     "ratio_to_review_sigma_0.076": 0.28357472821438195
+    },
+    "blocks_of_8": {
+     "couples_with_both_halves": 146,
+     "half_correlation": 0.30618333874878,
+     "spearman_brown_reliability": 0.4688213816018804,
+     "error_sd_of_c_full_from_reliability": 0.10805775324356226,
+     "error_sd_of_c_full_from_half_differences": 0.11012133699750119,
+     "half_correlation_n_weighted": 0.29453655608745866,
+     "spearman_brown_reliability_n_weighted": 0.45504556005378627,
+     "ratio_to_review_sigma_0.076": 1.421812542678451
+    }
+   },
+   "couples_with_a_synapse_on_both_copies": {
+    "couples": 134,
+    "sd_of_c": 0.15622915038524945,
+    "sd_of_c_n_weighted": 0.1469340150752553,
+    "odd_even": {
+     "couples_with_both_halves": 132,
+     "half_correlation": 0.9596443923565364,
+     "spearman_brown_reliability": 0.9794066679644184,
+     "error_sd_of_c_full_from_reliability": 0.021598730680495833,
+     "error_sd_of_c_full_from_half_differences": 0.0217126300532985,
+     "half_correlation_n_weighted": 0.9594387275225743,
+     "spearman_brown_reliability_n_weighted": 0.9792995453709801,
+     "ratio_to_review_sigma_0.076": 0.28419382474336624
+    },
+    "blocks_of_8": {
+     "couples_with_both_halves": 122,
+     "half_correlation": 0.23934452716858304,
+     "spearman_brown_reliability": 0.38624373113647675,
+     "error_sd_of_c_full_from_reliability": 0.10747385662937166,
+     "error_sd_of_c_full_from_half_differences": 0.10933523891723164,
+     "half_correlation_n_weighted": 0.24924410340468514,
+     "spearman_brown_reliability_n_weighted": 0.39903186691119247,
+     "ratio_to_review_sigma_0.076": 1.4141296924917324
+    }
+   }
+  }
+ },
+ "upper_bound_evidence": {
+  "newborn": {
+   "r3": {
+    "couples": 246,
+    "correlation_of_c_with_primary": 0.9637205891972185,
+    "sd_of_difference_in_c": 0.035576682725447624,
+    "sd_of_c": 0.12083163893011911
+   },
+   "r8": {
+    "couples": 248,
+    "correlation_of_c_with_primary": 0.988309889304506,
+    "sd_of_difference_in_c": 0.01842480162713676,
+    "sd_of_c": 0.09701714700078326
+   },
+   "r23": {
+    "couples": 248,
+    "correlation_of_c_with_primary": 0.9714665021085253,
+    "sd_of_difference_in_c": 0.02676626038612739,
+    "sd_of_c": 0.0952194698700695
+   },
+   "authors_table": {
+    "couples": 248,
+    "correlation_of_c": 0.9594158479531132,
+    "sd_of_c_ours": 0.10686923840474541,
+    "sd_of_c_authors": 0.09287238426606503,
+    "sd_of_difference_in_c": 0.03164685856034208,
+    "upper_bound_error_sd_ours_if_authors_error_independent": 0.030136600485559696,
+    "error_sd_each_if_equal_and_independent": 0.02237770829126942,
+    "correlation_of_log_summed_area": 0.9732414891253144
+   }
+  },
+  "other": {
+   "r3": {
+    "couples": 159,
+    "correlation_of_c_with_primary": 0.9743203178357301,
+    "sd_of_difference_in_c": 0.05021265689832534,
+    "sd_of_c": 0.19327080254375065
+   },
+   "r8": {
+    "couples": 162,
+    "correlation_of_c_with_primary": 0.9872198823826787,
+    "sd_of_difference_in_c": 0.030538750057366188,
+    "sd_of_c": 0.15537989223622756
+   },
+   "r23": {
+    "couples": 162,
+    "correlation_of_c_with_primary": 0.9613300136658616,
+    "sd_of_difference_in_c": 0.05027945254424986,
+    "sd_of_c": 0.14722898213066987
+   },
+   "authors_table": {
+    "couples": 162,
+    "correlation_of_c": 0.9667109596482742,
+    "sd_of_c_ours": 0.1712675648429709,
+    "sd_of_c_authors": 0.14973184000129958,
+    "sd_of_difference_in_c": 0.046595381409773144,
+    "upper_bound_error_sd_ours_if_authors_error_independent": 0.043822386970946495,
+    "error_sd_each_if_equal_and_independent": 0.03294791016682418,
+    "correlation_of_log_summed_area": 0.9843886766463675
+   }
+  }
+ },
+ "agreement_with_authors_table": {
+  "named_neurons_in_both": 166,
+  "pairs_touching_in_both": 3659,
+  "pairs_touching_ours_only": 11,
+  "pairs_touching_authors_only": 784,
+  "correlation_of_log_area_pairs_touching_in_both": 0.9424062100068956,
+  "median_ratio_ours_over_authors": 0.6151746643921973,
+  "sd_of_log_ratio": 0.5818822753543152,
+  "r3_correlation_of_log_area": 0.9119955850780228,
+  "r3_pairs_touching_in_both": 3413,
+  "r3_median_ratio_ours_over_authors": 0.3269278181203722,
+  "r8_correlation_of_log_area": 0.9539522776047181,
+  "r8_pairs_touching_in_both": 3913,
+  "r8_median_ratio_ours_over_authors": 0.8061611756908453,
+  "r23_correlation_of_log_area": 0.9600225055831337,
+  "r23_pairs_touching_in_both": 4299,
+  "r23_median_ratio_ours_over_authors": 0.9013576118921964
+ },
+ "near_synapse_contact": {
+  "k2": {
+   "two_sided_couples": 368,
+   "measurable_on_both_copies": 366,
+   "share_measurable": 0.9945652173913043,
+   "median_share_of_total_contact_in_window": 0.5762445699949671,
+   "correlation_log_near_with_log_total": 0.7679343897999427,
+   "correlation_c_near_with_c_total": 0.6094694400826549,
+   "sd_of_c_near": 0.1718551823029182
+  },
+  "k2_excluding_the_synapse_sections": {
+   "two_sided_couples": 368,
+   "measurable_on_both_copies": 344,
+   "share_measurable": 0.9347826086956522,
+   "median_share_of_total_contact_in_window": 0.18041497816422078,
+   "correlation_log_near_with_log_total": 0.6889454841253372,
+   "correlation_c_near_with_c_total": 0.5014179472019854,
+   "sd_of_c_near": 0.19171329589420122
+  },
+  "k5": {
+   "two_sided_couples": 368,
+   "measurable_on_both_copies": 366,
+   "share_measurable": 0.9945652173913043,
+   "median_share_of_total_contact_in_window": 0.7661177481093973,
+   "correlation_log_near_with_log_total": 0.8412584658889707,
+   "correlation_c_near_with_c_total": 0.7013712094897209,
+   "sd_of_c_near": 0.1583105766909591
+  },
+  "k5_excluding_the_synapse_sections": {
+   "two_sided_couples": 368,
+   "measurable_on_both_copies": 351,
+   "share_measurable": 0.9538043478260869,
+   "median_share_of_total_contact_in_window": 0.30877367782129683,
+   "correlation_log_near_with_log_total": 0.7231405382245374,
+   "correlation_c_near_with_c_total": 0.5542355690221965,
+   "sd_of_c_near": 0.18924240633877343
+  },
+  "contact_per_section_with_a_mark_over_neighbouring_sections_without": {
+   "sections": 2772,
+   "median": 1.051635264841806,
+   "quartiles": [
+    0.9090909090909091,
+    1.3592612257281553
+   ]
+  }
+ },
+ "exploratory_rerun": {
+  "newborn": {
+   "ours_odd_even": {
+    "couples": 234,
+    "classes": 51,
+    "synapses": 2238,
+    "lean_of_c_n_weighted_mean_minus_half": 0.009484026827884628,
+    "slope_b_as_measured": 0.22005466655056224,
+    "slope_b_interval": [
+     0.06135280209849172,
+     0.3971450862216994
+    ],
+    "reliability_n_weighted_used": 0.979342286932045,
+    "reliability_interval": [
+     0.9692256386968895,
+     0.9868405476767244
+    ],
+    "slope_b_corrected_for_attenuation": 0.22469637989381694,
+    "slope_b_corrected_interval": [
+     0.06224945430681813,
+     0.4059053215388511
+    ],
+    "gamma_log_total_on_log_contact": 0.4036759442520297,
+    "gamma_interval": [
+     0.2975719392022392,
+     0.523994419310801
+    ],
+    "b_minus_gamma": -0.18362127770146744,
+    "b_minus_gamma_interval": [
+     -0.36369181150651275,
+     0.011166874547842223
+    ],
+    "b_corrected_minus_gamma": -0.17897956435821274,
+    "b_corrected_minus_gamma_interval": [
+     -0.36029524499534327,
+     0.01936177084731829
+    ]
+   },
+   "ours_blocks_of_8": {
+    "couples": 234,
+    "classes": 51,
+    "synapses": 2238,
+    "lean_of_c_n_weighted_mean_minus_half": 0.009484026827884628,
+    "slope_b_as_measured": 0.22005466655056224,
+    "slope_b_interval": [
+     0.06516973022770642,
+     0.3954309205715142
+    ],
+    "reliability_n_weighted_used": 0.13669985134597648,
+    "reliability_interval": [
+     -0.3344758750056868,
+     0.41756825936957975
+    ],
+    "slope_b_corrected_for_attenuation": 1.6097652220090668,
+    "slope_b_corrected_interval": [
+     -13.58629595598734,
+     13.546703635512912
+    ],
+    "gamma_log_total_on_log_contact": 0.4036759442520297,
+    "gamma_interval": [
+     0.2875679050854095,
+     0.52021669628468
+    ],
+    "b_minus_gamma": -0.18362127770146744,
+    "b_minus_gamma_interval": [
+     -0.35243621708231593,
+     0.01876166492790137
+    ],
+    "b_corrected_minus_gamma": 1.2060892777570371,
+    "b_corrected_minus_gamma_interval": [
+     -14.022489656894088,
+     13.110407863328872
+    ]
+   },
+   "authors_table_same_couples_as_measured": {
+    "couples": 234,
+    "classes": 51,
+    "synapses": 2238,
+    "lean_of_c_n_weighted_mean_minus_half": 0.003851544005377794,
+    "slope_b_as_measured": 0.26197860401954526,
+    "slope_b_interval": [
+     0.0795387993138713,
+     0.4669467950459908
+    ],
+    "gamma_log_total_on_log_contact": 0.4556930710736936,
+    "gamma_interval": [
+     0.34354750189733235,
+     0.5816519570439779
+    ],
+    "b_minus_gamma": -0.19371446705414835,
+    "b_minus_gamma_interval": [
+     -0.38706666764968195,
+     0.027572275345503754
+    ]
+   },
+   "ours_r3": {
+    "couples": 233,
+    "slope_b_as_measured": 0.17088276053657278,
+    "slope_b_interval": [
+     0.05317573199747228,
+     0.3010189302029896
+    ],
+    "slope_b_corrected_for_attenuation": 0.1767897861334788,
+    "slope_b_corrected_interval": [
+     0.05509360132466626,
+     0.3130896583192245
+    ],
+    "gamma_log_total_on_log_contact": 0.3569342079329861,
+    "gamma_interval": [
+     0.24441060565717088,
+     0.47430042536981126
+    ]
+   },
+   "ours_r8": {
+    "couples": 234,
+    "slope_b_as_measured": 0.23625859948566486,
+    "slope_b_interval": [
+     0.056437845762104345,
+     0.43559346314183933
+    ],
+    "slope_b_corrected_for_attenuation": 0.24028100201275795,
+    "slope_b_corrected_interval": [
+     0.05720815423715629,
+     0.4461654937315878
+    ],
+    "gamma_log_total_on_log_contact": 0.43392743277676615,
+    "gamma_interval": [
+     0.32192969684991835,
+     0.5656757957343886
+    ]
+   },
+   "ours_r23": {
+    "couples": 234,
+    "slope_b_as_measured": 0.23024556414514907,
+    "slope_b_interval": [
+     0.045939364613619235,
+     0.4235478902039837
+    ],
+    "slope_b_corrected_for_attenuation": 0.23446819006815786,
+    "slope_b_corrected_interval": [
+     0.04669812809875807,
+     0.4306627254985474
+    ],
+    "gamma_log_total_on_log_contact": 0.443116248909126,
+    "gamma_interval": [
+     0.33326702086046167,
+     0.5626540550691774
+    ]
+   },
+   "ours_all_couples_including_empty_copies": {
+    "couples": 248,
+    "classes": 52,
+    "synapses": 2269,
+    "lean_of_c_n_weighted_mean_minus_half": 0.010297822891470299,
+    "slope_b_as_measured": 0.2467185481439675,
+    "slope_b_interval": [
+     0.06276132008138574,
+     0.4439890289209966
+    ],
+    "reliability_n_weighted_used": 0.9807553557335836,
+    "reliability_interval": [
+     0.9718963861902248,
+     0.9871043007935385
+    ],
+    "slope_b_corrected_for_attenuation": 0.2515597255744042,
+    "slope_b_corrected_interval": [
+     0.06366869843652746,
+     0.45276372444300667
+    ],
+    "gamma_log_total_on_log_contact": 0.4011658151976725,
+    "gamma_interval": [
+     0.2948108624879309,
+     0.5111982046244409
+    ],
+    "b_minus_gamma": -0.15444726705370504,
+    "b_minus_gamma_interval": [
+     -0.3345090360363342,
+     0.04629038940304036
+    ],
+    "b_corrected_minus_gamma": -0.14960608962326832,
+    "b_corrected_minus_gamma_interval": [
+     -0.33308912042674943,
+     0.055891400648241725
+    ]
+   }
+  },
+  "other": {
+   "ours_odd_even": {
+    "couples": 134,
+    "classes": 51,
+    "synapses": 585,
+    "lean_of_c_n_weighted_mean_minus_half": 0.01173327293305959,
+    "slope_b_as_measured": 0.34382122193613157,
+    "slope_b_interval": [
+     0.19764699381471157,
+     0.4814256205057978
+    ],
+    "reliability_n_weighted_used": 0.9792995453709801,
+    "reliability_interval": [
+     0.968464598740978,
+     0.9879737200614767
+    ],
+    "slope_b_corrected_for_attenuation": 0.35108892224174837,
+    "slope_b_corrected_interval": [
+     0.2016690680272606,
+     0.4910412156962765
+    ],
+    "gamma_log_total_on_log_contact": 0.1702481010052794,
+    "gamma_interval": [
+     0.07728939655146747,
+     0.257876619103782
+    ],
+    "b_minus_gamma": 0.17357312093085217,
+    "b_minus_gamma_interval": [
+     0.019589234465769996,
+     0.33515753495553097
+    ],
+    "b_corrected_minus_gamma": 0.18084082123646897,
+    "b_corrected_minus_gamma_interval": [
+     0.023409692993456552,
+     0.3459157430835527
+    ]
+   },
+   "ours_blocks_of_8": {
+    "couples": 134,
+    "classes": 51,
+    "synapses": 585,
+    "lean_of_c_n_weighted_mean_minus_half": 0.01173327293305959,
+    "slope_b_as_measured": 0.34382122193613157,
+    "slope_b_interval": [
+     0.20493339900608615,
+     0.4820206222644934
+    ],
+    "reliability_n_weighted_used": 0.3990318669111925,
+    "reliability_interval": [
+     0.12619485573063588,
+     0.6549577913137139
+    ],
+    "slope_b_corrected_for_attenuation": 0.8616385067126769,
+    "slope_b_corrected_interval": [
+     0.39095937119983465,
+     2.6969131704331177
+    ],
+    "gamma_log_total_on_log_contact": 0.1702481010052794,
+    "gamma_interval": [
+     0.07759691139983635,
+     0.2602620921055268
+    ],
+    "b_minus_gamma": 0.17357312093085217,
+    "b_minus_gamma_interval": [
+     0.01476734550401812,
+     0.3334702966243552
+    ],
+    "b_corrected_minus_gamma": 0.6913904057073975,
+    "b_corrected_minus_gamma_interval": [
+     0.23522091407883497,
+     2.466132609630783
+    ]
+   },
+   "authors_table_same_couples_as_measured": {
+    "couples": 134,
+    "classes": 51,
+    "synapses": 585,
+    "lean_of_c_n_weighted_mean_minus_half": 0.006961428129907632,
+    "slope_b_as_measured": 0.3832169510522489,
+    "slope_b_interval": [
+     0.2042834034804261,
+     0.5454831126144847
+    ],
+    "gamma_log_total_on_log_contact": 0.19783607195128886,
+    "gamma_interval": [
+     0.09068360505422436,
+     0.2988118859659279
+    ],
+    "b_minus_gamma": 0.18538087910096004,
+    "b_minus_gamma_interval": [
+     6.565873943466141e-05,
+     0.35335640064598506
+    ]
+   },
+   "ours_r3": {
+    "couples": 132,
+    "slope_b_as_measured": 0.2841958740673102,
+    "slope_b_interval": [
+     0.15150198152274796,
+     0.41600956722423016
+    ],
+    "slope_b_corrected_for_attenuation": 0.2943768808210442,
+    "slope_b_corrected_interval": [
+     0.15868146665387137,
+     0.4311204159925367
+    ],
+    "gamma_log_total_on_log_contact": 0.14916218079585905,
+    "gamma_interval": [
+     0.050315502553589915,
+     0.24664174119331247
+    ]
+   },
+   "ours_r8": {
+    "couples": 134,
+    "slope_b_as_measured": 0.38254119548190496,
+    "slope_b_interval": [
+     0.21926811084802528,
+     0.5452551501638916
+    ],
+    "slope_b_corrected_for_attenuation": 0.3892022377055105,
+    "slope_b_corrected_interval": [
+     0.224360240284924,
+     0.5548172207258949
+    ],
+    "gamma_log_total_on_log_contact": 0.1810995081479834,
+    "gamma_interval": [
+     0.08448105531036171,
+     0.28040952345285164
+    ]
+   },
+   "ours_r23": {
+    "couples": 134,
+    "slope_b_as_measured": 0.3601497230256417,
+    "slope_b_interval": [
+     0.1749452533216304,
+     0.519614413844546
+    ],
+    "slope_b_corrected_for_attenuation": 0.3645455638601202,
+    "slope_b_corrected_interval": [
+     0.177089846200194,
+     0.5260064409671082
+    ],
+    "gamma_log_total_on_log_contact": 0.1823443041240324,
+    "gamma_interval": [
+     0.0852710795808045,
+     0.2759199983662114
+    ]
+   },
+   "ours_all_couples_including_empty_copies": {
+    "couples": 162,
+    "classes": 51,
+    "synapses": 650,
+    "lean_of_c_n_weighted_mean_minus_half": 0.011780393937697586,
+    "slope_b_as_measured": 0.5646813864816375,
+    "slope_b_interval": [
+     0.3797373039042964,
+     0.7320788587012054
+    ],
+    "reliability_n_weighted_used": 0.9808787852654214,
+    "reliability_interval": [
+     0.9683278541199746,
+     0.9902365497062403
+    ],
+    "slope_b_corrected_for_attenuation": 0.5756892645290899,
+    "slope_b_corrected_interval": [
+     0.3882973236314007,
+     0.7441438012441179
+    ],
+    "gamma_log_total_on_log_contact": 0.16124894758107108,
+    "gamma_interval": [
+     0.07694245570965834,
+     0.2475687522830204
+    ],
+    "b_minus_gamma": 0.40343243890056635,
+    "b_minus_gamma_interval": [
+     0.20740013775228747,
+     0.5839354933542771
+    ],
+    "b_corrected_minus_gamma": 0.41444031694801875,
+    "b_corrected_minus_gamma_interval": [
+     0.214208420811773,
+     0.5992559229505585
+    ]
+   }
+  }
+ },
+ "seconds": 1.4,
+ "run_at": "2026-11-29 23:40:06 +0530"
+}

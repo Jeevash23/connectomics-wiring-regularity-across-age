@@ -1,0 +1,114 @@
+{
+ "label": "Exploratory check 2. Dataset 6 only. Slopes by how unequal the contacts are.",
+ "K4_by_larger_side_share_of_contact": {
+  "below 0.55": {
+   "newborn": {
+    "n_couples": 141,
+    "slope_b": 0.4234974140473885,
+    "interval": [
+     -0.1761466650363248,
+     0.8816254042847174
+    ],
+    "dispersion_equal_split": 0.41944090755998775,
+    "mean_total": 10.673758865248226,
+    "median_contact": 4691005.0
+   },
+   "other": {
+    "n_couples": 58,
+    "slope_b": 0.6333740283611662,
+    "interval": [
+     -0.8690543735266946,
+     2.289145378315176
+    ],
+    "dispersion_equal_split": 0.597740359362147,
+    "mean_total": 3.9655172413793105,
+    "median_contact": 2859816.0
+   }
+  },
+  "0.55 to 0.65": {
+   "newborn": {
+    "n_couples": 97,
+    "slope_b": 0.151040018705429,
+    "interval": [
+     -0.10270612102953992,
+     0.43120092442812086
+    ],
+    "dispersion_equal_split": 0.4100055854769252,
+    "mean_total": 7.958762886597938,
+    "median_contact": 2994308.0
+   },
+   "other": {
+    "n_couples": 79,
+    "slope_b": 0.9086242561722103,
+    "interval": [
+     0.47190202220605176,
+     1.2997358714021021
+    ],
+    "dispersion_equal_split": 0.7588342989703032,
+    "mean_total": 4.2025316455696204,
+    "median_contact": 2011974.0
+   }
+  },
+  "above 0.65": {
+   "newborn": {
+    "n_couples": 23,
+    "slope_b": 0.4488414097475114,
+    "interval": [
+     0.13562087497611997,
+     0.7137112494218717
+    ],
+    "dispersion_equal_split": 0.6431419908525616,
+    "mean_total": 5.043478260869565,
+    "median_contact": 1011055.0
+   },
+   "other": {
+    "n_couples": 44,
+    "slope_b": 0.6078162882885577,
+    "interval": [
+     0.3627643400725089,
+     0.7811698377353523
+    ],
+    "dispersion_equal_split": 0.7985103495155619,
+    "mean_total": 3.477272727272727,
+    "median_contact": 1123414.0
+   }
+  }
+ },
+ "K5_matched_on_total_contact_area_and_contact_imbalance": {
+  "pairs": 119,
+  "newborn": {
+   "n_couples": 119,
+   "slope_b": 0.3056921278531723,
+   "interval": [
+    -0.06297780464348415,
+    0.5972438475404467
+   ],
+   "dispersion_equal_split": 0.5390666672731195,
+   "mean_total": 4.739495798319328,
+   "median_contact": 2526289.0
+  },
+  "other": {
+   "n_couples": 119,
+   "slope_b": 0.6524698490588481,
+   "interval": [
+    0.37360455063716463,
+    0.9417223648997254
+   ],
+   "dispersion_equal_split": 0.7231231627796462,
+   "mean_total": 4.647058823529412,
+   "median_contact": 2394500.0
+  },
+  "sd_of_contact_share": {
+   "newborn": 0.12313686620551688,
+   "other": 0.12215480644271061
+  },
+  "difference_other_minus_newborn": {
+   "value": 0.3467777212056758,
+   "interval": [
+    0.054860384068471796,
+    0.7181101000708524
+   ]
+  }
+ },
+ "run_at": "2026-11-29 22:56:45 +0530"
+}

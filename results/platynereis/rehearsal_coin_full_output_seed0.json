@@ -1,0 +1,196 @@
+{
+ "P1_all_couples": {
+  "n_couples": 317,
+  "share": 0.5040387722132472,
+  "n_clusters": 78,
+  "dispersion": 1.0431409101640061,
+  "interval": [
+   0.8649899799664185,
+   1.2208145336704923
+  ],
+  "p_more_regular_than_chance": 0.679160419790105,
+  "p_less_regular_than_chance": 0.3213393303348326,
+  "mean_total": 5.858044164037855,
+  "synapses": 1857.0,
+  "one_copy_empty_observed": 0.26498422712933756,
+  "one_copy_empty_expected": 0.2402800342598056,
+  "verdict": "not told apart from chance",
+  "by_total": {
+   "2-2": {
+    "n_couples": 111,
+    "dispersion": 1.080699921294384
+   },
+   "3-4": {
+    "n_couples": 91,
+    "dispersion": 1.3300645406412797
+   },
+   "5-8": {
+    "n_couples": 62,
+    "dispersion": 0.7153366170931007
+   },
+   "9-16": {
+    "n_couples": 30,
+    "dispersion": 0.8405324181789978
+   },
+   "17-64": {
+    "n_couples": 23,
+    "dispersion": 1.2216664864666968
+   }
+  }
+ },
+ "G1_types_known_before": {
+  "n_couples": 128,
+  "share": 0.5115273775216138,
+  "n_clusters": 39,
+  "dispersion": 0.9753773463252802,
+  "interval": [
+   0.7440240578091697,
+   1.2398009191757269
+  ],
+  "p_more_regular_than_chance": 0.5057471264367817,
+  "p_less_regular_than_chance": 0.4947526236881559,
+  "mean_total": 5.421875,
+  "synapses": 694.0,
+  "one_copy_empty_observed": 0.3125,
+  "one_copy_empty_expected": 0.2497663404768526,
+  "verdict": "not told apart from chance"
+ },
+ "G2_without_connections_that_describe_a_type": {
+  "n_couples": 242,
+  "share": 0.5,
+  "n_clusters": 74,
+  "dispersion": 1.0194174757281553,
+  "interval": [
+   0.8860094764889727,
+   1.1738150738150737
+  ],
+  "p_more_regular_than_chance": 0.6086956521739131,
+  "p_less_regular_than_chance": 0.3933033483258371,
+  "mean_total": 3.4049586776859506,
+  "synapses": 824.0,
+  "one_copy_empty_observed": 0.33884297520661155,
+  "one_copy_empty_expected": 0.30212906766528924,
+  "verdict": "not told apart from chance"
+ },
+ "secondary": {
+  "total_2_to_4": {
+   "n_couples": 202,
+   "share": 0.49053030303030304,
+   "n_clusters": 68,
+   "dispersion": 1.2214944329256594,
+   "interval": [
+    1.0634531647723893,
+    1.3820790401154204
+   ],
+   "p_more_regular_than_chance": 0.9960019990004998,
+   "p_less_regular_than_chance": 0.004497751124437781,
+   "mean_total": 2.613861386138614,
+   "synapses": 528.0,
+   "one_copy_empty_observed": 0.4158415841584158,
+   "one_copy_empty_expected": 0.36717519670937304,
+   "verdict": "less regular than chance"
+  },
+  "total_5_up": {
+   "n_couples": 115,
+   "share": 0.509405568096313,
+   "n_clusters": 49,
+   "dispersion": 0.9859968682324627,
+   "interval": [
+    0.7077366607873189,
+    1.2493209893471133
+   ],
+   "p_more_regular_than_chance": 0.5417291354322838,
+   "p_less_regular_than_chance": 0.4587706146926537,
+   "mean_total": 11.556521739130435,
+   "synapses": 1329.0,
+   "one_copy_empty_observed": 0.0,
+   "one_copy_empty_expected": 0.01777292383406126,
+   "verdict": "not told apart from chance"
+  },
+  "episphere": {
+   "n_couples": 114,
+   "share": 0.5201863354037267,
+   "n_clusters": 39,
+   "dispersion": 1.206490612726634,
+   "interval": [
+    0.8743660402533597,
+    1.4640002012689661
+   ],
+   "p_more_regular_than_chance": 0.9045477261369316,
+   "p_less_regular_than_chance": 0.095952023988006,
+   "mean_total": 5.649122807017544,
+   "synapses": 644.0,
+   "one_copy_empty_observed": 0.23684210526315788,
+   "one_copy_empty_expected": 0.2150245439224126,
+   "verdict": "not told apart from chance"
+  },
+  "trunk": {
+   "n_couples": 100,
+   "share": 0.4992548435171386,
+   "n_clusters": 32,
+   "dispersion": 0.9754314440147569,
+   "interval": [
+    0.6502677787072791,
+    1.2575838309763372
+   ],
+   "p_more_regular_than_chance": 0.5812093953023488,
+   "p_less_regular_than_chance": 0.4192903548225887,
+   "mean_total": 6.71,
+   "synapses": 671.0,
+   "one_copy_empty_observed": 0.26,
+   "one_copy_empty_expected": 0.2508607261675257,
+   "verdict": "not told apart from chance"
+  },
+  "between_episphere_and_trunk": {
+   "n_couples": 103,
+   "share": 0.4907749077490775,
+   "n_clusters": 32,
+   "dispersion": 0.8732458050307861,
+   "interval": [
+    0.6943894131076245,
+    1.102294217877635
+   ],
+   "p_more_regular_than_chance": 0.2868565717141429,
+   "p_less_regular_than_chance": 0.7136431784107946,
+   "mean_total": 5.262135922330097,
+   "synapses": 542.0,
+   "one_copy_empty_observed": 0.30097087378640774,
+   "one_copy_empty_expected": 0.25892634333348585,
+   "verdict": "not told apart from chance"
+  },
+  "two_sided_evenness": {
+   "n_couples": 233,
+   "share": 0.508761329305136,
+   "ratio_to_chance": 1.052349584398576,
+   "p_more_even_than_chance": 0.656671664167916
+  },
+  "share_of_first_copy_all_couples": 0.5064587973273942,
+  "sides_evenly_complete": true
+ },
+ "P1_verdict": "not told apart from chance",
+ "reading": {
+  "reading": "The regularity is not seen in this animal",
+  "notes": []
+ },
+ "seconds": 0.61,
+ "synthetic": {
+  "mode": "coin",
+  "seed": 0,
+  "dispersion_against_one_half": 1.0366182014001077
+ },
+ "structure": {
+  "pairs": 127,
+  "cells_left_out": {
+   "type SN-YF5cil or pygPBunp": 2,
+   "listed under two types": 2,
+   "midline (no side)": 22,
+   "sided but no single segment": 99,
+   "group without exactly one cell on each side": 2288,
+   "pair with a cell not in the graph": 92,
+   "pair with an immature neuron": 2,
+   "type with a cell of unclear side or segment": 1321
+  }
+ },
+ "rehearsal": true,
+ "run_at": "2026-11-30 00:18:06 +0530"
+}

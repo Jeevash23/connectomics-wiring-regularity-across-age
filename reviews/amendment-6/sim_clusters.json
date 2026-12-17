@@ -1,0 +1,26 @@
+{
+ "coin": {
+  "sender_type_clusters": 0.03,
+  "receiver_type_clusters": 0.03,
+  "both_required": 0.03,
+  "share_by_orientation_sender_clusters": 0.03,
+  "n_contra": 288,
+  "seeds": 200
+ },
+ "d06": {
+  "sender_type_clusters": 0.965,
+  "receiver_type_clusters": 0.965,
+  "both_required": 0.965,
+  "share_by_orientation_sender_clusters": 0.98,
+  "n_contra": 288,
+  "seeds": 200
+ },
+ "d075": {
+  "sender_type_clusters": 0.43,
+  "receiver_type_clusters": 0.45,
+  "both_required": 0.425,
+  "share_by_orientation_sender_clusters": 0.465,
+  "n_contra": 288,
+  "seeds": 200
+ }
+}

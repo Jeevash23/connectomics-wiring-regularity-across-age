@@ -1,0 +1,36 @@
+{
+ "scenario": "B_noerr_b05",
+ "params": {
+  "beta_newborn": 0.5,
+  "beta_other": 0.5,
+  "true_sd_newborn": 0.08,
+  "true_sd_other": 0.15,
+  "err_sd_newborn": 0.0,
+  "err_sd_other": 0.0,
+  "offset_newborn": 0,
+  "offset_other": 0,
+  "formation": false
+ },
+ "reps": 200,
+ "means": {
+  "b_newborn": 0.494,
+  "b_newborn_hi": 0.613,
+  "b_other": 0.497,
+  "b_other_lo": 0.381,
+  "diff": -0.007,
+  "diff_lo": -0.328,
+  "diff_hi": 0.321,
+  "pairs": 379.985,
+  "b_newborn_both_sides": 0.441,
+  "b_other_both_sides": 0.337
+ },
+ "rate_control": 1.0,
+ "rate_K1": 0.055,
+ "rate_K2": 0.03,
+ "readings": {
+  "the lead is not supported": 189,
+  "a set number for the newborn's connectio": 8,
+  "two ways of making synapses are supporte": 3
+ },
+ "seconds": 13.3
+}

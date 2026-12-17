@@ -1,0 +1,101 @@
+{
+ "mode": "typing_counts",
+ "seeds": 200,
+ "workers": 4,
+ "seconds_wall": 96.6,
+ "seconds_per_seed_mean": 1.2417500000000001,
+ "main_set_dispersion_against_one_half_mean": 0.8293021395982023,
+ "readings": {
+  "more regular, second bar met": 0.02,
+  "more regular, second bar not met": 0.66,
+  "not detected": 0.29,
+  "not established (main set only)": 0.03
+ },
+ "notes_receiver_interval_reaches_1": 0.02,
+ "notes_listed_tighter": 0.03,
+ "gates_used": {
+  "structure": "passes",
+  "count_unit": "passes"
+ },
+ "main_set": {
+  "verdicts": {
+   "more regular than chance": 0.71,
+   "not told apart from chance": 0.29
+  },
+  "second_bar_met": 0.02,
+  "receiver_interval_below_1": 0.755,
+  "dispersion_mean": 0.8266500419326781,
+  "dispersion_sd": 0.06346858382586894,
+  "interval_upper_mean": 0.9510032449064005,
+  "n_couples_seed0": 419
+ },
+ "full_set": {
+  "verdicts": {
+   "more regular than chance": 0.755,
+   "not told apart from chance": 0.245
+  },
+  "second_bar_met": 0.02,
+  "receiver_interval_below_1": 0.8,
+  "dispersion_mean": 0.8246943700481709,
+  "dispersion_sd": 0.061079224350532646,
+  "interval_upper_mean": 0.9454566301897412,
+  "n_couples_seed0": 449
+ },
+ "both_sets_more_regular": 0.68,
+ "both_sets_second_bar": 0.02,
+ "descriptive": {
+  "published_earlier_same_reconstruction": {
+   "more_regular": 0.295,
+   "dispersion_mean": 0.8215956706720046,
+   "n_couples_seed0": 139
+  },
+  "named_set_without_listed_types": {
+   "more_regular": 0.43,
+   "dispersion_mean": 0.8226825332525414,
+   "n_couples_seed0": 205
+  },
+  "without_couples_listed_as_main_partners": {
+   "more_regular": 0.64,
+   "dispersion_mean": 0.8313737315857574,
+   "n_couples_seed0": 371
+  },
+  "total_2_to_4": {
+   "more_regular": 0.535,
+   "dispersion_mean": 0.8693593486476644,
+   "n_couples_seed0": 324
+  },
+  "total_5_up": {
+   "more_regular": 0.37,
+   "dispersion_mean": 0.7703644788946906,
+   "n_couples_seed0": 95
+  },
+  "episphere": {
+   "more_regular": 0.295,
+   "dispersion_mean": 0.8286310724919339,
+   "n_couples_seed0": 156
+  },
+  "trunk": {
+   "more_regular": 0.295,
+   "dispersion_mean": 0.8049174197016317,
+   "n_couples_seed0": 130
+  },
+  "share_by_orientation": {
+   "more_regular": 0.695,
+   "dispersion_mean": 0.8232823831409465,
+   "n_couples_seed0": 419
+  },
+  "without_couples_between_the_two_cells_of_one_pair": {
+   "more_regular": 0.705,
+   "dispersion_mean": 0.8239334210310477,
+   "n_couples_seed0": 412
+  },
+  "listed_against_unlisted_matched_totals": {
+   "b looser than a": 0.015,
+   "b tighter than a": 0.045,
+   "not told apart": 0.94
+  },
+  "two_sided_evenness_ratio_mean": 0.8420833990489853,
+  "cell_totals_dispersion_mean": 0.874916299995637,
+  "share_of_first_copy_mean": 0.5008043172268009
+ }
+}

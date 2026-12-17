@@ -1,0 +1,17 @@
+pairs 142 total W 1784.8 | top 10 pairs by W share: [0.114, 0.087, 0.049, 0.041, 0.04, 0.037, 0.033, 0.033, 0.026, 0.025]
+post_type       Q       W  pairs     T  share_W
+   RMD_DV 138.506 354.353      9 0.391    0.199
+      RIA  67.289 276.880     11 0.243    0.155
+      SMD 181.908 256.885      9 0.708    0.144
+      AIB  85.623 162.188      8 0.528    0.091
+   RMD_LR  63.101 148.941      8 0.424    0.083
+      RIB  47.522  72.217      4 0.658    0.040
+      SMB  37.424  69.468      9 0.539    0.039
+      AIA  28.453  59.479      7 0.478    0.033
+      SAA  16.557  56.474      6 0.293    0.032
+      AIZ  32.976  43.235      6 0.763    0.024
+      CEP  31.660  41.736      7 0.759    0.023
+      AFD  14.612  33.738      4 0.433    0.019
+gap with all types 0.219 | leaving one receiving type out: min 0.002 max 0.243 median 0.219
+types whose removal moves the gap most: [('RIA', 0.002312567461309145), ('RMD_DV', 0.038836596186967776), ('SMD', 0.15180414040774864), ('ASEL', 0.20733760254171424)] [('AIA', 0.24324457252759074), ('AIB', 0.24209494655621117), ('RMD_LR', 0.24095100112580137)]
+weighted correlation of pair tightness with the other pairs' tightness: 0.149

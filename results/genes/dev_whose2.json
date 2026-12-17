@@ -1,0 +1,65 @@
+{
+ "label": "Development look 5. Three dull readings of the receiving-type hint. Development neuron types only. Exploratory.",
+ "rows": {
+  "rows": 858,
+  "rows_sealed": 2270,
+  "rows_outside_the_type_universe": 253
+ },
+ "pairs_in_both_animal_sets": 93,
+ "R1_other_pairs_taken_from_the_other_animals": {
+  "receiving_type": {
+   "gap": 0.10656357642554268,
+   "shuffled": {
+    "middle": -0.004851451195571371,
+    "range": [
+     -0.20271906164157324,
+     0.1713500858526954
+    ],
+    "share_of_shuffles_at_or_above_seen": 0.12893553223388307
+   }
+  },
+  "sending_type": {
+   "gap": -0.08197865578449859,
+   "shuffled": {
+    "middle": -0.0030591732084391254,
+    "range": [
+     -0.16793931779993712,
+     0.19655353838198492
+    ],
+    "share_of_shuffles_at_or_above_seen": 0.7926036981509246
+   }
+  }
+ },
+ "R2_shared_lean_inside_one_animal": {
+  "receiving_type": {
+   "value": -0.006476160062860724,
+   "interval": [
+    -0.04459797413792781,
+    0.03270407777044133
+   ],
+   "types": 26
+  },
+  "sending_type": {
+   "value": 0.03943515002665991,
+   "interval": [
+    -0.044031362234704344,
+    0.11824925687703476
+   ],
+   "types": 27
+  }
+ },
+ "R3_shuffle_inside_strata_of_class_newborn_and_strength": {
+  "gap": 0.21863448229256904,
+  "shuffled": {
+   "middle": -0.028686121898254452,
+   "range": [
+    -0.22505229314547842,
+    0.19776229547422516
+   ],
+   "share_of_shuffles_at_or_above_seen": 0.014492753623188406
+  },
+  "strata": 24
+ },
+ "seconds": 2.3,
+ "run_at": "2026-11-29 23:39:10 +0530"
+}

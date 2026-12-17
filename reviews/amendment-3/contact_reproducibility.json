@@ -1,0 +1,74 @@
+{
+ "dataset6_vs_dataset1": {
+  "newborn": {
+   "couples": 257,
+   "corr_log_ratio": -0.04,
+   "corr_log_total_area": 0.835
+  },
+  "other": {
+   "couples": 116,
+   "corr_log_ratio": 0.103,
+   "corr_log_total_area": 0.622
+  }
+ },
+ "dataset6_vs_dataset2": {
+  "newborn": {
+   "couples": 257,
+   "corr_log_ratio": -0.003,
+   "corr_log_total_area": 0.859
+  },
+  "other": {
+   "couples": 128,
+   "corr_log_ratio": 0.026,
+   "corr_log_total_area": 0.753
+  }
+ },
+ "dataset6_vs_dataset3": {
+  "newborn": {
+   "couples": 259,
+   "corr_log_ratio": -0.143,
+   "corr_log_total_area": 0.83
+  },
+  "other": {
+   "couples": 127,
+   "corr_log_ratio": 0.085,
+   "corr_log_total_area": 0.733
+  }
+ },
+ "dataset6_vs_dataset4": {
+  "newborn": {
+   "couples": 258,
+   "corr_log_ratio": 0.083,
+   "corr_log_total_area": 0.845
+  },
+  "other": {
+   "couples": 139,
+   "corr_log_ratio": -0.156,
+   "corr_log_total_area": 0.732
+  }
+ },
+ "dataset6_vs_dataset5": {
+  "newborn": {
+   "couples": 259,
+   "corr_log_ratio": 0.066,
+   "corr_log_total_area": 0.915
+  },
+  "other": {
+   "couples": 160,
+   "corr_log_ratio": 0.137,
+   "corr_log_total_area": 0.755
+  }
+ },
+ "dataset6_vs_dataset8": {
+  "newborn": {
+   "couples": 260,
+   "corr_log_ratio": 0.034,
+   "corr_log_total_area": 0.899
+  },
+  "other": {
+   "couples": 174,
+   "corr_log_ratio": -0.078,
+   "corr_log_total_area": 0.832
+  }
+ }
+}

@@ -1,0 +1,3 @@
+newborn side-level gamma 0.387 couple-level gamma (log n on log total area) 0.452
+other side-level gamma 0.194 couple-level gamma (log n on log total area) 0.18
+all side-level gamma 0.361 couple-level gamma (log n on log total area) 0.418

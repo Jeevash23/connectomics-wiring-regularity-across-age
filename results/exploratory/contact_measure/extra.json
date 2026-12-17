@@ -1,0 +1,165 @@
+{
+ "label": "Exploratory, Dataset 6 only. Checks on the split by blocks.",
+ "primary_reach_voxels": 5,
+ "agreement_by_block_size": {
+  "newborn": {
+   "B1": {
+    "couples": 248,
+    "half_correlation": 0.9679410385544661,
+    "spearman_brown": 0.9837093892461929,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.013673315925437713
+   },
+   "B2": {
+    "couples": 247,
+    "half_correlation": 0.8926059352087241,
+    "spearman_brown": 0.9432559822446969,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.025731170956932677
+   },
+   "B4": {
+    "couples": 246,
+    "half_correlation": 0.5838748907108451,
+    "spearman_brown": 0.7372740033132305,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.05125214806941692
+   },
+   "B8": {
+    "couples": 242,
+    "half_correlation": 0.09529478182492468,
+    "spearman_brown": 0.17400755195080786,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.09113791387487961
+   },
+   "B16": {
+    "couples": 229,
+    "half_correlation": -0.3346446140088858,
+    "spearman_brown": -1.0059123922485387,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.1379361972976786
+   },
+   "B32": {
+    "couples": 199,
+    "half_correlation": -0.4206180356948399,
+    "spearman_brown": -1.4519541912191822,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.15350079004012376
+   }
+  },
+  "other": {
+   "B1": {
+    "couples": 159,
+    "half_correlation": 0.9657437182625687,
+    "spearman_brown": 0.982573373416292,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.021615114422791428
+   },
+   "B2": {
+    "couples": 157,
+    "half_correlation": 0.9373813916184163,
+    "spearman_brown": 0.9676787396366626,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.02854807438817575
+   },
+   "B4": {
+    "couples": 156,
+    "half_correlation": 0.7230325359198556,
+    "spearman_brown": 0.839255813046918,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.06270028849908237
+   },
+   "B8": {
+    "couples": 146,
+    "half_correlation": 0.30618333874878,
+    "spearman_brown": 0.4688213816018804,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.11012133699750118
+   },
+   "B16": {
+    "couples": 131,
+    "half_correlation": -0.1877078563806125,
+    "spearman_brown": -0.46216834141526797,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.16530789060770834
+   },
+   "B32": {
+    "couples": 107,
+    "half_correlation": -0.27804832856839845,
+    "spearman_brown": -0.7702685361668036,
+    "error_sd_of_c_full_if_all_disagreement_were_error": 0.18055153135534352
+   }
+  }
+ },
+ "sections_per_contact": {
+  "newborn": {
+   "sides": 496,
+   "sections_with_contact_median_and_quartiles": [
+    43.0,
+    25.0,
+    70.25
+   ],
+   "effective_sections_median_and_quartiles": [
+    28.493413787814248,
+    17.367044966046947,
+    46.223171138357436
+   ],
+   "span_of_sections_median_and_quartiles": [
+    63.5,
+    34.0,
+    106.25
+   ]
+  },
+  "other": {
+   "sides": 324,
+   "sections_with_contact_median_and_quartiles": [
+    28.0,
+    14.0,
+    49.0
+   ],
+   "effective_sections_median_and_quartiles": [
+    19.275918314910353,
+    10.850005336532124,
+    32.82850873524103
+   ],
+   "span_of_sections_median_and_quartiles": [
+    40.0,
+    19.0,
+    76.25
+   ]
+  }
+ },
+ "injected_noise_check": {
+  "note": "split-half estimates include the measure's own odd/even disagreement (about 0.014 to 0.022), so they should be near sqrt(added^2 + base^2)",
+  "sd_0.3": {
+   "true_added_error_sd_of_c": 0.022885423122651998,
+   "split_half_estimate_total_error_sd": 0.028413276042798287,
+   "split_half_estimate_from_differences": 0.02845178251442502
+  },
+  "sd_0.6": {
+   "true_added_error_sd_of_c": 0.04882404785125496,
+   "split_half_estimate_total_error_sd": 0.04974099807757493,
+   "split_half_estimate_from_differences": 0.049529967964898385
+  },
+  "sd_1.0": {
+   "true_added_error_sd_of_c": 0.08694810947925848,
+   "split_half_estimate_total_error_sd": 0.08458087044281692,
+   "split_half_estimate_from_differences": 0.08241682754013838
+  }
+ },
+ "difference_other_minus_newborn_two_sided": {
+  "couples_newborn": 234,
+  "couples_other": 134,
+  "classes": 57,
+  "b_difference_as_measured": 0.12376655538556935,
+  "interval": [
+   -0.1170059651267472,
+   0.3381321922666144
+  ],
+  "b_difference_corrected": 0.1263925423479315,
+  "interval_corrected": [
+   -0.11913324588595459,
+   0.3479463931400217
+  ],
+  "gamma_difference": -0.23342784324675028,
+  "gamma_difference_interval": [
+   -0.39484719797715484,
+   -0.07744285649789298
+  ],
+  "difference_of_b_minus_gamma": 0.3571943986323196,
+  "difference_of_b_minus_gamma_interval": [
+   0.10680076562260377,
+   0.581067167220863
+  ]
+ },
+ "seconds": 0.9,
+ "run_at": "2026-11-29 23:41:30 +0530"
+}

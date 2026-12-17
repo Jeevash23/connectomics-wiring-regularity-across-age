@@ -1,0 +1,19 @@
+# Third-party inputs, fetched by code/fetch_data.py (listed in data/MANIFEST-sources.tsv)
+data/raw/**/*
+!data/raw/MANIFEST.tsv
+!data/raw/_scout-2026-11-30/
+!data/raw/_scout-2026-11-30/MANIFEST.tsv
+!data/raw/_scout-2026-11-30/platynereis-catmaid-connectors/
+!data/raw/_scout-2026-11-30/platynereis-catmaid-connectors/MANIFEST-catmaid.tsv
+third_party/
+# Detector outputs, from the release attachment detector-outputs.tar.zst
+data/machine/
+data/machine2/
+# Image cut-outs cached by the detector scripts
+data/cache/
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+# Outputs set aside by code/tools/replay_test.py
+*.published

@@ -1,0 +1,1188 @@
+{
+ "label": "Amendment 5, rehearsal with synthetic counts (proportional), seed 0",
+ "animals": [
+  "dataset2",
+  "dataset3",
+  "dataset4",
+  "dataset5",
+  "dataset8"
+ ],
+ "couples_by_rule": {
+  "dataset2": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 241,
+    "removed_by_rule_1_an_empty_copy": 40,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 6,
+    "removed_by_rule_4_no_contact_on_a_side": 0,
+    "primary": 192
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 40,
+    "removed_by_rule_1_an_empty_copy": 20,
+    "removed_by_rule_2_same_pair": 0,
+    "removed_by_rule_3_unnamed_cell": 1,
+    "removed_by_rule_4_no_contact_on_a_side": 0,
+    "primary": 19
+   }
+  },
+  "dataset3": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 231,
+    "removed_by_rule_1_an_empty_copy": 40,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 3,
+    "removed_by_rule_4_no_contact_on_a_side": 0,
+    "primary": 185
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 55,
+    "removed_by_rule_1_an_empty_copy": 22,
+    "removed_by_rule_2_same_pair": 1,
+    "removed_by_rule_3_unnamed_cell": 0,
+    "removed_by_rule_4_no_contact_on_a_side": 1,
+    "primary": 31
+   }
+  },
+  "dataset4": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 254,
+    "removed_by_rule_1_an_empty_copy": 40,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 7,
+    "removed_by_rule_4_no_contact_on_a_side": 1,
+    "primary": 203
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 98,
+    "removed_by_rule_1_an_empty_copy": 41,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 4,
+    "removed_by_rule_4_no_contact_on_a_side": 2,
+    "primary": 48
+   }
+  },
+  "dataset5": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 267,
+    "removed_by_rule_1_an_empty_copy": 46,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 14,
+    "removed_by_rule_4_no_contact_on_a_side": 1,
+    "primary": 203
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 171,
+    "removed_by_rule_1_an_empty_copy": 69,
+    "removed_by_rule_2_same_pair": 2,
+    "removed_by_rule_3_unnamed_cell": 7,
+    "removed_by_rule_4_no_contact_on_a_side": 8,
+    "primary": 85
+   }
+  },
+  "dataset8": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 291,
+    "removed_by_rule_1_an_empty_copy": 27,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 20,
+    "removed_by_rule_4_no_contact_on_a_side": 1,
+    "primary": 240
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 389,
+    "removed_by_rule_1_an_empty_copy": 130,
+    "removed_by_rule_2_same_pair": 9,
+    "removed_by_rule_3_unnamed_cell": 23,
+    "removed_by_rule_4_no_contact_on_a_side": 17,
+    "primary": 210
+   }
+  }
+ },
+ "gates_recomputed_on_these_counts": {
+  "dataset2": {
+   "coverage": 0.9696969696969697,
+   "reliability": 0.9508268341011679,
+   "passes_all": true
+  },
+  "dataset3": {
+   "coverage": 0.9840425531914894,
+   "reliability": 0.9202070512798294,
+   "passes_all": true
+  },
+  "dataset4": {
+   "coverage": 0.9620853080568721,
+   "reliability": 0.9711085380891518,
+   "passes_all": true
+  },
+  "dataset5": {
+   "coverage": 0.9311926605504587,
+   "reliability": 0.9873574124306997,
+   "passes_all": true
+  },
+  "dataset8": {
+   "coverage": 0.9195402298850575,
+   "reliability": 0.9925651349847722,
+   "passes_all": true
+  }
+ },
+ "primary": {
+  "newborn": {
+   "couples": 1023,
+   "classes": 52,
+   "synapses": 9000,
+   "b": {
+    "value": 0.8092819398840378,
+    "interval": [
+     0.6973721472677855,
+     0.911345277562492
+    ]
+   },
+   "gamma": {
+    "value": 0.3517408751951652,
+    "interval": [
+     0.2602973246232106,
+     0.4573240098721265
+    ]
+   },
+   "lean_of_c": {
+    "dataset2": 0.0016192516530624257,
+    "dataset3": -0.014492222331938032,
+    "dataset4": 0.013052137632073357,
+    "dataset5": -9.274782409018911e-05,
+    "dataset8": 0.014302895769259805
+   }
+  },
+  "other": {
+   "couples": 393,
+   "classes": 60,
+   "synapses": 1928,
+   "b": {
+    "value": 0.6613991429392936,
+    "interval": [
+     0.5239886704113919,
+     0.773485860409035
+    ]
+   },
+   "gamma": {
+    "value": 0.1934988948983462,
+    "interval": [
+     0.12668125821391585,
+     0.2687256039318929
+    ]
+   },
+   "lean_of_c": {
+    "dataset2": 0.00856183091850049,
+    "dataset3": -0.007738572594127857,
+    "dataset4": -0.02348250370491045,
+    "dataset5": 0.000632403867458331,
+    "dataset8": 0.010920035920560456
+   }
+  },
+  "classes_resampled": 61
+ },
+ "S1_raw_b_minus_gamma_description": {
+  "value": 0.4575410646888726,
+  "interval": [
+   0.30718463802267815,
+   0.5974830041116229
+  ]
+ },
+ "S2_other": {
+  "b": {
+   "value": 0.6613991429392936,
+   "interval": [
+    0.5239886704113919,
+    0.773485860409035
+   ]
+  },
+  "gamma": {
+   "value": 0.1934988948983462,
+   "interval": [
+    0.12668125821391585,
+    0.2687256039318929
+   ]
+  },
+  "b_minus_gamma": {
+   "value": 0.4679002480409474,
+   "interval": [
+    0.30127922456312506,
+    0.6022888903410181
+   ]
+  },
+  "contrast_b_minus_gamma_other_minus_newborn": {
+   "value": 0.010359183352074752,
+   "interval": [
+    -0.21616501679863917,
+    0.2139661116241788
+   ]
+  }
+ },
+ "S3_raw_b_other_minus_newborn_description": {
+  "value": -0.14788279694474427,
+  "interval": [
+   -0.33358270757760633,
+   0.030603464023213227
+  ]
+ },
+ "S4_newborn_dispersion": {
+  "equal_split": {
+   "value": 1.2581169634561815,
+   "interval": [
+    1.0574668224802792,
+    1.4571499300506077
+   ]
+  },
+  "split_in_proportion_to_contact": {
+   "value": 0.9654124011818365,
+   "interval": [
+    0.8337342432000253,
+    1.1225483988835647
+   ]
+  },
+  "contact_minus_equal": {
+   "value": -0.29270456227434505,
+   "interval": [
+    -0.44515936497962566,
+    -0.11091722436461293
+   ]
+  }
+ },
+ "S5_robustness": {
+  "reach_18_nm": {
+   "reach_voxels": {
+    "dataset2": 4,
+    "dataset3": 5,
+    "dataset4": 5,
+    "dataset5": 5,
+    "dataset8": 2
+   },
+   "couples": {
+    "newborn": 1021,
+    "other": 390
+   },
+   "b_newborn": {
+    "value": 0.38577483423222486,
+    "interval": [
+     0.2720817407180511,
+     0.5078285368248768
+    ]
+   },
+   "b_other": {
+    "value": 0.3813818196468667,
+    "interval": [
+     0.24925847154288036,
+     0.4853976277505924
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.2882566955079105,
+    "interval": [
+     0.20696882266343578,
+     0.37372477996798953
+    ]
+   },
+   "gamma_other": {
+    "value": 0.17468760430410898,
+    "interval": [
+     0.11078152104825784,
+     0.24089486016475292
+    ]
+   }
+  },
+  "reach_49_nm": {
+   "reach_voxels": {
+    "dataset2": 10,
+    "dataset3": 12,
+    "dataset4": 12,
+    "dataset5": 12,
+    "dataset8": 6
+   },
+   "couples": {
+    "newborn": 1023,
+    "other": 398
+   },
+   "b_newborn": {
+    "value": 0.87570933318173,
+    "interval": [
+     0.748485068715403,
+     0.9989526202229841
+    ]
+   },
+   "b_other": {
+    "value": 0.6935569433808453,
+    "interval": [
+     0.5463843498501173,
+     0.8229853490093945
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.3715650088126277,
+    "interval": [
+     0.2769636041669288,
+     0.47904599437227324
+    ]
+   },
+   "gamma_other": {
+    "value": 0.19499894970183007,
+    "interval": [
+     0.1319696597128747,
+     0.2708810136706479
+    ]
+   }
+  },
+  "reach_141_nm": {
+   "reach_voxels": {
+    "dataset2": 28,
+    "dataset3": 35,
+    "dataset4": 35,
+    "dataset5": 35,
+    "dataset8": 18
+   },
+   "couples": {
+    "newborn": 1023,
+    "other": 402
+   },
+   "b_newborn": {
+    "value": 0.8928162908813101,
+    "interval": [
+     0.759265056308916,
+     1.0199799258463764
+    ]
+   },
+   "b_other": {
+    "value": 0.6727868689089764,
+    "interval": [
+     0.5285150131616477,
+     0.796349651308897
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.37450744101167677,
+    "interval": [
+     0.27840608453722,
+     0.48294707665330794
+    ]
+   },
+   "gamma_other": {
+    "value": 0.20093646202565446,
+    "interval": [
+     0.13771626435355913,
+     0.27688590328408963
+    ]
+   }
+  },
+  "authors_table_same_couples": {
+   "couples": {
+    "newborn": 1023,
+    "other": 393
+   },
+   "b_newborn": {
+    "value": 0.8936649009774194,
+    "interval": [
+     0.7462983337076047,
+     1.0336910068836525
+    ]
+   },
+   "b_other": {
+    "value": 0.6632817100186407,
+    "interval": [
+     0.5179726200632045,
+     0.8007289843427146
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.3916061900863986,
+    "interval": [
+     0.2966551844282221,
+     0.5042959186148979
+    ]
+   },
+   "gamma_other": {
+    "value": 0.21432734984038568,
+    "interval": [
+     0.14096532413202792,
+     0.30021756160724855
+    ]
+   }
+  },
+  "all_couples_including_an_empty_copy": {
+   "couples": {
+    "newborn": 1202,
+    "other": 631
+   },
+   "b_newborn": {
+    "value": 0.9529911161158551,
+    "interval": [
+     0.8635083206396051,
+     1.0465008132311782
+    ]
+   },
+   "b_other": {
+    "value": 1.0438194738427489,
+    "interval": [
+     0.9499773096119939,
+     1.1390001863128776
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.3671214356485613,
+    "interval": [
+     0.2719562189661163,
+     0.4732696219808158
+    ]
+   },
+   "gamma_other": {
+    "value": 0.148671724407686,
+    "interval": [
+     0.09824309624724832,
+     0.20941770139261795
+    ]
+   }
+  },
+  "without_smaller_contact_below_5th_percentile": {
+   "couples": {
+    "newborn": 982,
+    "other": 330
+   },
+   "b_newborn": {
+    "value": 0.8312848445500975,
+    "interval": [
+     0.7101767031556866,
+     0.9400742147704509
+    ]
+   },
+   "b_other": {
+    "value": 0.6939201350281219,
+    "interval": [
+     0.5036646364899912,
+     0.8574285262042916
+    ]
+   }
+  },
+  "calibration_names_only": {
+   "couples": {
+    "newborn": 880,
+    "other": 353
+   },
+   "b_newborn": {
+    "value": 0.8096674863250348,
+    "interval": [
+     0.6993705061422543,
+     0.9098927869087151
+    ]
+   },
+   "b_other": {
+    "value": 0.6286718747790742,
+    "interval": [
+     0.4731140357665508,
+     0.766441292083974
+    ]
+   }
+  },
+  "without_top_5_percent_leverage": {
+   "couples": {
+    "newborn": 968,
+    "other": 375
+   },
+   "b_newborn": {
+    "value": 0.7547061466994756,
+    "interval": [
+     0.6255791019207891,
+     0.8837098992253171
+    ]
+   },
+   "b_other": {
+    "value": 0.6140737721068882,
+    "interval": [
+     0.45228995134259187,
+     0.7563733934431358
+    ]
+   },
+   "note": "in each animal, couples with n (c - c_bar)^2 above its 95th percentile are left out, c_bar the n-weighted mean of the animal and group"
+  },
+  "each_animal_alone": {
+   "dataset2": {
+    "couples": {
+     "newborn": 192,
+     "other": 19
+    },
+    "b_newborn": {
+     "value": 0.5993717925552728,
+     "interval": [
+      0.27717415059054207,
+      0.9129143225104553
+     ]
+    },
+    "b_other": {
+     "value": 0.7047384257790265,
+     "interval": [
+      -0.5813518392129216,
+      1.5782298861092023
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.29076493150742866,
+     "interval": [
+      0.18306061952197367,
+      0.40147603109258967
+     ]
+    },
+    "gamma_other": {
+     "value": 0.10710312690065757,
+     "interval": [
+      -0.02621557842519727,
+      0.23920905001012238
+     ]
+    },
+    "b_newborn_minus_gamma_raw": {
+     "value": 0.3086068610478442,
+     "interval": [
+      -0.02782621605058288,
+      0.6305504313113022
+     ]
+    },
+    "b_other_minus_newborn_raw": {
+     "value": 0.10536663322375361,
+     "interval": [
+      -1.2352609554391574,
+      1.0629302586005678
+     ]
+    },
+    "benchmarks_of_this_animal": {
+     "newborn": 0.6391744936152978,
+     "other": 0.24146424710915787
+    },
+    "S3_b_over_benchmark_other_minus_newborn": {
+     "value": 1.9808756625039337,
+     "interval": [
+      -3.431220917228874,
+      5.700592833450112
+     ]
+    },
+    "S1_b_over_benchmark_minus_gamma": {
+     "value": 0.6469630262605778,
+     "interval": [
+      0.1394991192600108,
+      1.1336876825770363
+     ]
+    }
+   },
+   "dataset3": {
+    "couples": {
+     "newborn": 185,
+     "other": 31
+    },
+    "b_newborn": {
+     "value": 0.6194526455261118,
+     "interval": [
+      0.2990542554280207,
+      0.9442700106708717
+     ]
+    },
+    "b_other": {
+     "value": 0.5077108257170753,
+     "interval": [
+      0.011780522273552333,
+      0.9527293814227327
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.28223876010443777,
+     "interval": [
+      0.18460757113091905,
+      0.39170040910218756
+     ]
+    },
+    "gamma_other": {
+     "value": 0.04367167105668648,
+     "interval": [
+      -0.0691936960052217,
+      0.20566689993038334
+     ]
+    },
+    "b_newborn_minus_gamma_raw": {
+     "value": 0.337213885421674,
+     "interval": [
+      0.00926456919077588,
+      0.671952594075416
+     ]
+    },
+    "b_other_minus_newborn_raw": {
+     "value": -0.11174181980903652,
+     "interval": [
+      -0.7480513681491018,
+      0.5292414630579192
+     ]
+    },
+    "benchmarks_of_this_animal": {
+     "newborn": 0.65505357100934,
+     "other": 0.342789480898403
+    },
+    "S3_b_over_benchmark_other_minus_newborn": {
+     "value": 0.535463648921831,
+     "interval": [
+      -1.0571105924229407,
+      2.0561069114401724
+     ]
+    },
+    "S1_b_over_benchmark_minus_gamma": {
+     "value": 0.6634131269185235,
+     "interval": [
+      0.16986314461334384,
+      1.168205442800016
+     ]
+    }
+   },
+   "dataset4": {
+    "couples": {
+     "newborn": 203,
+     "other": 48
+    },
+    "b_newborn": {
+     "value": 0.7170244575456235,
+     "interval": [
+      0.48513908845108666,
+      0.9045723978323106
+     ]
+    },
+    "b_other": {
+     "value": 0.48068504598379,
+     "interval": [
+      0.09821327936981014,
+      0.7831284699891234
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.3144625880315442,
+     "interval": [
+      0.20483075649485868,
+      0.44480672091375906
+     ]
+    },
+    "gamma_other": {
+     "value": 0.12027935377619255,
+     "interval": [
+      0.0025438951336894853,
+      0.2684917649187213
+     ]
+    },
+    "b_newborn_minus_gamma_raw": {
+     "value": 0.4025618695140793,
+     "interval": [
+      0.15266098156068716,
+      0.6198279603961254
+     ]
+    },
+    "b_other_minus_newborn_raw": {
+     "value": -0.23633941156183347,
+     "interval": [
+      -0.6425286345034552,
+      0.1319425915741277
+     ]
+    },
+    "benchmarks_of_this_animal": {
+     "newborn": 0.7663559583985663,
+     "other": 0.5068814770884176
+    },
+    "S3_b_over_benchmark_other_minus_newborn": {
+     "value": 0.012689952734863175,
+     "interval": [
+      -0.7765938090555791,
+      0.666276074846729
+     ]
+    },
+    "S1_b_over_benchmark_minus_gamma": {
+     "value": 0.6211658881193693,
+     "interval": [
+      0.304628173820408,
+      0.883251913977078
+     ]
+    }
+   },
+   "dataset5": {
+    "couples": {
+     "newborn": 203,
+     "other": 85
+    },
+    "b_newborn": {
+     "value": 0.7982991923726079,
+     "interval": [
+      0.5350524978248049,
+      1.0094285792022208
+     ]
+    },
+    "b_other": {
+     "value": 0.6963795679461289,
+     "interval": [
+      0.33400310074667605,
+      1.0121848477713817
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.33804385592939556,
+     "interval": [
+      0.22393184778474992,
+      0.4731129282594235
+     ]
+    },
+    "gamma_other": {
+     "value": 0.22536868321562684,
+     "interval": [
+      0.1098829166099015,
+      0.3574618710153346
+     ]
+    },
+    "b_newborn_minus_gamma_raw": {
+     "value": 0.46025533644321237,
+     "interval": [
+      0.16197368173907523,
+      0.7100956698423168
+     ]
+    },
+    "b_other_minus_newborn_raw": {
+     "value": -0.10191962442647906,
+     "interval": [
+      -0.4571292692799645,
+      0.23374915144789082
+     ]
+    },
+    "benchmarks_of_this_animal": {
+     "newborn": 0.8107782990778489,
+     "other": 0.5213065035191957
+    },
+    "S3_b_over_benchmark_other_minus_newborn": {
+     "value": 0.3512266973202496,
+     "interval": [
+      -0.30285370903300596,
+      0.9478429485828491
+     ]
+    },
+    "S1_b_over_benchmark_minus_gamma": {
+     "value": 0.6465646286348382,
+     "interval": [
+      0.2949434555488704,
+      0.9411480524403827
+     ]
+    }
+   },
+   "dataset8": {
+    "couples": {
+     "newborn": 240,
+     "other": 210
+    },
+    "b_newborn": {
+     "value": 0.9488540348390893,
+     "interval": [
+      0.7693085401353671,
+      1.1005549773815257
+     ]
+    },
+    "b_other": {
+     "value": 0.688248717510816,
+     "interval": [
+      0.5368997467813453,
+      0.8347803599180864
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.4959935596962337,
+     "interval": [
+      0.3884411059119373,
+      0.6153447050763017
+     ]
+    },
+    "gamma_other": {
+     "value": 0.2207501027605186,
+     "interval": [
+      0.14597830859231758,
+      0.315022076527543
+     ]
+    },
+    "b_newborn_minus_gamma_raw": {
+     "value": 0.45286047514285555,
+     "interval": [
+      0.2451682865565351,
+      0.6387793574149749
+     ]
+    },
+    "b_other_minus_newborn_raw": {
+     "value": -0.2606053173282733,
+     "interval": [
+      -0.496953209052495,
+      -0.015185080179208782
+     ]
+    },
+    "benchmarks_of_this_animal": {
+     "newborn": 0.9231125239576365,
+     "other": 0.6886592587812828
+    },
+    "S3_b_over_benchmark_other_minus_newborn": {
+     "value": -0.028481707029657355,
+     "interval": [
+      -0.33720010805125,
+      0.27830684260843214
+     ]
+    },
+    "S1_b_over_benchmark_minus_gamma": {
+     "value": 0.5318920016122533,
+     "interval": [
+      0.3121453659809918,
+      0.7286620250232809
+     ]
+    }
+   }
+  }
+ },
+ "S6_corrected_for_attenuation": {
+  "newborn": {
+   "couples_with_both_halves": 1023,
+   "couples_with_authors_contact": 1023,
+   "reliability_odd_even": {
+    "value": 0.9782719205997497,
+    "interval": [
+     0.9700069043622548,
+     0.9842693443245811
+    ]
+   },
+   "b_over_reliability_odd_even": {
+    "value": 0.8272566377944192,
+    "interval": [
+     0.7133504175680986,
+     0.9345123444551778
+    ]
+   },
+   "reliability_upper_bound_from_authors_table": {
+    "value": 0.8750422124084847,
+    "interval": [
+     0.8263604476748386,
+     0.9115896231054724
+    ]
+   },
+   "b_over_reliability_upper_bound": {
+    "value": 0.9248490283189347,
+    "interval": [
+     0.8035311876062009,
+     1.0467302739557847
+    ]
+   },
+   "reliability_odd_even_plain_pearson_as_the_gate_description": 0.9697361730650287,
+   "b_over_plain_reliability_description": 0.8345382613975862,
+   "note": "the reliabilities used here are n-weighted and centred in each animal, as the slope b is. The gate uses the plain Pearson correlation, given beside them"
+  },
+  "other": {
+   "couples_with_both_halves": 393,
+   "couples_with_authors_contact": 393,
+   "reliability_odd_even": {
+    "value": 0.9841424361130512,
+    "interval": [
+     0.9762901144600987,
+     0.9897667458373073
+    ]
+   },
+   "b_over_reliability_odd_even": {
+    "value": 0.6720563189527139,
+    "interval": [
+     0.5321171744523326,
+     0.7874661238164177
+    ]
+   },
+   "reliability_upper_bound_from_authors_table": {
+    "value": 0.7761655577250709,
+    "interval": [
+     0.6576291811269191,
+     0.8864638378577142
+    ]
+   },
+   "b_over_reliability_upper_bound": {
+    "value": 0.8521366818670029,
+    "interval": [
+     0.6374594875400504,
+     1.0861270219118107
+    ]
+   },
+   "reliability_odd_even_plain_pearson_as_the_gate_description": 0.9756217070369437,
+   "b_over_plain_reliability_description": 0.677925817116171,
+   "note": "the reliabilities used here are n-weighted and centred in each animal, as the slope b is. The gate uses the plain Pearson correlation, given beside them"
+  }
+ },
+ "error_bounds_by_animal": {
+  "dataset2": {
+   "sd_of_c_n_weighted": 0.08205415310838952,
+   "error_sd_odd_even": 0.018337978532033405,
+   "error_sd_upper_bound_authors_table": 0.016625141981687894
+  },
+  "dataset3": {
+   "sd_of_c_n_weighted": 0.07999268039442227,
+   "error_sd_odd_even": 0.022224013791061852,
+   "error_sd_upper_bound_authors_table": 0.030314006775880392
+  },
+  "dataset4": {
+   "sd_of_c_n_weighted": 0.10011142844168668,
+   "error_sd_odd_even": 0.015500714064333239,
+   "error_sd_upper_bound_authors_table": 0.027420875278202216
+  },
+  "dataset5": {
+   "sd_of_c_n_weighted": 0.08530986551267414,
+   "error_sd_odd_even": 0.0096909658619376,
+   "error_sd_upper_bound_authors_table": 0.03245774735662883
+  },
+  "dataset8": {
+   "sd_of_c_n_weighted": 0.09519945531383685,
+   "error_sd_odd_even": 0.006705228538552372,
+   "error_sd_upper_bound_authors_table": 0.03630127261477038
+  }
+ },
+ "S1_newborn_b_over_B1_minus_gamma": {
+  "value": 0.6374057906639656,
+  "interval": [
+   0.47049401786059075,
+   0.7969405097386809
+  ]
+ },
+ "S3_b_over_benchmark_other_minus_newborn": {
+  "value": 0.07117529187965688,
+  "interval": [
+   -0.19398981213831865,
+   0.3224456080993065
+  ]
+ },
+ "benchmark_scaled": {
+  "benchmark_newborn_B1": 0.8181617224389367,
+  "benchmark_other": 0.6237719950172252,
+  "b_newborn_over_benchmark": {
+   "value": 0.9891466658591308,
+   "interval": [
+    0.8523646708732867,
+    1.1138938092163189
+   ]
+  },
+  "b_other_over_benchmark": {
+   "value": 1.0603219577387877,
+   "interval": [
+    0.8400323749656669,
+    1.2400137655870163
+   ]
+  },
+  "S3_scaled_other_minus_newborn": {
+   "value": 0.07117529187965688,
+   "interval": [
+    -0.19398981213831865,
+    0.3224456080993065
+   ]
+  },
+  "S2_scaled_other": {
+   "b_over_benchmark": {
+    "value": 1.0603219577387877,
+    "interval": [
+     0.8400323749656669,
+     1.2400137655870163
+    ]
+   },
+   "gamma": {
+    "value": 0.1934988948983462,
+    "interval": [
+     0.12668125821391585,
+     0.2687256039318929
+    ]
+   },
+   "b_over_benchmark_minus_gamma": {
+    "value": 0.8668230628404414,
+    "interval": [
+     0.6286327436123516,
+     1.0671767606516005
+    ]
+   }
+  },
+  "S1_scaled_newborn_b_over_benchmark_minus_gamma": {
+   "value": 0.6374057906639656,
+   "interval": [
+    0.47049401786059075,
+    0.7969405097386809
+   ]
+  },
+  "S2_scaled_contrast_other_minus_newborn_description": {
+   "value": 0.22941727217647578,
+   "interval": [
+    -0.06863729545305859,
+    0.49895234801331395
+   ]
+  },
+  "note": "S1 and S3 are read on these values. S2 and its contrast are description. Raw values are description. gamma is computed on couples chosen by rule 1."
+ },
+ "sigma_C1": {
+  "U_upper_limit_of_b": 0.911345277562492,
+  "B1": 0.8181617224389367,
+  "s_c_n_weighted_centred": {
+   "value": 0.09077764854090692,
+   "interval": [
+    0.07929090375970986,
+    0.10205423207953038
+   ]
+  },
+  "mean_c_one_minus_c_n_weighted": 0.2416266496626723,
+  "sigma_C1": null,
+  "per_side": null,
+  "note": "2U/B1 >= 1, so there is no such error",
+  "error_bounds_by_animal": {
+   "dataset2": {
+    "sd_of_c_n_weighted": 0.08205415310838952,
+    "error_sd_odd_even": 0.018337978532033405,
+    "error_sd_upper_bound_authors_table": 0.016625141981687894
+   },
+   "dataset3": {
+    "sd_of_c_n_weighted": 0.07999268039442227,
+    "error_sd_odd_even": 0.022224013791061852,
+    "error_sd_upper_bound_authors_table": 0.030314006775880392
+   },
+   "dataset4": {
+    "sd_of_c_n_weighted": 0.10011142844168668,
+    "error_sd_odd_even": 0.015500714064333239,
+    "error_sd_upper_bound_authors_table": 0.027420875278202216
+   },
+   "dataset5": {
+    "sd_of_c_n_weighted": 0.08530986551267414,
+    "error_sd_odd_even": 0.0096909658619376,
+    "error_sd_upper_bound_authors_table": 0.03245774735662883
+   },
+   "dataset8": {
+    "sd_of_c_n_weighted": 0.09519945531383685,
+    "error_sd_odd_even": 0.006705228538552372,
+    "error_sd_upper_bound_authors_table": 0.03630127261477038
+   }
+  }
+ },
+ "reading": {
+  "B1": 0.8181617224389367,
+  "half_of_B1": 0.40908086121946835,
+  "C1_interval_below_half_B1": false,
+  "C2_interval_above_0": true,
+  "interval_below_0": false,
+  "animals_passing_gates": 5,
+  "reading_key": "follows_half_not_excluded",
+  "reading": "Among the newborn's connections present on both sides, the count follows the measured contact. That it follows by less than half of what counts drawn in proportion to it give is not shown.",
+  "note": "Error of tracing that all section-based measures share is not bounded by this study.",
+  "reading_key_if_the_three_animal_rule_were_ignored": "follows_half_not_excluded",
+  "reading_if_the_three_animal_rule_were_ignored": "Among the newborn's connections present on both sides, the count follows the measured contact. That it follows by less than half of what counts drawn in proportion to it give is not shown."
+ },
+ "pool": [
+  "dataset2",
+  "dataset3",
+  "dataset4",
+  "dataset5",
+  "dataset8"
+ ],
+ "passing_test_animals_from_gates_json": [
+  "dataset2",
+  "dataset3",
+  "dataset4",
+  "dataset5",
+  "dataset8"
+ ],
+ "measure": {
+  "dataset2": {
+   "voxel_nm": 5.12,
+   "section_nm": 50.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    6,
+    4,
+    10,
+    28
+   ]
+  },
+  "dataset3": {
+   "voxel_nm": 4.0,
+   "section_nm": 30.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    8,
+    5,
+    12,
+    35
+   ]
+  },
+  "dataset4": {
+   "voxel_nm": 4.0,
+   "section_nm": 30.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    8,
+    5,
+    12,
+    35
+   ]
+  },
+  "dataset5": {
+   "voxel_nm": 4.0,
+   "section_nm": 30.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    8,
+    5,
+    12,
+    35
+   ]
+  },
+  "dataset8": {
+   "voxel_nm": 8.0,
+   "section_nm": 30.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    4,
+    2,
+    6,
+    18
+   ]
+  }
+ },
+ "names": {
+  "dataset2": {
+   "from_calibration": 143,
+   "added_by_the_rule": 9
+  },
+  "dataset3": {
+   "from_calibration": 143,
+   "added_by_the_rule": 9
+  },
+  "dataset4": {
+   "from_calibration": 147,
+   "added_by_the_rule": 13
+  },
+  "dataset5": {
+   "from_calibration": 153,
+   "added_by_the_rule": 11
+  },
+  "dataset8": {
+   "from_calibration": 161,
+   "added_by_the_rule": 12
+  }
+ },
+ "seconds": 39.7,
+ "run_at": "2026-11-30 01:26:54 +0530"
+}

@@ -1,0 +1,65 @@
+{
+ "newborn": {
+  "couples": 261,
+  "homologue_couples": 9,
+  "homologue_couples_with_c_exactly_half": 4,
+  "share_one_sided_x_or_y_zero": 0.057,
+  "n_weighted_mean_c": 0.5059,
+  "unweighted_mean_c": 0.5048,
+  "sd_c": 0.0944,
+  "slope_as_test_code": 0.311,
+  "slope_centred_c": 0.313,
+  "slope_centred_c_interval": [
+   0.125,
+   0.527
+  ],
+  "slope_both_sides_present": 0.272,
+  "n_both_sides": 246,
+  "slope_both_sides_interval": [
+   0.099,
+   0.474
+  ],
+  "slope_without_homologue_couples": 0.309,
+  "couples_with_ds1_contact_both_sides": 216,
+  "corr_c_ds6_vs_c_ds1": -0.011,
+  "corr_logratio_ds6_vs_ds1": -0.021,
+  "slope_on_ds1_contact_share_reduced_form": 0.012,
+  "iv_slope_ds1_contact_as_instrument": 0.643,
+  "iv_interval": [
+   -12.392,
+   10.82
+  ]
+ },
+ "other": {
+  "couples": 181,
+  "homologue_couples": 5,
+  "homologue_couples_with_c_exactly_half": 5,
+  "share_one_sided_x_or_y_zero": 0.193,
+  "n_weighted_mean_c": 0.5065,
+  "unweighted_mean_c": 0.5076,
+  "sd_c": 0.1532,
+  "slope_as_test_code": 0.664,
+  "slope_centred_c": 0.666,
+  "slope_centred_c_interval": [
+   0.461,
+   0.843
+  ],
+  "slope_both_sides_present": 0.384,
+  "n_both_sides": 146,
+  "slope_both_sides_interval": [
+   0.195,
+   0.563
+  ],
+  "slope_without_homologue_couples": 0.663,
+  "couples_with_ds1_contact_both_sides": 89,
+  "corr_c_ds6_vs_c_ds1": -0.133,
+  "corr_logratio_ds6_vs_ds1": -0.184,
+  "slope_on_ds1_contact_share_reduced_form": 0.034,
+  "iv_slope_ds1_contact_as_instrument": -0.336,
+  "iv_interval": [
+   -10.257,
+   11.178
+  ]
+ },
+ "contact_pairs_used_by_two_couples": 23
+}

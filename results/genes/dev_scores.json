@@ -1,0 +1,113 @@
+{
+ "label": "Development look 3. Do the saved gene scores of C4 go with tightness? Development neuron types only. Exploratory.",
+ "rows": {
+  "rows": 858,
+  "rows_sealed": 2270,
+  "rows_outside_the_type_universe": 253
+ },
+ "rows_without_a_score": 63,
+ "newborn_rows": {
+  "rows": 544,
+  "pairs": 65,
+  "tightness": 0.5028474244817271,
+  "slope_gene_score": {
+   "value": 0.005971998903328953,
+   "interval": [
+    -0.14095425164059117,
+    0.16424318039022112
+   ]
+  },
+  "slope_baseline_score": {
+   "value": -0.0028586529350625384,
+   "interval": [
+    -0.14141682791703414,
+    0.1498996028247168
+   ]
+  },
+  "slope_of_what_genes_add": {
+   "value": 0.028928702704434296,
+   "interval": [
+    -0.11538369444690806,
+    0.13424904313354727
+   ]
+  },
+  "shuffled_expression_slope": {
+   "middle": -0.003073990764438332,
+   "range": [
+    -0.008814471153715716,
+    0.021007491381031345
+   ],
+   "share_of_shuffles_at_or_below_true": 0.9601990049751243
+  },
+  "shuffled_expression_slope_of_what_genes_add": {
+   "middle": -0.004709893334175387,
+   "range": [
+    -0.08834329937575423,
+    0.09735230827976242
+   ],
+   "share_of_shuffles_at_or_below_true": 0.8109452736318408
+  },
+  "gap_low_score_minus_high_score": {
+   "gene_score": -0.052281769369723785,
+   "interval": [
+    -0.3919866185652052,
+    0.30367605486742943
+   ],
+   "baseline_score": -0.057609651511267124,
+   "what_genes_add": -0.06425970004867676
+  }
+ },
+ "all_rows": {
+  "rows": 795,
+  "pairs": 133,
+  "tightness": 0.532558162800747,
+  "slope_gene_score": {
+   "value": 0.010633726409017,
+   "interval": [
+    -0.11530558196658933,
+    0.15413829776706672
+   ]
+  },
+  "slope_baseline_score": {
+   "value": 0.009789360051403307,
+   "interval": [
+    -0.09613922908618767,
+    0.1540158589609161
+   ]
+  },
+  "slope_of_what_genes_add": {
+   "value": 0.006939614459143701,
+   "interval": [
+    -0.12239540695186624,
+    0.11062872290566755
+   ]
+  },
+  "shuffled_expression_slope": {
+   "middle": 0.009498706702566872,
+   "range": [
+    0.0050934520414993864,
+    0.0371346742489548
+   ],
+   "share_of_shuffles_at_or_below_true": 0.7611940298507462
+  },
+  "shuffled_expression_slope_of_what_genes_add": {
+   "middle": -0.01190382471351451,
+   "range": [
+    -0.08591081638875035,
+    0.10817428978625704
+   ],
+   "share_of_shuffles_at_or_below_true": 0.6517412935323383
+  },
+  "gap_low_score_minus_high_score": {
+   "gene_score": 0.0035505633569551387,
+   "interval": [
+    -0.3153859237677574,
+    0.26567445958792507
+   ],
+   "baseline_score": -0.00965799307426407,
+   "what_genes_add": -0.006670302905154024
+  }
+ },
+ "seconds": 6.0,
+ "run_at": "2026-11-29 23:36:47 +0530"
+}

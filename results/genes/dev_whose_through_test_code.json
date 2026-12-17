@@ -1,0 +1,485 @@
+{
+ "label": "The analysis of Amendment 4 on the development types. Exploratory.",
+ "rows": {
+  "rows": 858,
+  "rows_sealed": 2270,
+  "rows_outside_the_type_universe": 253
+ },
+ "receiving": {
+  "rows": 858,
+  "pairs": 142,
+  "pairs_with_another_pair_of_the_same_type": 138,
+  "types": 31,
+  "tightness_of_these_rows": 0.504709560551066,
+  "strata": 24,
+  "gap": 0.21863448229256904,
+  "shuffled": {
+   "middle": -0.02898270888885221,
+   "range": [
+    -0.21484546468567284,
+    0.20440426561091918
+   ],
+   "share_of_shuffles_at_or_above_seen": 0.015996800639872025
+  },
+  "interval": [
+   -0.2728557802102658,
+   0.3303870207511776
+  ],
+  "across_animals": {
+   "pairs_in_both_sets": 93,
+   "gap": 0.10656357642554268,
+   "shuffled": {
+    "middle": -0.028710601145946577,
+    "range": [
+     -0.2269365103573535,
+     0.1505281564839552
+    ],
+    "share_of_shuffles_at_or_above_seen": 0.07858428314337132
+   }
+  },
+  "shuffled_inside_cell_classes_only": {
+   "middle": -0.003027522445232911,
+   "range": [
+    -0.18913291370391186,
+    0.2272396143556473
+   ],
+   "share_of_shuffles_at_or_above_seen": 0.033393321335732855
+  },
+  "shared_lean_inside_one_animal": {
+   "value": -0.006476160062860724,
+   "interval": [
+    -0.043894867627937546,
+    0.03264841629960662
+   ],
+   "types": 26
+  },
+  "newborn_pairs_only": {
+   "pairs": 67,
+   "gap": 0.2224443864789712
+  },
+  "by_type": [
+   {
+    "type": "ADE",
+    "cell_class": "modulatory",
+    "pairs": 3,
+    "tightness": 1.0531446958722577
+   },
+   {
+    "type": "AFD",
+    "cell_class": "sensory",
+    "pairs": 4,
+    "tightness": 0.4331061220736177
+   },
+   {
+    "type": "AIA",
+    "cell_class": "inter",
+    "pairs": 7,
+    "tightness": 0.47836897985695226
+   },
+   {
+    "type": "AIB",
+    "cell_class": "inter",
+    "pairs": 8,
+    "tightness": 0.5279278492380562
+   },
+   {
+    "type": "AIN",
+    "cell_class": "inter",
+    "pairs": 3,
+    "tightness": 1.2886792974894252
+   },
+   {
+    "type": "AIZ",
+    "cell_class": "inter",
+    "pairs": 6,
+    "tightness": 0.7627049601879236
+   },
+   {
+    "type": "ALM",
+    "cell_class": "sensory",
+    "pairs": 2,
+    "tightness": 1.8566454591776993
+   },
+   {
+    "type": "ASEL",
+    "cell_class": "sensory",
+    "pairs": 5,
+    "tightness": 1.148225324383529
+   },
+   {
+    "type": "ASER",
+    "cell_class": "sensory",
+    "pairs": 1,
+    "tightness": 0.001198327469615748
+   },
+   {
+    "type": "ASI",
+    "cell_class": "sensory",
+    "pairs": 1,
+    "tightness": 2.1003372681281616
+   },
+   {
+    "type": "ASJ",
+    "cell_class": "sensory",
+    "pairs": 1,
+    "tightness": 0.730143447942964
+   },
+   {
+    "type": "AUA",
+    "cell_class": "sensory",
+    "pairs": 5,
+    "tightness": 0.658182253793689
+   },
+   {
+    "type": "AVD",
+    "cell_class": "inter",
+    "pairs": 5,
+    "tightness": 0.7587689431338764
+   },
+   {
+    "type": "AVJ",
+    "cell_class": "inter",
+    "pairs": 4,
+    "tightness": 0.9455876114142289
+   },
+   {
+    "type": "AWA",
+    "cell_class": "sensory",
+    "pairs": 5,
+    "tightness": 0.9976483632611193
+   },
+   {
+    "type": "AWB",
+    "cell_class": "sensory",
+    "pairs": 2,
+    "tightness": 0.8143369996177008
+   },
+   {
+    "type": "BDU",
+    "cell_class": "inter",
+    "pairs": 2,
+    "tightness": 0.6880090056928638
+   },
+   {
+    "type": "CEP",
+    "cell_class": "modulatory",
+    "pairs": 7,
+    "tightness": 0.7585777592212039
+   },
+   {
+    "type": "OLQ",
+    "cell_class": "sensory",
+    "pairs": 2,
+    "tightness": 0.3332793189696413
+   },
+   {
+    "type": "PVQ",
+    "cell_class": "modulatory",
+    "pairs": 2,
+    "tightness": 0.3687129527986028
+   },
+   {
+    "type": "RIA",
+    "cell_class": "inter",
+    "pairs": 11,
+    "tightness": 0.24302604455509436
+   },
+   {
+    "type": "RIB",
+    "cell_class": "inter",
+    "pairs": 4,
+    "tightness": 0.6580416610041563
+   },
+   {
+    "type": "RIF",
+    "cell_class": "inter",
+    "pairs": 5,
+    "tightness": 0.6409342412722098
+   },
+   {
+    "type": "RIV",
+    "cell_class": "motor",
+    "pairs": 2,
+    "tightness": 1.0179479939153622
+   },
+   {
+    "type": "RMD_DV",
+    "cell_class": "motor",
+    "pairs": 9,
+    "tightness": 0.3908699784689927
+   },
+   {
+    "type": "RMD_LR",
+    "cell_class": "motor",
+    "pairs": 8,
+    "tightness": 0.4236631259067412
+   },
+   {
+    "type": "RMG",
+    "cell_class": "modulatory",
+    "pairs": 3,
+    "tightness": 0.9829169904269689
+   },
+   {
+    "type": "SAA",
+    "cell_class": "sensory",
+    "pairs": 6,
+    "tightness": 0.2931852281276851
+   },
+   {
+    "type": "SMB",
+    "cell_class": "motor",
+    "pairs": 9,
+    "tightness": 0.5387256684613169
+   },
+   {
+    "type": "SMD",
+    "cell_class": "motor",
+    "pairs": 9,
+    "tightness": 0.7081285924576299
+   },
+   {
+    "type": "URB",
+    "cell_class": "sensory",
+    "pairs": 1,
+    "tightness": 0.5252331561479948
+   }
+  ]
+ },
+ "sending": {
+  "rows": 858,
+  "pairs": 142,
+  "pairs_with_another_pair_of_the_same_type": 140,
+  "types": 29,
+  "tightness_of_these_rows": 0.504709560551066,
+  "strata": 23,
+  "gap": -0.11283124689135943,
+  "shuffled": {
+   "middle": -0.055404789254504566,
+   "range": [
+    -0.21314781922817364,
+    0.17911607064526033
+   ],
+   "share_of_shuffles_at_or_above_seen": 0.7172565486902619
+  },
+  "interval": [
+   -0.29525412719119376,
+   0.14245340802077963
+  ],
+  "across_animals": {
+   "pairs_in_both_sets": 93,
+   "gap": -0.08197865578449859,
+   "shuffled": {
+    "middle": -0.025041537660126817,
+    "range": [
+     -0.16882902729897825,
+     0.19046926463568212
+    ],
+    "share_of_shuffles_at_or_above_seen": 0.7300539892021596
+   }
+  },
+  "shuffled_inside_cell_classes_only": {
+   "middle": -0.04323110559770413,
+   "range": [
+    -0.21297758107440673,
+    0.19169707217179352
+   ],
+   "share_of_shuffles_at_or_above_seen": 0.7416516696660668
+  },
+  "shared_lean_inside_one_animal": {
+   "value": 0.03943515002665991,
+   "interval": [
+    -0.041161624686138445,
+    0.11189590287246408
+   ],
+   "types": 27
+  },
+  "newborn_pairs_only": {
+   "pairs": 67,
+   "gap": -0.17649045814720943
+  },
+  "by_type": [
+   {
+    "type": "ADE",
+    "cell_class": "modulatory",
+    "pairs": 9,
+    "tightness": 0.9219334756835005
+   },
+   {
+    "type": "AFD",
+    "cell_class": "sensory",
+    "pairs": 1,
+    "tightness": 0.001198327469615748
+   },
+   {
+    "type": "AIA",
+    "cell_class": "inter",
+    "pairs": 4,
+    "tightness": 0.305267568385081
+   },
+   {
+    "type": "AIB",
+    "cell_class": "inter",
+    "pairs": 6,
+    "tightness": 0.45433941423362806
+   },
+   {
+    "type": "AIN",
+    "cell_class": "inter",
+    "pairs": 7,
+    "tightness": 0.5186404105215355
+   },
+   {
+    "type": "AIZ",
+    "cell_class": "inter",
+    "pairs": 8,
+    "tightness": 0.4844197007831546
+   },
+   {
+    "type": "ALM",
+    "cell_class": "sensory",
+    "pairs": 5,
+    "tightness": 0.5922821473232173
+   },
+   {
+    "type": "ASEL",
+    "cell_class": "sensory",
+    "pairs": 6,
+    "tightness": 0.6466185996159409
+   },
+   {
+    "type": "ASI",
+    "cell_class": "sensory",
+    "pairs": 5,
+    "tightness": 0.9607239021706386
+   },
+   {
+    "type": "ASJ",
+    "cell_class": "sensory",
+    "pairs": 2,
+    "tightness": 0.33720696885326434
+   },
+   {
+    "type": "AUA",
+    "cell_class": "sensory",
+    "pairs": 4,
+    "tightness": 0.4519860416956571
+   },
+   {
+    "type": "AVJ",
+    "cell_class": "inter",
+    "pairs": 1,
+    "tightness": 0.001927787517073967
+   },
+   {
+    "type": "AWA",
+    "cell_class": "sensory",
+    "pairs": 8,
+    "tightness": 0.8698755678858129
+   },
+   {
+    "type": "AWB",
+    "cell_class": "sensory",
+    "pairs": 7,
+    "tightness": 0.4570833096175808
+   },
+   {
+    "type": "BDU",
+    "cell_class": "inter",
+    "pairs": 5,
+    "tightness": 1.4721950325500892
+   },
+   {
+    "type": "CEP",
+    "cell_class": "modulatory",
+    "pairs": 6,
+    "tightness": 0.5625390615278979
+   },
+   {
+    "type": "OLQ",
+    "cell_class": "sensory",
+    "pairs": 2,
+    "tightness": 0.20235607294702807
+   },
+   {
+    "type": "PVQ",
+    "cell_class": "modulatory",
+    "pairs": 5,
+    "tightness": 0.27058894599331124
+   },
+   {
+    "type": "RIA",
+    "cell_class": "inter",
+    "pairs": 7,
+    "tightness": 0.5195744055834961
+   },
+   {
+    "type": "RIB",
+    "cell_class": "inter",
+    "pairs": 7,
+    "tightness": 0.6678930100462114
+   },
+   {
+    "type": "RIF",
+    "cell_class": "inter",
+    "pairs": 4,
+    "tightness": 0.9111484849536471
+   },
+   {
+    "type": "RIV",
+    "cell_class": "motor",
+    "pairs": 5,
+    "tightness": 0.592473168069086
+   },
+   {
+    "type": "RMD_DV",
+    "cell_class": "motor",
+    "pairs": 2,
+    "tightness": 0.33768017701811376
+   },
+   {
+    "type": "RMD_LR",
+    "cell_class": "motor",
+    "pairs": 5,
+    "tightness": 0.3200047167030667
+   },
+   {
+    "type": "RMG",
+    "cell_class": "modulatory",
+    "pairs": 6,
+    "tightness": 0.34038345590525865
+   },
+   {
+    "type": "SAA",
+    "cell_class": "sensory",
+    "pairs": 2,
+    "tightness": 0.6317494508839504
+   },
+   {
+    "type": "SMB",
+    "cell_class": "motor",
+    "pairs": 3,
+    "tightness": 0.24512249244303186
+   },
+   {
+    "type": "SMD",
+    "cell_class": "motor",
+    "pairs": 4,
+    "tightness": 0.3493817139338444
+   },
+   {
+    "type": "URB",
+    "cell_class": "sensory",
+    "pairs": 6,
+    "tightness": 0.7629721483905354
+   }
+  ]
+ },
+ "reading_if_this_were_the_test": {
+  "W1_shared_among_inputs_of_a_receiving_type": false,
+  "W2_carries_over_between_animals": false,
+  "inputs_of_one_cell_lean_the_same_way_inside_an_animal": false,
+  "reading": "the hint is not confirmed"
+ },
+ "seconds": 10.7
+}

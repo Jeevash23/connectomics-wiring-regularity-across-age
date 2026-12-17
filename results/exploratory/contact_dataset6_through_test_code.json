@@ -1,0 +1,801 @@
+{
+ "label": "One animal: dataset6",
+ "dry_run": null,
+ "animals": [
+  "dataset6"
+ ],
+ "couples": {
+  "dataset6": {
+   "couples_with_two_or_more_synapses_and_no_shared_cell": 450,
+   "touching_on_both_sides": 442,
+   "no_recorded_contact_on_a_side": 8,
+   "a_cell_missing_from_the_contact_table": 0
+  }
+ },
+ "pooled": {
+  "newborn_connections": {
+   "n_couples": 261,
+   "n_classes": 52,
+   "synapses": 2393,
+   "mean_total": 9.168582375478927,
+   "slope_b": 0.3107736888501084,
+   "slope_interval": [
+    0.11135143517886965,
+    0.5161144807593333
+   ],
+   "dispersion_equal_split": 0.4274055799136731,
+   "dispersion_equal_interval": [
+    0.3667624632213856,
+    0.5044918123409927
+   ],
+   "dispersion_contact_split": 0.5357575449308731,
+   "dispersion_contact_interval": [
+    0.43441709473657464,
+    0.6598279784077947
+   ],
+   "contact_minus_equal": 0.10835196501720001,
+   "contact_minus_equal_interval": [
+    0.025617312873341888,
+    0.20068560057970042
+   ],
+   "sd_of_contact_share": 0.09425565682933573,
+   "median_fold_difference_of_contact": 1.1845303371458922
+  },
+  "other_connections": {
+   "n_couples": 181,
+   "n_classes": 51,
+   "synapses": 715,
+   "mean_total": 3.9502762430939224,
+   "slope_b": 0.6642427392643426,
+   "slope_interval": [
+    0.4545859528651297,
+    0.8465662245544087
+   ],
+   "dispersion_equal_split": 0.7242593847507184,
+   "dispersion_equal_interval": [
+    0.5882080916890442,
+    0.8777355681028266
+   ],
+   "dispersion_contact_split": 0.7302857563513659,
+   "dispersion_contact_interval": [
+    0.600491881056826,
+    0.8823463568690865
+   ],
+   "contact_minus_equal": 0.006026371600647562,
+   "contact_minus_equal_interval": [
+    -0.13600662273211328,
+    0.15070458669712705
+   ],
+   "sd_of_contact_share": 0.1527710028282746,
+   "median_fold_difference_of_contact": 1.4074415084003598
+  },
+  "matched": {
+   "pairs": 119,
+   "classes": 47,
+   "slope_newborn": 0.3317805357306864,
+   "slope_other": 0.6475774205600323,
+   "difference_other_minus_newborn": 0.3157968848293459,
+   "interval": [
+    -0.005685646478336817,
+    0.7290368588552937
+   ],
+   "interval_resampling_pairs": [
+    -0.016193181042194655,
+    0.7458620130968303
+   ],
+   "matched_means": {
+    "newborn": {
+     "total": 4.764705882352941,
+     "contact_area": 2798175.411764706,
+     "larger_side_share": 0.5910902657809383,
+     "sd_of_contact_share": 0.12263652609909247,
+     "dispersion_equal_split": 0.5450258151447622
+    },
+    "other": {
+     "total": 4.638655462184874,
+     "contact_area": 2792893.6386554623,
+     "larger_side_share": 0.5938765126416359,
+     "sd_of_contact_share": 0.12525369551808982,
+     "dispersion_equal_split": 0.7521204620226208
+    }
+   }
+  },
+  "matched_difference_over_200_other_orders": {
+   "middle": 0.3439786456592228,
+   "range": [
+    0.25458355129466637,
+    0.44530851522802606
+   ]
+  }
+ },
+ "reading": {
+  "control_passes": true,
+  "K1_newborn_slope_below_one_half": false,
+  "K2_matched_others_follow_contact_more": false,
+  "reading": "the lead is not supported"
+ },
+ "pooled_bands": {
+  "by_total": {
+   "2 to 4": {
+    "newborn": {
+     "n_couples": 77,
+     "n_classes": 34,
+     "synapses": 230,
+     "mean_total": 2.987012987012987,
+     "slope_b": 0.35730635279917317,
+     "slope_interval": [
+      -0.23856314808080759,
+      0.7549686885795072
+     ],
+     "dispersion_equal_split": 0.6013493253373313,
+     "dispersion_equal_interval": [
+      0.4391099288846654,
+      0.7664770004024939
+     ],
+     "dispersion_contact_split": 0.6817199666613376,
+     "dispersion_contact_interval": [
+      0.4765492623143079,
+      0.9265244427733629
+     ],
+     "contact_minus_equal": 0.08037064132400629,
+     "contact_minus_equal_interval": [
+      -0.062056277424089513,
+      0.24638195048529613
+     ],
+     "sd_of_contact_share": 0.1239364537329585,
+     "median_fold_difference_of_contact": 1.3405807993197103
+    },
+    "other": {
+     "n_couples": 127,
+     "n_classes": 45,
+     "synapses": 332,
+     "mean_total": 2.6141732283464565,
+     "slope_b": 0.7741323977644787,
+     "slope_interval": [
+      0.5382609252493377,
+      0.9786862900887846
+     ],
+     "dispersion_equal_split": 0.8052873514965787,
+     "dispersion_equal_interval": [
+      0.6336279343448529,
+      0.9781368211297983
+     ],
+     "dispersion_contact_split": 0.7394116183062458,
+     "dispersion_contact_interval": [
+      0.5702915184465538,
+      0.9273755557267744
+     ],
+     "contact_minus_equal": -0.06587573319033291,
+     "contact_minus_equal_interval": [
+      -0.19443043878417052,
+      0.07433903699271359
+     ],
+     "sd_of_contact_share": 0.16614084791159672,
+     "median_fold_difference_of_contact": 1.4426020882209472
+    }
+   },
+   "5 to 8": {
+    "newborn": {
+     "n_couples": 81,
+     "n_classes": 38,
+     "synapses": 510,
+     "mean_total": 6.296296296296297,
+     "slope_b": 0.362849169411347,
+     "slope_interval": [
+      0.043928180625315186,
+      0.7441625463532292
+     ],
+     "dispersion_equal_split": 0.4391076115485565,
+     "dispersion_equal_interval": [
+      0.3364057115464838,
+      0.576458198261497
+     ],
+     "dispersion_contact_split": 0.5097390088479239,
+     "dispersion_contact_interval": [
+      0.3374915338785273,
+      0.7332016707167107
+     ],
+     "contact_minus_equal": 0.0706313972993674,
+     "contact_minus_equal_interval": [
+      -0.07796965157386318,
+      0.2362075400557553
+     ],
+     "sd_of_contact_share": 0.09375927284632703,
+     "median_fold_difference_of_contact": 1.2121911844932587
+    },
+    "other": {
+     "n_couples": 40,
+     "n_classes": 26,
+     "synapses": 238,
+     "mean_total": 5.95,
+     "slope_b": 0.4376010013360265,
+     "slope_interval": [
+      -0.02786864989793019,
+      0.9951595478338681
+     ],
+     "dispersion_equal_split": 0.6671279717319863,
+     "dispersion_equal_interval": [
+      0.40648079453857805,
+      0.9276904536209539
+     ],
+     "dispersion_contact_split": 0.7327181045855882,
+     "dispersion_contact_interval": [
+      0.4730701089817928,
+      1.0840059166522749
+     ],
+     "contact_minus_equal": 0.06559013285360182,
+     "contact_minus_equal_interval": [
+      -0.17512032219710538,
+      0.35565551950322927
+     ],
+     "sd_of_contact_share": 0.10967450839943815,
+     "median_fold_difference_of_contact": 1.3725700631453224
+    }
+   },
+   "9 or more": {
+    "newborn": {
+     "n_couples": 103,
+     "n_classes": 41,
+     "synapses": 1653,
+     "mean_total": 16.04854368932039,
+     "slope_b": 0.24454273994910755,
+     "slope_interval": [
+      0.06622486218818402,
+      0.44857880522533483
+     ],
+     "dispersion_equal_split": 0.39939337597507657,
+     "dispersion_equal_interval": [
+      0.32152620739246535,
+      0.5098028780370354
+     ],
+     "dispersion_contact_split": 0.5241909783610403,
+     "dispersion_contact_interval": [
+      0.406580046643143,
+      0.6867884032338698
+     ],
+     "contact_minus_equal": 0.12479760238596377,
+     "contact_minus_equal_interval": [
+      0.02991329077704264,
+      0.24205585479268774
+     ],
+     "sd_of_contact_share": 0.06415172561235445,
+     "median_fold_difference_of_contact": 1.1486743019439476
+    },
+    "other": {
+     "n_couples": 14,
+     "verdict": "too few couples"
+    }
+   }
+  },
+  "by_larger_side_share_of_contact": {
+   "below 0.55": {
+    "newborn": {
+     "n_couples": 141,
+     "n_classes": 44,
+     "synapses": 1505,
+     "mean_total": 10.673758865248226,
+     "slope_b": 0.4234974140473886,
+     "slope_interval": [
+      -0.06500698836313255,
+      0.8464587111554264
+     ],
+     "dispersion_equal_split": 0.4194409075599879,
+     "dispersion_equal_interval": [
+      0.3425571852756697,
+      0.5337972768326826
+     ],
+     "dispersion_contact_split": 0.42853606886115886,
+     "dispersion_contact_interval": [
+      0.33499121578224145,
+      0.5661178482036746
+     ],
+     "contact_minus_equal": 0.00909516130117094,
+     "contact_minus_equal_interval": [
+      -0.033665399575311374,
+      0.06161220261308658
+     ],
+     "sd_of_contact_share": 0.02753501637731316,
+     "median_fold_difference_of_contact": 1.102351461790167
+    },
+    "other": {
+     "n_couples": 58,
+     "n_classes": 35,
+     "synapses": 230,
+     "mean_total": 3.9655172413793105,
+     "slope_b": 0.6333740283611663,
+     "slope_interval": [
+      -0.9831902195101831,
+      2.505449477382252
+     ],
+     "dispersion_equal_split": 0.5977403593621469,
+     "dispersion_equal_interval": [
+      0.37291711817831086,
+      0.8691003914330611
+     ],
+     "dispersion_contact_split": 0.669831069344173,
+     "dispersion_contact_interval": [
+      0.45653915083914975,
+      0.9245709171242805
+     ],
+     "contact_minus_equal": 0.07209070998202616,
+     "contact_minus_equal_interval": [
+      0.005519012177157981,
+      0.13272115090058156
+     ],
+     "sd_of_contact_share": 0.02618814250775215,
+     "median_fold_difference_of_contact": 1.1002578978094775
+    }
+   },
+   "0.55 to 0.65": {
+    "newborn": {
+     "n_couples": 97,
+     "n_classes": 44,
+     "synapses": 772,
+     "mean_total": 7.958762886597938,
+     "slope_b": 0.15104001870542896,
+     "slope_interval": [
+      -0.09221059914662634,
+      0.4324775748648203
+     ],
+     "dispersion_equal_split": 0.41000558547692517,
+     "dispersion_equal_interval": [
+      0.3164949591904937,
+      0.5234128165194306
+     ],
+     "dispersion_contact_split": 0.6903838454963616,
+     "dispersion_contact_interval": [
+      0.4920083368844951,
+      0.8849018843211761
+     ],
+     "contact_minus_equal": 0.2803782600194364,
+     "contact_minus_equal_interval": [
+      0.07925608353412703,
+      0.46915888362903857
+     ],
+     "sd_of_contact_share": 0.08818631567368812,
+     "median_fold_difference_of_contact": 1.3791935977932768
+    },
+    "other": {
+     "n_couples": 79,
+     "n_classes": 39,
+     "synapses": 332,
+     "mean_total": 4.2025316455696204,
+     "slope_b": 0.9086242561722102,
+     "slope_interval": [
+      0.4576542917589278,
+      1.336872974037074
+     ],
+     "dispersion_equal_split": 0.7588342989703032,
+     "dispersion_equal_interval": [
+      0.5682472833363573,
+      0.9278798905240866
+     ],
+     "dispersion_contact_split": 0.6576211311860625,
+     "dispersion_contact_interval": [
+      0.5001451591644841,
+      0.8613093703648415
+     ],
+     "contact_minus_equal": -0.10121316778424072,
+     "contact_minus_equal_interval": [
+      -0.2781815590731264,
+      0.09354789551112475
+     ],
+     "sd_of_contact_share": 0.09841725417826949,
+     "median_fold_difference_of_contact": 1.4571576847074688
+    }
+   },
+   "above 0.65": {
+    "newborn": {
+     "n_couples": 23,
+     "n_classes": 18,
+     "synapses": 116,
+     "mean_total": 5.043478260869565,
+     "slope_b": 0.4488414097475115,
+     "slope_interval": [
+      0.14288166328964266,
+      0.7151727694965596
+     ],
+     "dispersion_equal_split": 0.6431419908525616,
+     "dispersion_equal_interval": [
+      0.35555950056902696,
+      1.1127732776208434
+     ],
+     "dispersion_contact_split": 1.0321729005547124,
+     "dispersion_contact_interval": [
+      0.6091664902493266,
+      1.8073806889442416
+     ],
+     "contact_minus_equal": 0.3890309097021508,
+     "contact_minus_equal_interval": [
+      -0.25050024913760516,
+      1.1635290804899978
+     ],
+     "sd_of_contact_share": 0.24556781264518932,
+     "median_fold_difference_of_contact": 2.5226365112906373
+    },
+    "other": {
+     "n_couples": 44,
+     "n_classes": 27,
+     "synapses": 153,
+     "mean_total": 3.477272727272727,
+     "slope_b": 0.6078162882885577,
+     "slope_interval": [
+      0.3684020886509391,
+      0.7931066934721733
+     ],
+     "dispersion_equal_split": 0.7985103495155617,
+     "dispersion_equal_interval": [
+      0.47079986557440145,
+      1.0969902244727048
+     ],
+     "dispersion_contact_split": 1.064929835765549,
+     "dispersion_contact_interval": [
+      0.7218091000296805,
+      1.4227070501292023
+     ],
+     "contact_minus_equal": 0.26641948624998735,
+     "contact_minus_equal_interval": [
+      -0.20737229541133698,
+      0.7241431618422809
+     ],
+     "sd_of_contact_share": 0.27717149520860485,
+     "median_fold_difference_of_contact": 3.04077748225115
+    }
+   }
+  },
+  "by_third_of_contact_area_small_to_large": [
+   {
+    "newborn": {
+     "n_couples": 62,
+     "n_classes": 32,
+     "synapses": 312,
+     "mean_total": 5.032258064516129,
+     "slope_b": 0.4139766438906682,
+     "slope_interval": [
+      0.09389988882474229,
+      0.6790055710915613
+     ],
+     "dispersion_equal_split": 0.4160708550952453,
+     "dispersion_equal_interval": [
+      0.285699745507859,
+      0.5633286873365726
+     ],
+     "dispersion_contact_split": 0.6130622299772975,
+     "dispersion_contact_interval": [
+      0.3611004806760868,
+      0.9277667085614951
+     ],
+     "contact_minus_equal": 0.19699137488205226,
+     "contact_minus_equal_interval": [
+      -0.08689551545281135,
+      0.5061838508980301
+     ],
+     "sd_of_contact_share": 0.15612944618791702,
+     "median_fold_difference_of_contact": 1.4155511955051872
+    },
+    "other": {
+     "n_couples": 86,
+     "n_classes": 35,
+     "synapses": 260,
+     "mean_total": 3.0232558139534884,
+     "slope_b": 0.6446258395084057,
+     "slope_interval": [
+      0.44328980592788614,
+      0.8348611768130488
+     ],
+     "dispersion_equal_split": 0.7366077338482536,
+     "dispersion_equal_interval": [
+      0.563345853801905,
+      0.9034381677556502
+     ],
+     "dispersion_contact_split": 0.7353944985974097,
+     "dispersion_contact_interval": [
+      0.5405594600745839,
+      0.9875430315156073
+     ],
+     "contact_minus_equal": -0.001213235250843936,
+     "contact_minus_equal_interval": [
+      -0.1694545970625444,
+      0.2120010403065948
+     ],
+     "sd_of_contact_share": 0.19252150971820872,
+     "median_fold_difference_of_contact": 1.6085084835223082
+    }
+   },
+   {
+    "newborn": {
+     "n_couples": 79,
+     "n_classes": 36,
+     "synapses": 571,
+     "mean_total": 7.227848101265823,
+     "slope_b": 0.06215532920907402,
+     "slope_interval": [
+      -0.24267737423889876,
+      0.4021915325410832
+     ],
+     "dispersion_equal_split": 0.4072619532553834,
+     "dispersion_equal_interval": [
+      0.3067579361430007,
+      0.514921415517842
+     ],
+     "dispersion_contact_split": 0.6493164983173467,
+     "dispersion_contact_interval": [
+      0.44047871782623016,
+      0.8799238293833664
+     ],
+     "contact_minus_equal": 0.24205454506196333,
+     "contact_minus_equal_interval": [
+      0.059401485739149426,
+      0.45069468077324876
+     ],
+     "sd_of_contact_share": 0.08227883659702828,
+     "median_fold_difference_of_contact": 1.1890301478506589
+    },
+    "other": {
+     "n_couples": 68,
+     "n_classes": 39,
+     "synapses": 327,
+     "mean_total": 4.8088235294117645,
+     "slope_b": 0.8352122615695049,
+     "slope_interval": [
+      0.45097969477114497,
+      1.2331773557224674
+     ],
+     "dispersion_equal_split": 0.7963549871806751,
+     "dispersion_equal_interval": [
+      0.5718889710660872,
+      1.081131211401661
+     ],
+     "dispersion_contact_split": 0.7131139601573494,
+     "dispersion_contact_interval": [
+      0.5431681138818701,
+      0.9222931254917652
+     ],
+     "contact_minus_equal": -0.0832410270233257,
+     "contact_minus_equal_interval": [
+      -0.29120239790543695,
+      0.10293429630135568
+     ],
+     "sd_of_contact_share": 0.11335375967913665,
+     "median_fold_difference_of_contact": 1.3528154424344008
+    }
+   },
+   {
+    "newborn": {
+     "n_couples": 120,
+     "n_classes": 48,
+     "synapses": 1510,
+     "mean_total": 12.583333333333334,
+     "slope_b": 0.36570135595207803,
+     "slope_interval": [
+      -0.019244297211828656,
+      0.7536748528351924
+     ],
+     "dispersion_equal_split": 0.4282878494487619,
+     "dispersion_equal_interval": [
+      0.3403011143599737,
+      0.5635499455751148
+     ],
+     "dispersion_contact_split": 0.4788584775326,
+     "dispersion_contact_interval": [
+      0.35648128462947953,
+      0.6551930717010482
+     ],
+     "contact_minus_equal": 0.05057062808383811,
+     "contact_minus_equal_interval": [
+      -0.04233527647499859,
+      0.1644845564677136
+     ],
+     "sd_of_contact_share": 0.047244831434015554,
+     "median_fold_difference_of_contact": 1.1450089210319374
+    },
+    "other": {
+     "n_couples": 27,
+     "n_classes": 18,
+     "synapses": 128,
+     "mean_total": 4.7407407407407405,
+     "slope_b": -0.14749352246106498,
+     "slope_interval": [
+      -1.1383875054469952,
+      0.696578584204458
+     ],
+     "dispersion_equal_split": 0.5,
+     "dispersion_equal_interval": [
+      0.26732673267326734,
+      0.8519265232974906
+     ],
+     "dispersion_contact_split": 0.7641970026149143,
+     "dispersion_contact_interval": [
+      0.38758707451641283,
+      1.3881456041794857
+     ],
+     "contact_minus_equal": 0.2641970026149143,
+     "contact_minus_equal_interval": [
+      -0.0004175602363478745,
+      0.6938006570779376
+     ],
+     "sd_of_contact_share": 0.06726279768295225,
+     "median_fold_difference_of_contact": 1.1378181922700477
+    }
+   }
+  ],
+  "by_third_of_synapse_density_low_to_high": [
+   {
+    "newborn": {
+     "n_couples": 82,
+     "n_classes": 38,
+     "synapses": 445,
+     "mean_total": 5.426829268292683,
+     "slope_b": 0.0026854352759657944,
+     "slope_interval": [
+      -0.700397674757802,
+      0.8298322747055918
+     ],
+     "dispersion_equal_split": 0.5190128664378046,
+     "dispersion_equal_interval": [
+      0.3597301152317606,
+      0.6958424945243631
+     ],
+     "dispersion_contact_split": 0.5507483445895328,
+     "dispersion_contact_interval": [
+      0.359499113236311,
+      0.8174846697636107
+     ],
+     "contact_minus_equal": 0.03173547815172817,
+     "contact_minus_equal_interval": [
+      -0.0772344254784497,
+      0.16653452622755044
+     ],
+     "sd_of_contact_share": 0.06431269123652296,
+     "median_fold_difference_of_contact": 1.1522475193747461
+    },
+    "other": {
+     "n_couples": 66,
+     "n_classes": 36,
+     "synapses": 196,
+     "mean_total": 2.9696969696969697,
+     "slope_b": 0.4060324681394659,
+     "slope_interval": [
+      -0.1839400524274715,
+      1.0890438039329071
+     ],
+     "dispersion_equal_split": 0.7769532055246342,
+     "dispersion_equal_interval": [
+      0.5923920772478943,
+      0.9981938137537055
+     ],
+     "dispersion_contact_split": 0.8552476947958156,
+     "dispersion_contact_interval": [
+      0.5899221405191275,
+      1.1609296191028549
+     ],
+     "contact_minus_equal": 0.07829448927118143,
+     "contact_minus_equal_interval": [
+      -0.11859222010475541,
+      0.3179561621212288
+     ],
+     "sd_of_contact_share": 0.09564310724497756,
+     "median_fold_difference_of_contact": 1.2109817677908943
+    }
+   },
+   {
+    "newborn": {
+     "n_couples": 85,
+     "n_classes": 41,
+     "synapses": 791,
+     "mean_total": 9.305882352941177,
+     "slope_b": 0.41945201504378815,
+     "slope_interval": [
+      0.050193394280191,
+      0.7355509917627395
+     ],
+     "dispersion_equal_split": 0.43809520897463367,
+     "dispersion_equal_interval": [
+      0.33089472727491664,
+      0.564249236742302
+     ],
+     "dispersion_contact_split": 0.5159133724730369,
+     "dispersion_contact_interval": [
+      0.36236563947589023,
+      0.7071127445128492
+     ],
+     "contact_minus_equal": 0.07781816349840326,
+     "contact_minus_equal_interval": [
+      -0.03874543682464876,
+      0.20253639705663684
+     ],
+     "sd_of_contact_share": 0.08372681466239398,
+     "median_fold_difference_of_contact": 1.171355622436173
+    },
+    "other": {
+     "n_couples": 62,
+     "n_classes": 38,
+     "synapses": 287,
+     "mean_total": 4.629032258064516,
+     "slope_b": 0.7654971109122706,
+     "slope_interval": [
+      0.43221196339927936,
+      1.0480204425704114
+     ],
+     "dispersion_equal_split": 0.6256245230612172,
+     "dispersion_equal_interval": [
+      0.3849871559791941,
+      0.8743019594677476
+     ],
+     "dispersion_contact_split": 0.6385489160798177,
+     "dispersion_contact_interval": [
+      0.435155048196975,
+      0.8748505895371528
+     ],
+     "contact_minus_equal": 0.012924393018600489,
+     "contact_minus_equal_interval": [
+      -0.2199525799264087,
+      0.248961189376878
+     ],
+     "sd_of_contact_share": 0.1745554738713533,
+     "median_fold_difference_of_contact": 1.487299235080841
+    }
+   },
+   {
+    "newborn": {
+     "n_couples": 94,
+     "n_classes": 38,
+     "synapses": 1157,
+     "mean_total": 12.308510638297872,
+     "slope_b": 0.3211701171112865,
+     "slope_interval": [
+      0.07865860354608481,
+      0.5668077814265127
+     ],
+     "dispersion_equal_split": 0.38280099820028024,
+     "dispersion_equal_interval": [
+      0.31626265236751094,
+      0.4772441946796631
+     ],
+     "dispersion_contact_split": 0.5436638301693737,
+     "dispersion_contact_interval": [
+      0.4158613316635882,
+      0.7359869337114309
+     ],
+     "contact_minus_equal": 0.16086283196909346,
+     "contact_minus_equal_interval": [
+      0.008514067753723754,
+      0.3432337857584899
+     ],
+     "sd_of_contact_share": 0.11995945458372018,
+     "median_fold_difference_of_contact": 1.2425045007670203
+    },
+    "other": {
+     "n_couples": 53,
+     "n_classes": 31,
+     "synapses": 232,
+     "mean_total": 4.377358490566038,
+     "slope_b": 0.612797836519473,
+     "slope_interval": [
+      0.3634154060589376,
+      0.8430656597788286
+     ],
+     "dispersion_equal_split": 0.7533639367495166,
+     "dispersion_equal_interval": [
+      0.4759950856663035,
+      1.0413951743464915
+     ],
+     "dispersion_contact_split": 0.7329525005189285,
+     "dispersion_contact_interval": [
+      0.49580145679923765,
+      1.0469069682038958
+     ],
+     "contact_minus_equal": -0.020411436230588165,
+     "contact_minus_equal_interval": [
+      -0.3045189019935698,
+      0.26062530885053065
+     ],
+     "sd_of_contact_share": 0.173952396621148,
+     "median_fold_difference_of_contact": 1.556169574628296
+    }
+   }
+  ]
+ },
+ "seconds": 1.2,
+ "run_at": "2026-11-29 22:59:13 +0530"
+}

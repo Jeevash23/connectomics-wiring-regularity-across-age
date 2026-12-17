@@ -1,0 +1,65 @@
+{
+ "null_no_loss": {
+  "D_mean": 0.9941952066828855,
+  "D_sd": 0.11622181078122104,
+  "more_regular": 0.02,
+  "less_regular": 0.0,
+  "seeds": 150
+ },
+ "null_cell_sd0.10": {
+  "D_mean": 1.1448074157832666,
+  "D_sd": 0.15823547895823778,
+  "more_regular": 0.006666666666666667,
+  "less_regular": 0.08666666666666667,
+  "seeds": 150
+ },
+ "null_cell_sd0.20": {
+  "D_mean": 1.5072504102079227,
+  "D_sd": 0.2881034232422533,
+  "more_regular": 0.0,
+  "less_regular": 0.6733333333333333,
+  "seeds": 150
+ },
+ "null_edge_sd0.15": {
+  "D_mean": 1.1793390098082843,
+  "D_sd": 0.17428495138075906,
+  "more_regular": 0.0,
+  "less_regular": 0.18666666666666668,
+  "seeds": 150
+ },
+ "planted0.62_no_loss": {
+  "D_mean": 0.6770998985948775,
+  "D_sd": 0.08599763992889688,
+  "more_regular": 0.88,
+  "less_regular": 0.0,
+  "seeds": 150
+ },
+ "planted0.62_uniform0.83": {
+  "D_mean": 0.71700344698667,
+  "D_sd": 0.0873500992323307,
+  "more_regular": 0.7866666666666666,
+  "less_regular": 0.0,
+  "seeds": 150
+ },
+ "planted0.62_cell_sd0.10": {
+  "D_mean": 0.8530298843055746,
+  "D_sd": 0.13923000442630754,
+  "more_regular": 0.31333333333333335,
+  "less_regular": 0.0,
+  "seeds": 150
+ },
+ "planted0.62_cell_sd0.20": {
+  "D_mean": 1.2590420313228046,
+  "D_sd": 0.34729437257063817,
+  "more_regular": 0.02666666666666667,
+  "less_regular": 0.17333333333333334,
+  "seeds": 150
+ },
+ "planted0.62_edge_sd0.15": {
+  "D_mean": 0.8775005795778456,
+  "D_sd": 0.13761322176358964,
+  "more_regular": 0.25333333333333335,
+  "less_regular": 0.0,
+  "seeds": 150
+ }
+}

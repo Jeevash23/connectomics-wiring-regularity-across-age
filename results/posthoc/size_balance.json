@@ -1,0 +1,296 @@
+{
+ "label": "POST HOC, after the test had been read. Animals compared with each other on summed synapse size. No chance model",
+ "animals": {
+  "dataset2": {
+   "rows_with_a_size": 1895,
+   "couples": 229,
+   "mean_pieces_per_copy": 2.539301310043668,
+   "thirds": {
+    "weakest third": {
+     "n": 77,
+     "size_imbalance": 0.19153539795151853,
+     "count_imbalance": 0.055391230085107636,
+     "size_imbalance_spread": [
+      0.1593765950620672,
+      0.22025036286235877
+     ],
+     "mean_pieces_per_copy": 1.5324675324675325
+    },
+    "middle third": {
+     "n": 76,
+     "size_imbalance": 0.13811984477046543,
+     "count_imbalance": 0.06569472623357335,
+     "size_imbalance_spread": [
+      0.10778619694181839,
+      0.16865838138635844
+     ],
+     "mean_pieces_per_copy": 2.375
+    },
+    "strongest third": {
+     "n": 76,
+     "size_imbalance": 0.06966270118153946,
+     "count_imbalance": 0.05372768047098448,
+     "size_imbalance_spread": [
+      0.04180020946201649,
+      0.08764817997869977
+     ],
+     "mean_pieces_per_copy": 3.723684210526316
+    }
+   },
+   "all": {
+    "size_imbalance": 0.133361131592224,
+    "count_imbalance": 0.05825863592183268
+   }
+  },
+  "dataset3": {
+   "rows_with_a_size": 2128,
+   "couples": 209,
+   "mean_pieces_per_copy": 2.9066985645933014,
+   "thirds": {
+    "weakest third": {
+     "n": 70,
+     "size_imbalance": 0.17017989713333057,
+     "count_imbalance": 0.07275672173631356,
+     "size_imbalance_spread": [
+      0.13524325548366495,
+      0.20846550340570108
+     ],
+     "mean_pieces_per_copy": 1.792857142857143
+    },
+    "middle third": {
+     "n": 70,
+     "size_imbalance": 0.13562646666494826,
+     "count_imbalance": 0.05711230788611742,
+     "size_imbalance_spread": [
+      0.10676357667857769,
+      0.16200855231693448
+     ],
+     "mean_pieces_per_copy": 2.5214285714285714
+    },
+    "strongest third": {
+     "n": 69,
+     "size_imbalance": 0.0854558961750966,
+     "count_imbalance": 0.05089691656618658,
+     "size_imbalance_spread": [
+      0.06356626979740382,
+      0.10474026750049074
+     ],
+     "mean_pieces_per_copy": 4.427536231884058
+    }
+   },
+   "all": {
+    "size_imbalance": 0.13063589618163246,
+    "count_imbalance": 0.06030009242410068
+   }
+  },
+  "dataset4": {
+   "rows_with_a_size": 2777,
+   "couples": 235,
+   "mean_pieces_per_copy": 3.529787234042553,
+   "thirds": {
+    "weakest third": {
+     "n": 79,
+     "size_imbalance": 0.18020248139086623,
+     "count_imbalance": 0.09206808461781335,
+     "size_imbalance_spread": [
+      0.14340099189994904,
+      0.22596950645354077
+     ],
+     "mean_pieces_per_copy": 1.9240506329113924
+    },
+    "middle third": {
+     "n": 78,
+     "size_imbalance": 0.14589082423065727,
+     "count_imbalance": 0.08747369059936834,
+     "size_imbalance_spread": [
+      0.09771619692368266,
+      0.19208277197288443
+     ],
+     "mean_pieces_per_copy": 2.858974358974359
+    },
+    "strongest third": {
+     "n": 78,
+     "size_imbalance": 0.039736198516954375,
+     "count_imbalance": 0.046276246930247934,
+     "size_imbalance_spread": [
+      0.02857164935043822,
+      0.05095124257311138
+     ],
+     "mean_pieces_per_copy": 5.826923076923077
+    }
+   },
+   "all": {
+    "size_imbalance": 0.12219108001783888,
+    "count_imbalance": 0.07534414388135033
+   }
+  },
+  "dataset5": {
+   "rows_with_a_size": 4116,
+   "couples": 250,
+   "mean_pieces_per_copy": 4.428,
+   "thirds": {
+    "weakest third": {
+     "n": 84,
+     "size_imbalance": 0.21014249423794476,
+     "count_imbalance": 0.09260863170533858,
+     "size_imbalance_spread": [
+      0.1563478671199438,
+      0.259644491463703
+     ],
+     "mean_pieces_per_copy": 2.113095238095238
+    },
+    "middle third": {
+     "n": 83,
+     "size_imbalance": 0.1281004955353481,
+     "count_imbalance": 0.06363544048619013,
+     "size_imbalance_spread": [
+      0.0904967474010011,
+      0.16872469880820953
+     ],
+     "mean_pieces_per_copy": 3.572289156626506
+    },
+    "strongest third": {
+     "n": 83,
+     "size_imbalance": 0.03832433014165087,
+     "count_imbalance": 0.03462090978488123,
+     "size_imbalance_spread": [
+      0.02530782401497504,
+      0.050321290333280665
+     ],
+     "mean_pieces_per_copy": 7.626506024096385
+    }
+   },
+   "all": {
+    "size_imbalance": 0.12586092018871312,
+    "count_imbalance": 0.06373760854298946
+   }
+  },
+  "dataset6": {
+   "rows_with_a_size": 4455,
+   "couples": 246,
+   "mean_pieces_per_copy": 4.796747967479675,
+   "thirds": {
+    "weakest third": {
+     "n": 82,
+     "size_imbalance": 0.1830566497829776,
+     "count_imbalance": 0.08677935001858031,
+     "size_imbalance_spread": [
+      0.15318153274449087,
+      0.2162591169306871
+     ],
+     "mean_pieces_per_copy": 2.1036585365853657
+    },
+    "middle third": {
+     "n": 82,
+     "size_imbalance": 0.08654177555888792,
+     "count_imbalance": 0.047965514066586584,
+     "size_imbalance_spread": [
+      0.06309602283565671,
+      0.1110262705382519
+     ],
+     "mean_pieces_per_copy": 4.359756097560975
+    },
+    "strongest third": {
+     "n": 82,
+     "size_imbalance": 0.033899471360904404,
+     "count_imbalance": 0.03364359948622649,
+     "size_imbalance_spread": [
+      0.022305617196134102,
+      0.04482107188155041
+     ],
+     "mean_pieces_per_copy": 7.926829268292683
+    }
+   },
+   "all": {
+    "size_imbalance": 0.10116596556758997,
+    "count_imbalance": 0.05612948785713113
+   }
+  },
+  "dataset7": {
+   "rows_with_a_size": 0,
+   "note": "no sizes in this sheet"
+  },
+  "dataset8": {
+   "rows_with_a_size": 7970,
+   "couples": 269,
+   "mean_pieces_per_copy": 7.200743494423792,
+   "thirds": {
+    "weakest third": {
+     "n": 90,
+     "size_imbalance": 0.14782279258197936,
+     "count_imbalance": 0.09374179410182927,
+     "size_imbalance_spread": [
+      0.11582501347427679,
+      0.17920192447518157
+     ],
+     "mean_pieces_per_copy": 2.638888888888889
+    },
+    "middle third": {
+     "n": 90,
+     "size_imbalance": 0.07014571381502949,
+     "count_imbalance": 0.04889137883012366,
+     "size_imbalance_spread": [
+      0.04811178646844072,
+      0.08958540575073745
+     ],
+     "mean_pieces_per_copy": 6.288888888888889
+    },
+    "strongest third": {
+     "n": 89,
+     "size_imbalance": 0.031498112397877635,
+     "count_imbalance": 0.025402924999286876,
+     "size_imbalance_spread": [
+      0.018863845025666227,
+      0.0447925820995334
+     ],
+     "mean_pieces_per_copy": 12.735955056179776
+    }
+   },
+   "all": {
+    "size_imbalance": 0.08334757464365022,
+    "count_imbalance": 0.0561258211480011
+   }
+  },
+  "dauer_221021": {
+   "rows_with_a_size": 6369,
+   "couples": 222,
+   "mean_pieces_per_copy": 5.31981981981982,
+   "thirds": {
+    "weakest third": {
+     "n": 74,
+     "size_imbalance": 0.34703764389649394,
+     "count_imbalance": 0.12784790700916243,
+     "size_imbalance_spread": [
+      0.29107979460925226,
+      0.4038189565618802
+     ],
+     "mean_pieces_per_copy": 2.418918918918919
+    },
+    "middle third": {
+     "n": 74,
+     "size_imbalance": 0.15724369366277513,
+     "count_imbalance": 0.1017491691316396,
+     "size_imbalance_spread": [
+      0.11888227772793986,
+      0.18767324024917173
+     ],
+     "mean_pieces_per_copy": 4.702702702702703
+    },
+    "strongest third": {
+     "n": 74,
+     "size_imbalance": 0.07818588099177545,
+     "count_imbalance": 0.057199511388795914,
+     "size_imbalance_spread": [
+      0.05833978150919891,
+      0.09478576934650988
+     ],
+     "mean_pieces_per_copy": 8.837837837837839
+    }
+   },
+   "all": {
+    "size_imbalance": 0.19415573951701484,
+    "count_imbalance": 0.09559886250986598
+   }
+  }
+ }
+}

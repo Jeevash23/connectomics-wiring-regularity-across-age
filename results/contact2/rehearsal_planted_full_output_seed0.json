@@ -1,0 +1,903 @@
+{
+ "label": "Amendment 5, rehearsal with synthetic counts (planted), seed 0",
+ "animals": [
+  "dataset2",
+  "dataset3",
+  "dataset4",
+  "dataset5",
+  "dataset8"
+ ],
+ "couples_by_rule": {
+  "dataset2": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 241,
+    "removed_by_rule_1_an_empty_copy": 36,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 6,
+    "removed_by_rule_4_no_contact_on_a_side": 0,
+    "primary": 196
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 40,
+    "removed_by_rule_1_an_empty_copy": 20,
+    "removed_by_rule_2_same_pair": 0,
+    "removed_by_rule_3_unnamed_cell": 1,
+    "removed_by_rule_4_no_contact_on_a_side": 0,
+    "primary": 19
+   }
+  },
+  "dataset3": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 231,
+    "removed_by_rule_1_an_empty_copy": 33,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 3,
+    "removed_by_rule_4_no_contact_on_a_side": 0,
+    "primary": 192
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 55,
+    "removed_by_rule_1_an_empty_copy": 22,
+    "removed_by_rule_2_same_pair": 1,
+    "removed_by_rule_3_unnamed_cell": 0,
+    "removed_by_rule_4_no_contact_on_a_side": 1,
+    "primary": 31
+   }
+  },
+  "dataset4": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 254,
+    "removed_by_rule_1_an_empty_copy": 37,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 7,
+    "removed_by_rule_4_no_contact_on_a_side": 1,
+    "primary": 206
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 98,
+    "removed_by_rule_1_an_empty_copy": 33,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 4,
+    "removed_by_rule_4_no_contact_on_a_side": 2,
+    "primary": 56
+   }
+  },
+  "dataset5": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 267,
+    "removed_by_rule_1_an_empty_copy": 43,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 14,
+    "removed_by_rule_4_no_contact_on_a_side": 1,
+    "primary": 206
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 171,
+    "removed_by_rule_1_an_empty_copy": 52,
+    "removed_by_rule_2_same_pair": 2,
+    "removed_by_rule_3_unnamed_cell": 7,
+    "removed_by_rule_4_no_contact_on_a_side": 8,
+    "primary": 102
+   }
+  },
+  "dataset8": {
+   "newborn": {
+    "couples_no_shared_cell_two_or_more_synapses": 291,
+    "removed_by_rule_1_an_empty_copy": 27,
+    "removed_by_rule_2_same_pair": 3,
+    "removed_by_rule_3_unnamed_cell": 18,
+    "removed_by_rule_4_no_contact_on_a_side": 1,
+    "primary": 242
+   },
+   "other": {
+    "couples_no_shared_cell_two_or_more_synapses": 389,
+    "removed_by_rule_1_an_empty_copy": 92,
+    "removed_by_rule_2_same_pair": 9,
+    "removed_by_rule_3_unnamed_cell": 22,
+    "removed_by_rule_4_no_contact_on_a_side": 18,
+    "primary": 248
+   }
+  }
+ },
+ "gates_recomputed_on_these_counts": {
+  "dataset2": {
+   "coverage": 0.9702970297029703,
+   "reliability": 0.954887533269877,
+   "passes_all": true
+  },
+  "dataset3": {
+   "coverage": 0.9846153846153847,
+   "reliability": 0.9181829128207218,
+   "passes_all": true
+  },
+  "dataset4": {
+   "coverage": 0.9626168224299065,
+   "reliability": 0.9805569274426006,
+   "passes_all": true
+  },
+  "dataset5": {
+   "coverage": 0.9321266968325792,
+   "reliability": 0.9869369412772796,
+   "passes_all": true
+  },
+  "dataset8": {
+   "coverage": 0.9272030651340997,
+   "reliability": 0.9944478113782694,
+   "passes_all": true
+  }
+ },
+ "primary": {
+  "newborn": {
+   "couples": 1042,
+   "classes": 52,
+   "synapses": 9082,
+   "b": {
+    "value": 0.12753612227625824,
+    "interval": [
+     0.03376436508724898,
+     0.21496009760206622
+    ]
+   },
+   "gamma": {
+    "value": 0.34574471911918114,
+    "interval": [
+     0.25454114633580904,
+     0.44958518234936024
+    ]
+   },
+   "lean_of_c": {
+    "dataset2": 0.0015141374515609263,
+    "dataset3": -0.014203052766871005,
+    "dataset4": 0.014725510521030882,
+    "dataset5": 0.002279772637901578,
+    "dataset8": 0.013171580515523362
+   }
+  },
+  "other": {
+   "couples": 456,
+   "classes": 59,
+   "synapses": 2110,
+   "b": {
+    "value": 0.23092064424054093,
+    "interval": [
+     0.11862349917984309,
+     0.3458401431583599
+    ]
+   },
+   "gamma": {
+    "value": 0.178371878047018,
+    "interval": [
+     0.11829862488279456,
+     0.24828674002315046
+    ]
+   },
+   "lean_of_c": {
+    "dataset2": 0.00755343270850406,
+    "dataset3": 0.02061431164940497,
+    "dataset4": -0.02974447924498247,
+    "dataset5": 0.012155802629668533,
+    "dataset8": 0.015435606384069156
+   }
+  },
+  "classes_resampled": 61
+ },
+ "S1_newborn_b_minus_gamma": {
+  "value": -0.2182085968429229,
+  "interval": [
+   -0.351461626746999,
+   -0.09334710222379093
+  ]
+ },
+ "S2_other": {
+  "b": {
+   "value": 0.23092064424054093,
+   "interval": [
+    0.11862349917984309,
+    0.3458401431583599
+   ]
+  },
+  "gamma": {
+   "value": 0.178371878047018,
+   "interval": [
+    0.11829862488279456,
+    0.24828674002315046
+   ]
+  },
+  "b_minus_gamma": {
+   "value": 0.05254876619352292,
+   "interval": [
+    -0.07511115965307544,
+    0.18027089994709045
+   ]
+  },
+  "contrast_b_minus_gamma_other_minus_newborn": {
+   "value": 0.2707573630364458,
+   "interval": [
+    0.09577576232976384,
+    0.44965350656360753
+   ]
+  }
+ },
+ "S3_b_other_minus_newborn": {
+  "value": 0.10338452196428269,
+  "interval": [
+   -0.05245349066203718,
+   0.2667586208937953
+  ]
+ },
+ "S4_newborn_dispersion": {
+  "equal_split": {
+   "value": 0.9393150358888198,
+   "interval": [
+    0.8297696124693967,
+    1.0422626113634226
+   ]
+  },
+  "split_in_proportion_to_contact": {
+   "value": 1.2853926055268579,
+   "interval": [
+    1.1380442541773113,
+    1.4926306751892584
+   ]
+  },
+  "contact_minus_equal": {
+   "value": 0.34607756963803804,
+   "interval": [
+    0.24540365702189168,
+    0.4963048520103756
+   ]
+  }
+ },
+ "S5_robustness": {
+  "reach_18_nm": {
+   "reach_voxels": {
+    "dataset2": 4,
+    "dataset3": 5,
+    "dataset4": 5,
+    "dataset5": 5,
+    "dataset8": 2
+   },
+   "couples": {
+    "newborn": 1041,
+    "other": 445
+   },
+   "b_newborn": {
+    "value": 0.04458474887378803,
+    "interval": [
+     -0.026620815383217034,
+     0.12513328622427752
+    ]
+   },
+   "b_other": {
+    "value": 0.16371161233671447,
+    "interval": [
+     0.06970557817106827,
+     0.25490279477133004
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.28725189790644184,
+    "interval": [
+     0.20672365076916055,
+     0.3735849861980579
+    ]
+   },
+   "gamma_other": {
+    "value": 0.15982350843969903,
+    "interval": [
+     0.1001130132038048,
+     0.22091840355362738
+    ]
+   }
+  },
+  "reach_49_nm": {
+   "reach_voxels": {
+    "dataset2": 10,
+    "dataset3": 12,
+    "dataset4": 12,
+    "dataset5": 12,
+    "dataset8": 6
+   },
+   "couples": {
+    "newborn": 1042,
+    "other": 462
+   },
+   "b_newborn": {
+    "value": 0.13138806174308917,
+    "interval": [
+     0.028019535373297107,
+     0.2279220453226328
+    ]
+   },
+   "b_other": {
+    "value": 0.24565813195307523,
+    "interval": [
+     0.1317078739601823,
+     0.3616666490647346
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.3649034037998923,
+    "interval": [
+     0.2712349146427089,
+     0.47174019638782066
+    ]
+   },
+   "gamma_other": {
+    "value": 0.18196430477458245,
+    "interval": [
+     0.12305385802585969,
+     0.2529531732892287
+    ]
+   }
+  },
+  "reach_141_nm": {
+   "reach_voxels": {
+    "dataset2": 28,
+    "dataset3": 35,
+    "dataset4": 35,
+    "dataset5": 35,
+    "dataset8": 18
+   },
+   "couples": {
+    "newborn": 1042,
+    "other": 466
+   },
+   "b_newborn": {
+    "value": 0.1346443244754441,
+    "interval": [
+     0.027222918165252387,
+     0.2336695421832321
+    ]
+   },
+   "b_other": {
+    "value": 0.26026759086788726,
+    "interval": [
+     0.14956609198319828,
+     0.3751990006198152
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.3671673363370288,
+    "interval": [
+     0.27118094359565303,
+     0.4744195167000272
+    ]
+   },
+   "gamma_other": {
+    "value": 0.18936723256683774,
+    "interval": [
+     0.12975992637907158,
+     0.2590334331259697
+    ]
+   }
+  },
+  "authors_table_same_couples": {
+   "couples": {
+    "newborn": 1042,
+    "other": 456
+   },
+   "b_newborn": {
+    "value": 0.1206237691645549,
+    "interval": [
+     0.014333966265375956,
+     0.22417864093228956
+    ]
+   },
+   "b_other": {
+    "value": 0.25835773397326434,
+    "interval": [
+     0.12553695466118142,
+     0.3997579269674195
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.38409693667271494,
+    "interval": [
+     0.28952327056152527,
+     0.49404291246409576
+    ]
+   },
+   "gamma_other": {
+    "value": 0.2019263526597521,
+    "interval": [
+     0.13291376079260717,
+     0.28339136779778556
+    ]
+   }
+  },
+  "all_couples_including_an_empty_copy": {
+   "couples": {
+    "newborn": 1202,
+    "other": 631
+   },
+   "b_newborn": {
+    "value": 0.17986786060548843,
+    "interval": [
+     0.08278612075649446,
+     0.27044332273616145
+    ]
+   },
+   "b_other": {
+    "value": 0.3189998553167362,
+    "interval": [
+     0.20631064696159043,
+     0.4377548315943522
+    ]
+   },
+   "gamma_newborn": {
+    "value": 0.3671214356485613,
+    "interval": [
+     0.27362418157643625,
+     0.4719071235955914
+    ]
+   },
+   "gamma_other": {
+    "value": 0.148671724407686,
+    "interval": [
+     0.09798540509276626,
+     0.2086823689370801
+    ]
+   }
+  },
+  "without_smaller_contact_below_5th_percentile": {
+   "couples": {
+    "newborn": 1000,
+    "other": 384
+   },
+   "b_newborn": {
+    "value": 0.146143822575587,
+    "interval": [
+     0.04654009062075461,
+     0.23614583276378373
+    ]
+   },
+   "b_other": {
+    "value": 0.2889616955865956,
+    "interval": [
+     0.10429558689936029,
+     0.4633511237738159
+    ]
+   }
+  },
+  "each_animal_alone": {
+   "dataset2": {
+    "couples": {
+     "newborn": 196,
+     "other": 19
+    },
+    "b_newborn": {
+     "value": 0.25768450810044985,
+     "interval": [
+      0.050642092588673235,
+      0.4416796683738739
+     ]
+    },
+    "b_other": {
+     "value": 0.49754343921851335,
+     "interval": [
+      -0.11020329782267871,
+      1.2815892581208
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.27449595036775143,
+     "interval": [
+      0.16861297494725883,
+      0.38005164409701747
+     ]
+    },
+    "gamma_other": {
+     "value": 0.10938253710813996,
+     "interval": [
+      -0.017361142754906685,
+      0.24459153908364437
+     ]
+    },
+    "b_newborn_minus_gamma": {
+     "value": -0.01681144226730158,
+     "interval": [
+      -0.24298336354761327,
+      0.20269601162257844
+     ]
+    },
+    "b_other_minus_newborn": {
+     "value": 0.2398589311180635,
+     "interval": [
+      -0.39426775804489816,
+      1.014034747116825
+     ]
+    }
+   },
+   "dataset3": {
+    "couples": {
+     "newborn": 192,
+     "other": 31
+    },
+    "b_newborn": {
+     "value": 0.09480030748908569,
+     "interval": [
+      -0.19866707079115048,
+      0.4123463394442082
+     ]
+    },
+    "b_other": {
+     "value": 0.129279143394903,
+     "interval": [
+      -0.3611639691638451,
+      1.0280076370895677
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.29208000726685585,
+     "interval": [
+      0.19687517076123162,
+      0.3958238649752848
+     ]
+    },
+    "gamma_other": {
+     "value": 0.02514061535984206,
+     "interval": [
+      -0.08761733555194434,
+      0.17389760690278563
+     ]
+    },
+    "b_newborn_minus_gamma": {
+     "value": -0.19727969977777016,
+     "interval": [
+      -0.5004122085416174,
+      0.1361783718193959
+     ]
+    },
+    "b_other_minus_newborn": {
+     "value": 0.03447883590581732,
+     "interval": [
+      -0.6126297346399904,
+      1.0544593859473264
+     ]
+    }
+   },
+   "dataset4": {
+    "couples": {
+     "newborn": 206,
+     "other": 56
+    },
+    "b_newborn": {
+     "value": 0.07408521846226115,
+     "interval": [
+      -0.1319004934047081,
+      0.2568151873462593
+     ]
+    },
+    "b_other": {
+     "value": 0.20659595289191812,
+     "interval": [
+      -0.09698235520304611,
+      0.5213220849859418
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.3181416596819995,
+     "interval": [
+      0.21207397364127836,
+      0.4376201612519418
+     ]
+    },
+    "gamma_other": {
+     "value": 0.11124485461820005,
+     "interval": [
+      -0.0013221307829270246,
+      0.2546450233545364
+     ]
+    },
+    "b_newborn_minus_gamma": {
+     "value": -0.24405644121973832,
+     "interval": [
+      -0.4744465216587451,
+      -0.02967882259381333
+     ]
+    },
+    "b_other_minus_newborn": {
+     "value": 0.13251073442965697,
+     "interval": [
+      -0.2134891917548131,
+      0.4809823878848591
+     ]
+    }
+   },
+   "dataset5": {
+    "couples": {
+     "newborn": 206,
+     "other": 102
+    },
+    "b_newborn": {
+     "value": 0.021849934106192077,
+     "interval": [
+      -0.21385020638151567,
+      0.24178616134485467
+     ]
+    },
+    "b_other": {
+     "value": 0.42464747837619926,
+     "interval": [
+      0.22674833080285314,
+      0.609885621180829
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.3366841178764407,
+     "interval": [
+      0.22349295033908192,
+      0.46200789963617694
+     ]
+    },
+    "gamma_other": {
+     "value": 0.21682428347463129,
+     "interval": [
+      0.11360841200874366,
+      0.33048293611941576
+     ]
+    },
+    "b_newborn_minus_gamma": {
+     "value": -0.31483418377024863,
+     "interval": [
+      -0.5773705978196961,
+      -0.06989123155325679
+     ]
+    },
+    "b_other_minus_newborn": {
+     "value": 0.4027975442700072,
+     "interval": [
+      0.10222246559632217,
+      0.7086471583620868
+     ]
+    }
+   },
+   "dataset8": {
+    "couples": {
+     "newborn": 242,
+     "other": 248
+    },
+    "b_newborn": {
+     "value": 0.1770848504138903,
+     "interval": [
+      0.012479487174452769,
+      0.3185452794102452
+     ]
+    },
+    "b_other": {
+     "value": 0.1879049898524837,
+     "interval": [
+      0.04577259484676167,
+      0.3478861815572128
+     ]
+    },
+    "gamma_newborn": {
+     "value": 0.49160815528962254,
+     "interval": [
+      0.3793206075955856,
+      0.6194953556000157
+     ]
+    },
+    "gamma_other": {
+     "value": 0.1945276185592952,
+     "interval": [
+      0.12514726030690332,
+      0.27509451988178923
+     ]
+    },
+    "b_newborn_minus_gamma": {
+     "value": -0.3145233048757322,
+     "interval": [
+      -0.49829576830899286,
+      -0.13552380292288857
+     ]
+    },
+    "b_other_minus_newborn": {
+     "value": 0.01082013943859339,
+     "interval": [
+      -0.1980875201159462,
+      0.24200577960592604
+     ]
+    }
+   }
+  }
+ },
+ "S6_corrected_for_attenuation": {
+  "newborn": {
+   "couples_with_both_halves": 1040,
+   "couples_with_authors_contact": 1042,
+   "reliability_odd_even": {
+    "value": 0.9792961993559738,
+    "interval": [
+     0.9712759119599388,
+     0.9850455466294654
+    ]
+   },
+   "b_over_reliability_odd_even": {
+    "value": 0.13023242851359101,
+    "interval": [
+     0.03442434279305673,
+     0.2189987286072686
+    ]
+   },
+   "reliability_upper_bound_from_authors_table": {
+    "value": 0.8803923032752526,
+    "interval": [
+     0.8335490975897469,
+     0.9140824036608359
+    ]
+   },
+   "b_over_reliability_upper_bound": {
+    "value": 0.1448628319463901,
+    "interval": [
+     0.038321858123525045,
+     0.2475809094299563
+    ]
+   }
+  },
+  "other": {
+   "couples_with_both_halves": 454,
+   "couples_with_authors_contact": 456,
+   "reliability_odd_even": {
+    "value": 0.9870946579443507,
+    "interval": [
+     0.9800324324053185,
+     0.9917336225410884
+    ]
+   },
+   "b_over_reliability_odd_even": {
+    "value": 0.2339397162997913,
+    "interval": [
+     0.12099400654778272,
+     0.350599301661297
+    ]
+   },
+   "reliability_upper_bound_from_authors_table": {
+    "value": 0.8061079645852823,
+    "interval": [
+     0.7018843601099779,
+     0.8925625306761764
+    ]
+   },
+   "b_over_reliability_upper_bound": {
+    "value": 0.2864636678777172,
+    "interval": [
+     0.14221577921581752,
+     0.4374226017926049
+    ]
+   }
+  }
+ },
+ "reading": {
+  "B1": 0.8181617224389367,
+  "half_of_B1": 0.40908086121946835,
+  "C1_interval_below_half_B1": true,
+  "C2_interval_above_0": true,
+  "animals_passing_gates": 5,
+  "reading_key": "follows_weakly",
+  "reading": "Among the newborn's connections present on both sides, the count follows the measured contact, and less than half as much as full following would give",
+  "note": "Error of tracing that all section-based measures share is not bounded by this study.",
+  "reading_if_the_three_animal_rule_were_ignored": "Among the newborn's connections present on both sides, the count follows the measured contact, and less than half as much as full following would give"
+ },
+ "pool": [
+  "dataset2",
+  "dataset3",
+  "dataset4",
+  "dataset5",
+  "dataset8"
+ ],
+ "passing_test_animals_from_gates_json": [
+  "dataset2",
+  "dataset3",
+  "dataset4",
+  "dataset5",
+  "dataset8"
+ ],
+ "measure": {
+  "dataset2": {
+   "voxel_nm": 5.12,
+   "section_nm": 50.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    6,
+    4,
+    10,
+    28
+   ]
+  },
+  "dataset3": {
+   "voxel_nm": 4.0,
+   "section_nm": 30.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    8,
+    5,
+    12,
+    35
+   ]
+  },
+  "dataset4": {
+   "voxel_nm": 4.0,
+   "section_nm": 30.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    8,
+    5,
+    12,
+    35
+   ]
+  },
+  "dataset5": {
+   "voxel_nm": 4.0,
+   "section_nm": 30.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    8,
+    5,
+    12,
+    35
+   ]
+  },
+  "dataset8": {
+   "voxel_nm": 8.0,
+   "section_nm": 30.0,
+   "reach_nm": [
+    31.0,
+    18.0,
+    49.0,
+    141.0
+   ],
+   "reach_voxels": [
+    4,
+    2,
+    6,
+    18
+   ]
+  }
+ },
+ "names": {
+  "dataset2": {
+   "from_calibration": 143,
+   "added_by_the_rule": 9
+  },
+  "dataset3": {
+   "from_calibration": 143,
+   "added_by_the_rule": 9
+  },
+  "dataset4": {
+   "from_calibration": 147,
+   "added_by_the_rule": 13
+  },
+  "dataset5": {
+   "from_calibration": 153,
+   "added_by_the_rule": 11
+  },
+  "dataset8": {
+   "from_calibration": 161,
+   "added_by_the_rule": 12
+  }
+ },
+ "seconds": 31.2,
+ "run_at": "2026-11-30 01:00:46 +0530"
+}

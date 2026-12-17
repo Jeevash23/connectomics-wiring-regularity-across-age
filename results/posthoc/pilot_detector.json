@@ -1,0 +1,126 @@
+{
+ "label": "FEASIBILITY PILOT. Detector against hand marks on cut-outs of Witvliet Dataset 6. Not a test",
+ "device": "cuda",
+ "weights_missing_keys": [],
+ "weights_unexpected_keys": [],
+ "regions": [
+  {
+   "x": 2048,
+   "y": 3072,
+   "marked_objects": 17,
+   "marked_voxel_share": 0.0010683536529541016,
+   "em_mean": 141.96261470019817,
+   "em_blank_share": 0.02017313241958618
+  },
+  {
+   "x": 2048,
+   "y": 2560,
+   "marked_objects": 15,
+   "marked_voxel_share": 0.0008969306945800781,
+   "em_mean": 150.23609498143196,
+   "em_blank_share": 0.002206355333328247
+  },
+  {
+   "x": 1536,
+   "y": 3072,
+   "marked_objects": 11,
+   "marked_voxel_share": 0.0004799365997314453,
+   "em_mean": 140.22069390118122,
+   "em_blank_share": 0.019015386700630188
+  },
+  {
+   "x": 1536,
+   "y": 2560,
+   "marked_objects": 8,
+   "marked_voxel_share": 0.00035572052001953125,
+   "em_mean": 148.59318833053112,
+   "em_blank_share": 0.01132480800151825
+  }
+ ],
+ "variants": {
+  "native_1.5nm": {
+   "pixel_auc": 0.9215939910418196,
+   "marked_objects": 50,
+   "share_of_marked_objects_found": {
+    "0.3": 0.66,
+    "0.5": 0.64,
+    "0.7": 0.64
+   },
+   "predicted_objects": {
+    "0.5": 168,
+    "0.7": 149
+   },
+   "share_of_predicted_objects_on_a_mark": {
+    "0.5": 0.27976190476190477,
+    "0.7": 0.3221476510067114
+   },
+   "mean_probability_on_marks": 0.19798582792282104,
+   "mean_probability_off_marks": 0.0005321894423104823
+  },
+  "resampled_2nm": {
+   "pixel_auc": 0.9464248440390868,
+   "marked_objects": 50,
+   "share_of_marked_objects_found": {
+    "0.3": 0.72,
+    "0.5": 0.72,
+    "0.7": 0.72
+   },
+   "predicted_objects": {
+    "0.5": 118,
+    "0.7": 114
+   },
+   "share_of_predicted_objects_on_a_mark": {
+    "0.5": 0.5169491525423728,
+    "0.7": 0.5701754385964912
+   },
+   "mean_probability_on_marks": 0.3803425133228302,
+   "mean_probability_off_marks": 0.0006476343260146677
+  },
+  "coarse_3nm": {
+   "pixel_auc": 0.8893100716976727,
+   "marked_objects": 50,
+   "share_of_marked_objects_found": {
+    "0.3": 0.36,
+    "0.5": 0.34,
+    "0.7": 0.34
+   },
+   "predicted_objects": {
+    "0.5": 45,
+    "0.7": 45
+   },
+   "share_of_predicted_objects_on_a_mark": {
+    "0.5": 0.5555555555555556,
+    "0.7": 0.5333333333333333
+   },
+   "mean_probability_on_marks": 0.14059919118881226,
+   "mean_probability_off_marks": 0.00035375868901610374
+  }
+ },
+ "marked_voxels_in_grid_cells": {
+  "cells": 100,
+  "cells_with_marks": 6,
+  "picked": [
+   [
+    2048,
+    3072,
+    237
+   ],
+   [
+    2048,
+    2560,
+    196
+   ],
+   [
+    1536,
+    3072,
+    111
+   ],
+   [
+    1536,
+    2560,
+    75
+   ]
+  ]
+ },
+ "seconds": 168.1
+}

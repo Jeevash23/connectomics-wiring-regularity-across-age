@@ -1,0 +1,155 @@
+{
+ "n2u_adult": {
+  "names_in_file": 215,
+  "neurons_kept": 180,
+  "neurons_with_partner_present": 166,
+  "connections": 1414,
+  "synapses": 3740,
+  "couples_core_total_at_least_2": 240,
+  "couples_new_total_at_least_2": 250,
+  "couples_core_on_both_sides_total_at_least_2": 159,
+  "core_couples_of_the_newborn_found": 274,
+  "core_couples_in_the_newborn": 453,
+  "dropped_examples": [
+   "BWM-DL01",
+   "BWM-DL02",
+   "BWM-DL03",
+   "BWM-DL04",
+   "BWM-DL05",
+   "BWM-DL06",
+   "BWM-DL07",
+   "BWM-DL08"
+  ]
+ },
+ "jsh_L4": {
+  "names_in_file": 214,
+  "neurons_kept": 178,
+  "neurons_with_partner_present": 164,
+  "connections": 1291,
+  "synapses": 3702,
+  "couples_core_total_at_least_2": 248,
+  "couples_new_total_at_least_2": 189,
+  "couples_core_on_both_sides_total_at_least_2": 163,
+  "core_couples_of_the_newborn_found": 288,
+  "core_couples_in_the_newborn": 453,
+  "dropped_examples": [
+   "BWM-DL01",
+   "BWM-DL02",
+   "BWM-DL03",
+   "BWM-DL04",
+   "BWM-DL05",
+   "BWM-DL06",
+   "BWM-DL07",
+   "BWM-DL08"
+  ]
+ },
+ "pristionchus_s14_adult": {
+  "names_in_file": 183,
+  "neurons_kept": 174,
+  "neurons_with_partner_present": 160,
+  "connections": 1690,
+  "synapses": 4697,
+  "couples_core_total_at_least_2": 197,
+  "couples_new_total_at_least_2": 398,
+  "couples_core_on_both_sides_total_at_least_2": 127,
+  "core_couples_of_the_newborn_found": 232,
+  "core_couples_in_the_newborn": 453,
+  "dropped_examples": [
+   "CANL",
+   "CANR",
+   "PVDL",
+   "PVDR",
+   "SABD",
+   "SABVR",
+   "UNK_rvg",
+   "VB1"
+  ]
+ },
+ "pristionchus_s15_adult": {
+  "names_in_file": 181,
+  "neurons_kept": 170,
+  "neurons_with_partner_present": 152,
+  "connections": 842,
+  "synapses": 1408,
+  "couples_core_total_at_least_2": 104,
+  "couples_new_total_at_least_2": 118,
+  "couples_core_on_both_sides_total_at_least_2": 76,
+  "core_couples_of_the_newborn_found": 163,
+  "core_couples_in_the_newborn": 453,
+  "dropped_examples": [
+   "DB1",
+   "L VNC NR crossing over no nuc",
+   "PVDL",
+   "PVDR",
+   "SABD",
+   "UNK_rvg",
+   "VA3_2",
+   "VB1"
+  ]
+ },
+ "dauer": {
+  "names_in_file": 220,
+  "neurons_kept": 179,
+  "neurons_with_partner_present": 164,
+  "connections": 1955,
+  "synapses": 5707,
+  "couples_core_total_at_least_2": 251,
+  "couples_new_total_at_least_2": 441,
+  "couples_core_on_both_sides_total_at_least_2": 164,
+  "core_couples_of_the_newborn_found": 289,
+  "core_couples_in_the_newborn": 453,
+  "dropped_examples": [
+   "BWM-DL01",
+   "BWM-DL02",
+   "BWM-DL03",
+   "BWM-DL04",
+   "BWM-DL05",
+   "BWM-DL06",
+   "BWM-DL07",
+   "BWM-DL08"
+  ]
+ },
+ "dauer_index_check": {
+  "dataset1": {
+   "connections_workbook": 675,
+   "connections_authors_list": 675,
+   "identical_connections": 675
+  },
+  "dataset2": {
+   "connections_workbook": 865,
+   "connections_authors_list": 865,
+   "identical_connections": 865
+  },
+  "dataset3": {
+   "connections_workbook": 887,
+   "connections_authors_list": 887,
+   "identical_connections": 887
+  },
+  "dataset4": {
+   "connections_workbook": 1011,
+   "connections_authors_list": 1011,
+   "identical_connections": 1011
+  },
+  "dataset5": {
+   "connections_workbook": 1324,
+   "connections_authors_list": 1324,
+   "identical_connections": 1324
+  },
+  "dataset6": {
+   "connections_workbook": 1314,
+   "connections_authors_list": 1314,
+   "identical_connections": 1314
+  },
+  "dataset7": {
+   "connections_workbook": 1933,
+   "connections_authors_list": 1933,
+   "identical_connections": 1933
+  },
+  "dataset8": {
+   "connections_workbook": 1933,
+   "connections_authors_list": 1933,
+   "identical_connections": 1933
+  }
+ },
+ "pass": true
+}

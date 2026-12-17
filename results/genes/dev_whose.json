@@ -1,0 +1,72 @@
+{
+ "label": "Development look 4. Whose property is tightness? Development neuron types only. Exploratory.",
+ "rows": {
+  "rows": 858,
+  "rows_sealed": 2270,
+  "rows_outside_the_type_universe": 253
+ },
+ "pairs": 142,
+ "sending_types": 29,
+ "receiving_types": 31,
+ "pairs_per_sending_type_median": 5.0,
+ "P1_sending_type": {
+  "gap": -0.11283124689135943,
+  "shuffled_inside_cell_class": {
+   "middle": -0.03866179542575701,
+   "range": [
+    -0.21105560959673256,
+    0.19894858614192681
+   ],
+   "share_of_shuffles_at_or_above_seen": 0.750624687656172
+  }
+ },
+ "P2_receiving_type": {
+  "gap": 0.21863448229256904,
+  "shuffled_inside_cell_class": {
+   "middle": -0.0020479497695228277,
+   "range": [
+    -0.1909197718163031,
+    0.22205006453598736
+   ],
+   "share_of_shuffles_at_or_above_seen": 0.028985507246376812
+  }
+ },
+ "P4_by_cell_class_of_the_sending_type": {
+  "inter": {
+   "rows": 326,
+   "tightness": 0.5231283445252254
+  },
+  "modulatory": {
+   "rows": 125,
+   "tightness": 0.4992894469411603
+  },
+  "motor": {
+   "rows": 196,
+   "tightness": 0.36164424058771366
+  },
+  "sensory": {
+   "rows": 211,
+   "tightness": 0.5972972901710314
+  }
+ },
+ "P4_by_cell_class_of_the_receiving_type": {
+  "inter": {
+   "rows": 307,
+   "tightness": 0.4561480945766036
+  },
+  "modulatory": {
+   "rows": 67,
+   "tightness": 0.6449985959592706
+  },
+  "motor": {
+   "rows": 339,
+   "tightness": 0.5156926582732576
+  },
+  "sensory": {
+   "rows": 145,
+   "tightness": 0.5660707192412766
+  }
+ },
+ "seconds": 0.7,
+ "run_at": "2026-11-29 23:37:51 +0530"
+}

@@ -1,0 +1,152 @@
+{
+ "G1": {
+  "Dataset1": {
+   "dispersion": 0.44775247704754106,
+   "look": 0.447752477047541,
+   "n_couples": 252,
+   "look_n": 252,
+   "pass": true
+  },
+  "Dataset2": {
+   "dispersion": 0.3988200757857752,
+   "look": 0.3988200757857752,
+   "n_couples": 328,
+   "look_n": 328,
+   "pass": true
+  },
+  "Dataset3": {
+   "dispersion": 0.46123638453735544,
+   "look": 0.46123638453735544,
+   "n_couples": 336,
+   "look_n": 336,
+   "pass": true
+  },
+  "Dataset4": {
+   "dispersion": 0.535505218491062,
+   "look": 0.535505218491062,
+   "n_couples": 418,
+   "look_n": 418,
+   "pass": true
+  },
+  "Dataset5": {
+   "dispersion": 0.5851714359948574,
+   "look": 0.5851714359948572,
+   "n_couples": 518,
+   "look_n": 518,
+   "pass": true
+  },
+  "Dataset6": {
+   "dispersion": 0.5237816409236636,
+   "look": 0.5237816409236636,
+   "n_couples": 527,
+   "look_n": 527,
+   "pass": true
+  },
+  "Dataset7": {
+   "dispersion": 0.8644593515368864,
+   "look": 0.8644593515368864,
+   "n_couples": 795,
+   "look_n": 795,
+   "pass": true
+  },
+  "Dataset8": {
+   "dispersion": 0.7025371433037145,
+   "look": 0.7025371433037145,
+   "n_couples": 798,
+   "look_n": 798,
+   "pass": true
+  }
+ },
+ "G2": {
+  "Dataset1": {
+   "pairs_list": 675,
+   "pairs_json": 675,
+   "synapses_list": 1152,
+   "synapses_json": 1152,
+   "identical": true
+  },
+  "Dataset2": {
+   "pairs_list": 865,
+   "pairs_json": 865,
+   "synapses_list": 1687,
+   "synapses_json": 1687,
+   "identical": true
+  },
+  "Dataset3": {
+   "pairs_list": 887,
+   "pairs_json": 887,
+   "synapses_list": 1884,
+   "synapses_json": 1884,
+   "identical": true
+  },
+  "Dataset4": {
+   "pairs_list": 1011,
+   "pairs_json": 1011,
+   "synapses_list": 2521,
+   "synapses_json": 2521,
+   "identical": true
+  },
+  "Dataset5": {
+   "pairs_list": 1324,
+   "pairs_json": 1324,
+   "synapses_list": 3644,
+   "synapses_json": 3644,
+   "identical": true
+  },
+  "Dataset6": {
+   "pairs_list": 1314,
+   "pairs_json": 1314,
+   "synapses_list": 3893,
+   "synapses_json": 3893,
+   "identical": true
+  },
+  "Dataset7": {
+   "pairs_list": 1933,
+   "pairs_json": 1933,
+   "synapses_list": 6575,
+   "synapses_json": 6575,
+   "identical": true
+  },
+  "Dataset8": {
+   "pairs_list": 1933,
+   "pairs_json": 1933,
+   "synapses_list": 7099,
+   "synapses_json": 7099,
+   "identical": true
+  }
+ },
+ "G3": {
+  "Dataset1": {
+   "chance_mean": 1.0065895388489805,
+   "chance_pass": true
+  },
+  "Dataset2": {
+   "chance_mean": 0.9950856376458527,
+   "chance_pass": true
+  },
+  "Dataset3": {
+   "chance_mean": 1.0001789079458983,
+   "chance_pass": true
+  },
+  "Dataset4": {
+   "chance_mean": 0.9964270830714399,
+   "chance_pass": true
+  },
+  "Dataset5": {
+   "chance_mean": 0.9922250466254788,
+   "chance_pass": true
+  },
+  "Dataset6": {
+   "chance_mean": 1.0008913496620508,
+   "chance_pass": true
+  },
+  "Dataset7": {
+   "chance_mean": 1.0016648059590405,
+   "chance_pass": true
+  },
+  "Dataset8": {
+   "chance_mean": 0.9930683266915362,
+   "chance_pass": true
+  }
+ }
+}

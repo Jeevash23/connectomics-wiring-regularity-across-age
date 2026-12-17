@@ -1,0 +1,175 @@
+{
+ "label": "Exploratory. Dataset 6 only. Does a connection's synapse number follow the amount of contact?",
+ "contact_table": {
+  "cells": 210,
+  "largest_asymmetry_of_the_table": 0.0
+ },
+ "couples": {
+  "with_two_or_more_synapses_and_no_shared_cell": 450,
+  "with_contact_on_both_sides": 442,
+  "with_a_synapse_and_no_recorded_contact_on_some_side": 8,
+  "with_a_cell_missing_from_the_contact_table": 0
+ },
+ "newborn_connections": {
+  "n_couples": 261,
+  "synapses": 2393,
+  "mean_total": 9.168582375478927,
+  "Q1_slope_of_count_imbalance_on_contact_imbalance": {
+   "b": 0.31077368885010836,
+   "interval": [
+    0.11437148241871851,
+    0.49965517792637226
+   ]
+  },
+  "Q2_dispersion_equal_split": {
+   "value": 0.4274055799136733,
+   "interval": [
+    0.3609160317396731,
+    0.5043608639811605
+   ]
+  },
+  "Q2_dispersion_split_in_proportion_to_contact": {
+   "value": 0.5357575449308729,
+   "interval": [
+    0.4329425773293053,
+    0.6586907374338413
+   ]
+  },
+  "Q2_difference_contact_minus_equal": {
+   "value": 0.10835196501719963,
+   "interval": [
+    0.029229832252178924,
+    0.20205304882834538
+   ]
+  },
+  "Q2_power_of_contact_with_the_lowest_dispersion": {
+   "power": 0.25,
+   "dispersion": 0.4134236569343123
+  },
+  "Q3_contact_imbalance": {
+   "sd_of_share": 0.09425565682933573,
+   "fold_difference_quartiles": [
+    1.0901808449627224,
+    1.1845303371458922,
+    1.4005263542656627,
+    1.7875141658406961
+   ]
+  },
+  "Q3_count_imbalance_sd_of_share": 0.16604262948825907,
+  "correlation_of_the_two_imbalances": 0.17751872893819984,
+  "Q4_by_third_of_synapse_density_low_to_high": [
+   {
+    "n_couples": 87,
+    "mean_total": 5.471264367816092,
+    "dispersion_equal_split": 0.5082737679112392,
+    "interval": [
+     0.3507887814092604,
+     0.6606410197663631
+    ],
+    "slope_b": 0.10144121906968856
+   },
+   {
+    "n_couples": 87,
+    "mean_total": 9.540229885057471,
+    "dispersion_equal_split": 0.4517430690972739,
+    "interval": [
+     0.33536993298306983,
+     0.5766449848978883
+    ],
+    "slope_b": 0.30594205661792306
+   },
+   {
+    "n_couples": 87,
+    "mean_total": 12.494252873563218,
+    "dispersion_equal_split": 0.36832017395468475,
+    "interval": [
+     0.28980312100961164,
+     0.44452242051779123
+    ],
+    "slope_b": 0.34660708667917833
+   }
+  ]
+ },
+ "other_connections": {
+  "n_couples": 181,
+  "synapses": 715,
+  "mean_total": 3.9502762430939224,
+  "Q1_slope_of_count_imbalance_on_contact_imbalance": {
+   "b": 0.6642427392643425,
+   "interval": [
+    0.45858179468566035,
+    0.8377584298582007
+   ]
+  },
+  "Q2_dispersion_equal_split": {
+   "value": 0.7242593847507183,
+   "interval": [
+    0.5855582048202851,
+    0.8643050568924944
+   ]
+  },
+  "Q2_dispersion_split_in_proportion_to_contact": {
+   "value": 0.7302857563513658,
+   "interval": [
+    0.6003947378772783,
+    0.8859527891283303
+   ]
+  },
+  "Q2_difference_contact_minus_equal": {
+   "value": 0.006026371600647562,
+   "interval": [
+    -0.1328570302207144,
+    0.15444067426621844
+   ]
+  },
+  "Q2_power_of_contact_with_the_lowest_dispersion": {
+   "power": 0.45,
+   "dispersion": 0.6285687674685495
+  },
+  "Q3_contact_imbalance": {
+   "sd_of_share": 0.1527710028282746,
+   "fold_difference_quartiles": [
+    1.1617972869071094,
+    1.4074415084003598,
+    1.8355592064218276,
+    3.2790756986304697
+   ]
+  },
+  "Q3_count_imbalance_sd_of_share": 0.2545516608944152,
+  "correlation_of_the_two_imbalances": 0.44593573572990797,
+  "Q4_by_third_of_synapse_density_low_to_high": [
+   {
+    "n_couples": 61,
+    "mean_total": 2.8852459016393444,
+    "dispersion_equal_split": 0.7643939393939395,
+    "interval": [
+     0.5346423765775457,
+     1.0131826173228584
+    ],
+    "slope_b": 0.3834852215747725
+   },
+   {
+    "n_couples": 60,
+    "mean_total": 4.6,
+    "dispersion_equal_split": 0.6565773420429244,
+    "interval": [
+     0.3755074118056979,
+     0.9467190020982129
+    ],
+    "slope_b": 0.7268218957090091
+   },
+   {
+    "n_couples": 60,
+    "mean_total": 4.383333333333334,
+    "dispersion_equal_split": 0.7377439092351251,
+    "interval": [
+     0.47496871782787525,
+     1.0093649832719513
+    ],
+    "slope_b": 0.6625438972777936
+   }
+  ]
+ },
+ "seconds": 6.2,
+ "run_at": "2026-11-29 22:54:08 +0530"
+}
