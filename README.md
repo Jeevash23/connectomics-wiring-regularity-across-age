@@ -1,6 +1,6 @@
 # Left and right copies of nerve-ring connections in normally developing *C. elegans* carry more similar synapse numbers than binomial chance
 
-Code, frozen protocols, freeze records and results for the preprint of the same title by Richard Jeevash (independent researcher, jeevash@richardjeevash.com). The paper is in `paper/`. Its link will be added here when it is posted.
+Code, frozen protocols, freeze records and results for the paper of the same title by Richard Jeevash (independent researcher, jeevash@richardjeevash.com). The paper is in `paper/` and at https://richardjeevash.com/research-left-right-copies.html. Release v1.0, with its attachments, is archived at Zenodo as doi:10.5281/zenodo.25366083.
 
 The study takes the left and right copies of the same connection in one animal and asks whether their synapse numbers are more alike than chance at a shared rate would make them. The measure is a dispersion that reads 1 at chance and lower when the two sides are more alike.
 
@@ -31,7 +31,7 @@ The study takes the left and right copies of the same connection in one animal a
 | `code/` | The measure and loaders (`c5/`, `c5x/`, `p5/`, `g5/`), the test, gate, calibration and analysis scripts, `make_report.py`, `fetch_data.py` and `tools/` |
 | `results/` | Every saved output the report reads |
 | `data/` | Lists of the third-party inputs and of the study's own derived data, not the data |
-| `paper/` | The paper (`manuscript.md`, `manuscript.pdf`), its number check (`check_numbers.py`, `NUMBERS-CHECK.txt`), its reference check and its PDF build |
+| `paper/` | The paper (`manuscript.md`, `manuscript.pdf`), its number check (`check_numbers.py`, `NUMBERS-CHECK.txt`) and its PDF build |
 | `REDACTIONS.md` | Every file that differs from the study's own copy, and why |
 | `requirements.txt`, `requirements-lock.txt` | The packages pinned at the first freeze, and the full environment of the runs |
 
@@ -110,7 +110,7 @@ python paper/check_numbers.py
 
 ## Release files and the data deposit
 
-The GitHub release v1.0 has these attachments. The detector outputs are also deposited in a data archive (DOI to be added).
+The GitHub release v1.0 has these attachments. The release and these attachments are also archived at Zenodo (doi:10.5281/zenodo.25366083).
 
 | File | Contents |
 | --- | --- |
@@ -144,4 +144,4 @@ Language-model assistants were used in writing the code and documents of this st
 
 ## Citation
 
-Please cite the preprint (the link will be added here when it is posted) and, for the code, this repository. `CITATION.cff` has the details.
+Please cite the paper (https://richardjeevash.com/research-left-right-copies.html) and, for the code, this repository or its Zenodo archive (doi:10.5281/zenodo.25366083). `CITATION.cff` has the details.

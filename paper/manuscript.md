@@ -174,7 +174,7 @@ These were made on animals already used. The packing look split the newborn's co
 
 ## Data and code availability
 
-All input data are public, from the sources cited in Methods. The analysis code, the frozen protocols with their file digests and the saved outputs of every test will be public at https://github.com/Jeevash23/connectomics-wiring-regularity-across-age, release v1.0.
+All input data are public, from the sources cited in Methods. The analysis code, the frozen protocols with their file digests and the saved outputs of every test are public at https://github.com/Jeevash23/connectomics-wiring-regularity-across-age, release v1.0, archived at Zenodo as https://doi.org/10.5281/zenodo.25366083.
 
 ## Use of language-model assistants
 
@@ -186,7 +186,7 @@ Brittin, C. A., Cook, S. J., Hall, D. H., Emmons, S. W. and Cohen, N. (2018). Vo
 
 Brittin, C. A., Cook, S. J., Hall, D. H., Emmons, S. W. and Cohen, N. (2021). A multi-scale brain map derived from whole-brain volumetric reconstructions. *Nature* 591, 105–110. doi:10.1038/s41586-021-03284-x
 
-Cnapse. Code for automated synapse detection. https://github.com/jabae/Cnapse. doi:10.5281/zenodo.10516075 (as given in the code availability statement of Yim et al. 2024).
+Cnapse (Bae, J. A., 2024). Cnapse: automated synapse detection in *C. elegans* EM images, version 1.0.0. Software. https://github.com/jabae/Cnapse. doi:10.5281/zenodo.10516075
 
 Cook, S. J., Jarrell, T. A., Brittin, C. A., Wang, Y., Bloniarz, A. E., Yakovlev, M. A., Nguyen, K. C. Q., Tang, L. T.-H., Bayer, E. A., Duerr, J. S., Bülow, H. E., Hobert, O., Hall, D. H. and Emmons, S. W. (2019). Whole-animal connectomes of both *Caenorhabditis elegans* sexes. *Nature* 571, 63–71. doi:10.1038/s41586-019-1352-7
 
@@ -202,7 +202,7 @@ NemaNode. Interactive map of *C. elegans* connectomes. http://nemanode.org/ (des
 
 Takemura, S., Xu, C. S., Lu, Z., Rivlin, P. K., Parag, T., Olbris, D. J., Plaza, S., Zhao, T., Katz, W. T., Umayam, L., et al. (2015). Synaptic circuits and their variations within different columns in the visual system of *Drosophila*. *Proceedings of the National Academy of Sciences USA* 112, 13711–13716. doi:10.1073/pnas.1509820112
 
-Verasztó, C., Jasek, S., Gühmann, M., Bezares-Calderón, L. A., Williams, E. A., Shahidi, R. and Jékely, G. (2025). Whole-body connectome of a segmented annelid larva. *eLife*. doi:10.7554/eLife.97964
+Verasztó, C., Jasek, S., Gühmann, M., Bezares-Calderón, L. A., Williams, E. A., Shahidi, R. and Jékely, G. (2025). Whole-body connectome of a segmented annelid larva. *eLife* 13. doi:10.7554/eLife.97964
 
 White, J. G., Southgate, E., Thomson, J. N. and Brenner, S. (1986). The structure of the nervous system of the nematode *Caenorhabditis elegans*. *Philosophical Transactions of the Royal Society of London B* 314, 1–340. doi:10.1098/rstb.1986.0056
 

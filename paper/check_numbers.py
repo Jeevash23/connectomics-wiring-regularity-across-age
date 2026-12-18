@@ -348,7 +348,7 @@ methods_start = "## 4. Methods"
 NUM = re.compile(r"(?<![\w.])−?\d[\d,]*(?:\.\d+)?%?")
 covered = {t.rstrip(",") for _, _, s in ENTRIES for t in NUM.findall(s)}      # whole numbers produced by entries, not substrings
 ANYWHERE = {"0.025": "verdict threshold", "95%": "interval level", "2,000": "resamples and draws", "2.5": "percentile", "97.5": "percentile",
-            "1986": "year", "1987": "year", "2015": "year", "2017": "year", "2018": "year", "2019": "year", "2021": "year", "2024": "year", "2025": "year", "2026": "year"}
+            "1986": "year", "1987": "year", "2015": "year", "2017": "year", "2018": "year", "2019": "year", "2021": "year", "2024": "year", "2025": "year", "2026": "year", "10.5281": "Zenodo DOI prefix (version 7)"}
 METHODS_ONLY = {"0.70": "control bar", "0.80": "gate and second bar", "0.95": "gate", "0.30": "gate", "0.50": "gate", "0.90": "gate", "0.85": "gate",
                 "0.5": "threshold searched", "0.7": "threshold searched", "0.1": "f searched", "0.2": "f searched", "0.3": "f searched",
                 "6.144": "grid of Dataset 6", "1.0": "name purity (covered by an entry)", "200": "benchmark draws", "141": "reach", "100": "voxels or couples of a gate",

@@ -3,7 +3,7 @@ environment, nothing is installed system-wide:
 
   uv run --no-project --with pypandoc_binary python build_pdf.py
 
-The PDF carries no creator or producer string, no date and no trace of the machine that made it. Version 6 is the posted version.
+The PDF carries no creator or producer string, no date and no trace of the machine that made it. Version 7 is the posted version.
 """
 import pathlib
 

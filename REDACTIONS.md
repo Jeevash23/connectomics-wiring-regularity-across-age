@@ -67,4 +67,4 @@ Absolute paths were made relative and internal working words were replaced by ne
 
 ## The paper
 
-- `paper/` holds version 6 of the paper as it is in the study (`paper/v6/`), copied without change.
+- `paper/` holds version 7 of the paper as it is in the study (`paper/v7/`), copied without change.
