@@ -1,6 +1,6 @@
 # Left and right copies of nerve-ring connections in normally developing *C. elegans* carry more similar synapse numbers than binomial chance
 
-Code, frozen protocols, freeze records and results for the paper of the same title by Richard Jeevash (independent researcher, jeevash@richardjeevash.com). The paper is in `paper/` and at https://richardjeevash.com/research-left-right-copies.html. Release v1.0, with its attachments, is archived at Zenodo as doi:10.5281/zenodo.25366083.
+Code, frozen protocols, freeze records and results for the paper of the same title by Richard Jeevash (independent researcher, jeevash@richardjeevash.com). The paper is in `paper/` and at https://richardjeevash.com/research-left-right-copies.html. Release v1.1, with its attachments, is archived at Zenodo as doi:10.5281/zenodo.25538087. It carries version 9 of the paper. Code, frozen records and results are those of release v1.0 (doi:10.5281/zenodo.25366083).
 
 The study takes the left and right copies of the same connection in one animal and asks whether their synapse numbers are more alike than chance at a shared rate would make them. The measure is a dispersion that reads 1 at chance and lower when the two sides are more alike.
 
@@ -110,7 +110,7 @@ python paper/check_numbers.py
 
 ## Release files and the data deposit
 
-The GitHub release v1.0 has these attachments. The release and these attachments are also archived at Zenodo (doi:10.5281/zenodo.25366083).
+The GitHub release v1.1 has these attachments, the same files as in release v1.0. The release and these attachments are also archived at Zenodo (doi:10.5281/zenodo.25538087).
 
 | File | Contents |
 | --- | --- |
@@ -144,4 +144,4 @@ Language-model assistants were used in writing the code and documents of this st
 
 ## Citation
 
-Please cite the paper (https://richardjeevash.com/research-left-right-copies.html) and, for the code, this repository or its Zenodo archive (doi:10.5281/zenodo.25366083). `CITATION.cff` has the details.
+Please cite the paper (https://richardjeevash.com/research-left-right-copies.html) and, for the code, this repository or its Zenodo archive (doi:10.5281/zenodo.25538087). `CITATION.cff` has the details.

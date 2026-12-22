@@ -14,6 +14,7 @@ Exit status 0 when every check passes, 1 otherwise. Reads only. Writes nothing.
 import json
 import pathlib
 import re
+import runpy
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -51,6 +52,8 @@ def pct(x, k=0):
 
 
 ENTRIES = []
+# in-plane voxel size of each animal's grid, from the study's own list of animals
+GRID = {a: f"{v['lab_nm']:g}" for a, v in runpy.run_path(str(ROOT / "code/c5x/animals.py"))["ANIMALS"].items()}
 
 
 def add(src, what, s):
@@ -61,9 +64,11 @@ def add(src, what, s):
 S = "results/discovery_core.json"
 DC = load(S)
 lr = DC["left_right"]
-add(S, "Table 1 ages", " | ".join(f"{k} ({lr[f'Dataset{k}']['age_hours']})" for k in range(2, 7)) + " | 7 (adult) | 8 (adult) |")
-add(S, "Table 1 newborn row", "| Present in the newborn | " + " | ".join(f(lr[f"Dataset{k}"]["core"]["dispersion"]) for k in range(2, 9)) + " |")
-add(S, "Table 1 other row", "| Absent from the newborn | " + " | ".join(f(lr[f"Dataset{k}"]["new"]["dispersion"]) for k in range(2, 9)) + " |")
+for k in range(2, 9):
+    x = lr[f"Dataset{k}"]
+    n = lambda q: x[q].get("couples") or x[q].get("n_couples")
+    add(S, f"Table 1 animal {k}", f"| {k} | {'adult' if k > 6 else str(x['age_hours']) + ' h'} | {di(x['core'])} | {n('core')} | {di(x['new'])} | {n('new')} |")
+add(S, "Table 1, regular at every age", "In the seven later animals these connections were more regular than chance at every age" if all(lr[f"Dataset{k}"]["core"]["verdict"] == "more regular than chance" for k in range(2, 9)) else "NOT REGULAR AT EVERY AGE")
 pa = DC["pooled_discovery_adults"]
 add(S, "adults pooled, newborn", f"gave {di(pa['core'])} for the newborn's connections and {di(pa['new'])} for the others")
 add(S, "adults pooled, matched gap", f"shrank to {gi(pa['new_minus_core_matched_totals'])}")
@@ -135,13 +140,14 @@ add(S, "A1 machine", f"{di(MT['machine']['core'])} over {MT['machine']['core']['
 add(S, "A1 expected range", f"({rng(*MT['benchmark_real_regularity_seen_through_the_detector']['range'])})")
 add(S, "A1 reading", f"By the frozen rule the reading was \"{MT['M1']['reading']}\"")
 add(S, "Table 3 D6 first cut", f"| Dataset 6 | {di(MT['machine']['core'])} | {MT['machine']['core']['n_couples']} | {MT['machine']['core']['verdict']} |")
+add(S, "limits, first machine count", f"which read {f(MT['machine']['core']['dispersion'])} just above a range ending at 0.92")
 add(S, "Table 4 M1", f"| Dataset 6 | {di(MT['machine']['core'])} | {MT['M1']['reading']} |")
 S = "results/machine/calibration.json"
 CA = load(S)
 c2 = CA["detector_settings_chosen"]["on_second_half"]
 add(S, "A1 hand marks found", f"{pct(c2['share_of_hand_marks_found'])} of {c2['hand_marks']} hand-marked synapses")
 add(S, "A1 objects on a mark", f"{pct(c2['share_of_machine_synapses_on_a_mark'])} of its objects")
-add(S, "Table B2 Dataset 6 first cut", f"| Dataset 6 | {CA['detector_settings_chosen']['threshold']}, {CA['detector_settings_chosen']['minimum_size']}, *k* {CA['partner_rule_chosen']['k']}, *f* {CA['partner_rule_chosen']['f']} |")
+add(S, "Table B2 Dataset 6 first cut", f"| Dataset 6 | {GRID['dataset6']} | {CA['detector_settings_chosen']['threshold']}, {CA['detector_settings_chosen']['minimum_size']}, *k* {CA['partner_rule_chosen']['k']}, *f* {CA['partner_rule_chosen']['f']} |")
 pur = [CA["hand_marks"]["mean_purity_of_a_cell_name"]] + [load(f"results/machine2/calibration_{a}.json")["gates"]["mean_purity_of_a_cell_name"]["value"] for a in ("dataset2", "dataset3", "dataset4", "dataset5", "dataset8")]
 add("results/machine*/calibration*.json", "name purity", f"(mean name purity {f(min(pur), 1)})" if min(pur) == 1.0 else "PURITY BELOW 1")
 S = "results/posthoc/found_marks_dataset6.json"
@@ -167,7 +173,7 @@ add(S, "Dataset 4 gate", f"authors' table for joined objects ({f(g4['value'], 3)
 add(S, "Dataset 8 gate", f"hand marks found for the count as first cut ({f(g8['value'], 3)} where {f(g8['needs_at_least'])} was needed)")
 add(S, "U2 animals", "used joined objects in Datasets 2, 3, 5 and 8" if MT2["U2"]["animals"] == ["dataset2", "dataset3", "dataset5", "dataset8"] else "U2 ANIMALS DIFFER")
 pj, pf, pe = MT2["pooled"]["joined"], MT2["pooled"]["first_cut"], MT2["pooled"]["every_animal_whatever_the_gates"]
-add(S, "abstract U2", f"four other animals of the discovery series gave {di(pj['joined']['core'])}" if len(MT2["U2"]["animals"]) == 4 else "U2 COUNT DIFFERS")
+add(S, "abstract U2", f"a set of four animals of the same series, three of them also in the second failed test, gave {di(pj['joined']['core'])}" if (len(MT2["U2"]["animals"]) == 4 and len(set(MT2["U2"]["animals"]) & set(MT2["M2"]["animals"])) == 3) else "U2 COUNT DIFFERS")
 add(S, "U2", f"gave {di(pj['joined']['core'])} over {pj['joined']['core']['n_couples']} couples, {pj['joined']['core']['verdict']} with a chance test of {f(pj['joined']['core']['p_more_regular_than_chance'], 4)}")
 add(S, "U2 control", f"control passed at {di(pj['control']['core'])}" if MT2["U2"]["control_passes"] else "U2 CONTROL FAILED")
 add(S, "U2 reading", f"The frozen reading for U2 is \"{MT2['U2']['reading']}\"")
@@ -190,7 +196,7 @@ add(S, "Dataset 3 hand value", f"as low as its hand value ({f(r3['hand']['core']
 add("results/machine2/units_dataset3.json", "Dataset 3 share found", f"finds only {pct(load('results/machine2/units_dataset3.json')['settings_chosen']['on_second_half']['share_of_hand_marks_found'])} of its marks")
 for key, lab in (("hand", "Hand counts of the same animals (discovery data)"), ("control", "Control, hand marks with machine naming and partners"),
                  ("joined", "U2, joined machine objects (prospective)"), ("joined_on_a_mark", "Joined objects on a hand mark"),
-                 ("joined_off_any_mark", "Named secondary, joined objects on no hand mark")):
+                 ("joined_off_any_mark", "Joined objects on no hand mark (secondary analysis named in advance)")):
     c = pj[key]["core"]
     add(S, f"Table 3 {lab}", f"| {lab} | Datasets 2, 3, 5, 8 | {di(c)} | {c['n_couples']} | {c['verdict']} |")
 for key, lab in (("machine", "M2, machine objects as first cut (prospective)"), ("hand_marks_found", "F2, hand marks the detector finds (prospective)")):
@@ -215,7 +221,7 @@ for a in ("dataset2", "dataset3", "dataset4", "dataset5", "dataset6", "dataset8"
     if a != "dataset6":
         cal = load(f"results/machine2/calibration_{a}.json")
         dc, pr = cal["detector_settings_chosen"], cal["partner_rule_chosen"]
-        add(f"results/machine2/calibration_{a}.json", f"Table B2 first cut {a}", f"| Dataset {a[-1]} | {dc['threshold']}, {dc['minimum_size']}, *k* {pr['k']}, *f* {pr['f']} |")
+        add(f"results/machine2/calibration_{a}.json", f"Table B2 first cut {a}", f"| Dataset {a[-1]} | {GRID[a]} | {dc['threshold']}, {dc['minimum_size']}, *k* {pr['k']}, *f* {pr['f']} |")
     pr2 = u["partner_rule_chosen"]
     add(f"results/machine2/units_{a}.json", f"Table B2 joined {a}", f"| {ch['threshold']}, *d* {ch['d']}, *g* {ch['g']}, {ch['minimum_size']}, *k* {pr2['k']}, *f* {pr2['f']} |")
 SRC = "results/machine2/units_dataset{2,3,5,8}.json"
@@ -236,7 +242,7 @@ bs, nb, rd = A5["benchmark_scaled"], A5["primary"]["newborn"], A5["reading"]
 add(S, "benchmark B1", f"benchmark slope of {f(bs['benchmark_newborn_B1'])}")
 add(S, "slope b", f"Over {nb['couples']:,} couples of the newborn's connections the slope was {vi(nb['b'])}, or {vi(bs['b_newborn_over_benchmark'])} of the benchmark")
 add(S, "abstract, slope over benchmark", f"at about {f(bs['b_newborn_over_benchmark']['value'])} of proportional following")
-add(S, "C1 bar and upper end", f"Its bar was {f(rd['half_of_B1'], 3)} and the upper end of the interval was {f(nb['b']['interval'][1], 3)}")
+add(S, "C1 bar and upper end", f"Its bar, half of the benchmark, was a slope of {f(rd['half_of_B1'], 3)}, and the upper end of the slope's interval was {f(nb['b']['interval'][1], 3)}")
 add(S, "C2 holds, C1 does not", "C2 holds. C1 does not." if (rd["C2_interval_above_0"] and not rd["C1_interval_below_half_B1"]) else "READING DIFFERS")
 add(S, "frozen reading", f"The frozen reading is \"{rd['reading']}\"")
 add(S, "Table 4 contact", f"slope {vi(nb['b'])}, bar {f(rd['half_of_B1'], 3)} |")
@@ -247,14 +253,20 @@ s4 = A5["S4_newborn_dispersion"]
 add(S, "S4", f"a dispersion of {vi(s4['equal_split'])} against an equal split and {vi(s4['split_in_proportion_to_contact'])} against a split by contact, a difference of {vi(s4['contact_minus_equal'])}")
 s5 = A5["S5_robustness"]
 add(S, "authors' table", f"the slope was {vi(s5['authors_table_same_couples']['b_newborn'])}")
-add(S, "reaches", f"With reaches of 49 and 141 nm it was {f(s5['reach_49_nm']['b_newborn']['value'])} and {f(s5['reach_141_nm']['b_newborn']['value'])}, with 18 nm it was {f(s5['reach_18_nm']['b_newborn']['value'])}")
+add(S, "reaches", f"With reaches of 49 and 141 nm the slope was {f(s5['reach_49_nm']['b_newborn']['value'])} and {f(s5['reach_141_nm']['b_newborn']['value'])}. With 18 nm it was {vi(s5['reach_18_nm']['b_newborn'])}")
+_g = load("results/contact2/v3/gates.json")["animals"]
+_open = [a for a in A5["animals"] if 2 * s5["reach_18_nm"]["reach_voxels"][a] * float(GRID[a]) < _g[a]["measure"]["gap_median_nm"]]
+add("results/contact2/v3/gates.json", "gaps left open at 18 nm", "In three of the five animals it leaves more than half of the gaps between cells open" if len(_open) == 3 else f"GAPS OPEN IN {_open}")
+add(S, "both variants end below the bar", "Both of these intervals end below the bar of the test." if max(s5['reach_18_nm']['b_newborn']['interval'][1], s5['without_top_5_percent_leverage']['b_newborn']['interval'][1]) < rd['half_of_B1'] else "A VARIANT IS NOT BELOW THE BAR")
+_hn = [load("results/contact2/v3/gates.json")["animals"][a]["names_hidden_check_right"] for a in A5["animals"]]
+add("results/contact2/v3/gates.json", "hidden names", f"{pct(min(_hn))} to {pct(max(_hn))} in each animal were recovered correctly")
 add(S, "leverage", f"most leverage it was {vi(s5['without_top_5_percent_leverage']['b_newborn'])}")
 add(S, "corrected", f"do not share, the slope was {vi(A5['S6_corrected_for_attenuation']['newborn']['b_over_reliability_upper_bound'])}")
 
 # ---------------------------------------------------------------- exploratory looks
 S = "results/exploratory/contact_dataset6.json"
 q4 = load(S)["newborn_connections"]["Q4_by_third_of_synapse_density_low_to_high"]
-add(S, "packing thirds", f"they gave {f(q4[0]['dispersion_equal_split'])}, {f(q4[1]['dispersion_equal_split'])} and {f(q4[2]['dispersion_equal_split'])}, regular in every third" if all(t["interval"][1] < 1 for t in q4) else "A THIRD IS NOT REGULAR")
+add(S, "packing thirds", f"they gave {f(q4[0]['dispersion_equal_split'])}, {f(q4[1]['dispersion_equal_split'])} and {f(q4[2]['dispersion_equal_split'])}, from the sparsest third to the densest, regular in every third" if q4[2]["dispersion_equal_split"] == min(t["dispersion_equal_split"] for t in q4) and all(t["interval"][1] < 1 for t in q4) else "A THIRD IS NOT REGULAR")
 S = "results/genes/dev_ceiling.json"
 GC = load(S)
 add(S, "tightness stable", f"with a gap of {vi(GC['L1_gap_loose_minus_tight_in_the_other_set'])}")
@@ -310,7 +322,9 @@ rows = (("Witvliet 1 to 3 (the three youngest)", "Witvliet animals 1 to 3 (birth
         ("Pristionchus adults", "*P. pacificus* adults"), ("Dauer", "*C. elegans* dauer"))
 for key, lab in rows:
     r = FL[key]
-    add(S, f"Table B1 {lab}", f"| {lab} | {r['couples']} | {vi(r['floor_a'])} | {f(r['fixed_extra_b']['value'])} |")
+    add(S, f"Table B1 {lab}", f"| {lab} | {r['couples']} | {vi(r['floor_a'])} | {vi(r['fixed_extra_b'])} |")
+_low = [FL[k]["fixed_extra_b"]["interval"][0] > 0 for k, _ in rows]
+add(S, "extra b above 0", "above 0 in every group, and its interval lies above 0 in the three groups of the discovery series and includes 0 in the other three" if _low == [True] * 3 + [False] * 3 and all(FL[k]["fixed_extra_b"]["value"] > 0 for k, _ in rows) else "EXTRA B DIFFERS")
 y, ad = FL["Witvliet 1 to 3 (the three youngest)"]["floor_a"], FL["Witvliet 7 and 8 (adults)"]["floor_a"]
 add(S, "floor in text", f"goes from {f(y['value'])} in the first three animals to {f(ad['value'])} in the adults")
 add(S, "intervals meet at their edges", "with intervals that meet at their edges" if abs(y["interval"][1] - ad["interval"][0]) < 0.03 else "INTERVALS DO NOT MEET")
@@ -350,7 +364,7 @@ covered = {t.rstrip(",") for _, _, s in ENTRIES for t in NUM.findall(s)}      # 
 ANYWHERE = {"0.025": "verdict threshold", "95%": "interval level", "2,000": "resamples and draws", "2.5": "percentile", "97.5": "percentile",
             "1986": "year", "1987": "year", "2015": "year", "2017": "year", "2018": "year", "2019": "year", "2021": "year", "2024": "year", "2025": "year", "2026": "year", "10.5281": "Zenodo DOI prefix (version 7)"}
 METHODS_ONLY = {"0.70": "control bar", "0.80": "gate and second bar", "0.95": "gate", "0.30": "gate", "0.50": "gate", "0.90": "gate", "0.85": "gate",
-                "0.5": "threshold searched", "0.7": "threshold searched", "0.1": "f searched", "0.2": "f searched", "0.3": "f searched",
+                "0.5": "threshold searched", "5.12": "grid of Dataset 2", "1.28": "stored voxel of Dataset 2", "1.536": "stored voxel of Dataset 6", "0.7": "threshold searched", "0.1": "f searched", "0.2": "f searched", "0.3": "f searched",
                 "6.144": "grid of Dataset 6", "1.0": "name purity (covered by an entry)", "200": "benchmark draws", "141": "reach", "100": "voxels or couples of a gate",
                 "500": "distance of the count-unit gate", "2001": "smallest chance test, 1/2001"}
 unexplained = []

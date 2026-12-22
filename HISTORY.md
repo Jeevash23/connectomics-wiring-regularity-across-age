@@ -28,6 +28,14 @@ A short dated record of the freezes, tests and reviews, written from `FROZEN.md`
 - **The re-run of Amendment 2.** The first run stopped with an error before any value existed. The correction is one lookup in `code/c5x/found.py`, recorded in `AMENDMENT-2-NOTE-1.md`. Both freeze records are kept (`frozen_amendment2_run1.json` and `frozen_amendment2.json`), and they differ in that one file and five added records.
 - **Two tests added to Amendment 2.** The plan for the five further animals was written while the test of Amendment 1 was running. F2 and U2 were added after that result and before any left and right split of a new animal was computed. `AMENDMENT-2.md` marks them as added.
 
+## 22 December 2026
+
+- **Paper version 9, release v1.1.** Corrections of wording and missing method details after a fresh reading of version 7 and version 8. No result, test or verdict changed. The main ones follow.
+  - The paper had said that cutting synapses into pieces pushes any count towards chance. It raises the dispersion.
+  - What counts as a synapse is now defined, and the image and grid sizes of each animal are given.
+  - The abstract and section 2.5 say more plainly what weakens the machine count and how near the contact prediction came.
+  - Tables 1 and B1 have intervals.
+
 ## Found while preparing this release
 
 - **`NOVELTY.md`.** An addition made after its freeze (Cook et al. 2019 as the closest earlier analysis) was moved to its own file, `NOVELTY-additions.md`, on 30 November 2026. `NOVELTY.md` is again byte-identical to its frozen version.
